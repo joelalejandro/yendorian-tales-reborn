@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+
+# Offline raw DOS archive cache (only converted public/assets/ are committed)
+.cache/
+orig/
+
+# Test & coverage artifacts
+coverage/
+playwright-report/
+test-results/
+
+# Editor & OS files
+.DS_Store
+*.swp
+.idea/
+.vscode/*
+!.vscode/extensions.json
