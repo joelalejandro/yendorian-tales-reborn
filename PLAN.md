@@ -178,3 +178,66 @@ Every task and PR must satisfy:
 1. **Typecheck & Lint**: `npm run typecheck` passes with strict TypeScript (`noImplicitAny`, `strictNullChecks`).
 2. **Unit & Data Integrity Tests**: `npm test` (`vitest run`) verifies binary extraction determinism, RPG/combat/mining/dialogue state machines, Book I end-to-end quest graph reachability, OPL2 `.CMF` synthesis output, and save serialization.
 3. **Production Bundle & E2E Smoke**: `npm run build && npx playwright test` verifies zero runtime/WebGL errors across Chromium headless gameplay flows.
+
+---
+
+## 5. GitHub Issue Hierarchy & Dependency Map (`#1`–`#53`)
+
+All work items are tracked on [`joelalejandro/yendorian-tales-reborn/issues`](https://github.com/joelalejandro/yendorian-tales-reborn/issues) with native GitHub Sub-Issues, Phase Milestones, and `Depends on` DAG pointers:
+
+### Epic `#1` — Phase 1: Offline DOS Asset Pipeline & Unified WebGL2 Engine Core
+- **Task `#2`**: Project Scaffolding, Build Tooling & CI/CD Pipeline
+  - `#3` — Subtask 1.1.1: Initialize Vite + TypeScript + Preact + Signals + Three.js workspace
+  - `#4` — Subtask 1.1.2: Configure Vitest unit harness, Playwright WebGL harness & GitHub Pages CI *(depends on `#3`)*
+- **Task `#5`**: Deterministic Offline DOS Binary Extraction & Committed Asset Bundle *(depends on `#2`)*
+  - `#6` — Subtask 1.2.1: Build Book I binary extractor (maps, EGA sheets, chests, items, vendors, NPCs) *(depends on `#3`)*
+  - `#7` — Subtask 1.2.2: Build Chapter 2 & Tyrants extractor (`WORLD.DAT`, `PICTURES.VGA`, `.CMF`, `.VOC`->WAV) *(depends on `#3`)*
+  - `#8` — Subtask 1.2.3: Build Book I VGA pixel-art synthesizer, commit `public/assets/` & write `assets.test.ts` *(depends on `#6`, `#7`)*
+- **Task `#9`**: Three.js WebGL2 First-Person Grid Renderer *(depends on `#5`)*
+  - `#10` — Subtask 1.3.1: Implement WebGL2 `SceneManager`, dynamic torch/spell lighting, fog & skyboxes *(depends on `#3`)*
+  - `#11` — Subtask 1.3.2: Implement streamed `32x32` `ChunkBuilder` (`1.5:1` walls, doors, chests, 3D rails & veins) *(depends on `#8`, `#10`)*
+  - `#12` — Subtask 1.3.3: Implement `BillboardSystem` (10-frame monsters, 2D NPCs, projectiles) & VGA shimmer shader *(depends on `#8`, `#10`)*
+  - `#13` — Subtask 1.3.4: Implement `GridCameraRig` (150ms smooth tween, Classic 90s snap toggle & RMB freelook) *(depends on `#10`)*
+- **Task `#14`**: WebAudio OPL2 FM Synthesizer & Digitized `.VOC` Audio Subsystem *(depends on `#5`)*
+  - `#15` — Subtask 1.4.1: Implement YM3812 (OPL2) 2-op FM WebAudio synthesizer & `.CMF` sequencer *(depends on `#7`)*
+  - `#16` — Subtask 1.4.2: Implement digitized `.VOC`->WAV SFX/voice manager with procedural dungeon reverb *(depends on `#7`)*
+- **Task `#17`**: App Shell, Save Persistence, Multi-Device Controls & Dev World Inspector *(depends on `#9`, `#14`)*
+  - `#18` — Subtask 1.5.1: Implement `IndexedDB` multi-slot `SaveManager`, autosaves, JSON I/O & `PartyChronicle` *(depends on `#3`)*
+  - `#19` — Subtask 1.5.2: Implement unified Keyboard, Mouse, responsive Touch D-pad & Gamepad API controls *(depends on `#13`)*
+  - `#20` — Subtask 1.5.3: Build Tome of Yendor Launcher, subtitled `CutscenePlayer` & multi-book `DevInspector` *(depends on `#11`, `#15`, `#18`, `#19`)*
+
+### Epic `#21` — Phase 2: *Yendorian Tales: Book I Remastered* (Complete Playable Campaign)
+- **Task `#22`**: Unified 4-Hero RPG Character, Paperdoll Inventory & Smithing System *(depends on `#17`)*
+  - `#23` — Subtask 2.1.1: Implement 9 classes, 6 attributes, 13 skills, training math & 4-hero `PartyCreator` *(depends on `#18`)*
+  - `#24` — Subtask 2.1.2: Implement 10-slot equipment paperdoll, encumbrance, durability & `+1`..`+5` smithing *(depends on `#23`)*
+- **Task `#25`**: Book I 1:1 3D World Layers, Portals & Visible Entity Spawning *(depends on `#9`, `#22`)*
+  - `#26` — Subtask 2.2.1: Map Book I `WORLD`, `TOWN` & `MINE` `256x256` layers to 3D VGA sets, 96 chests & portals *(depends on `#11`)*
+  - `#27` — Subtask 2.2.2: Spawn visible patrolling 3D monster groups & town 2D NPC billboards across Book I *(depends on `#12`, `#26`)*
+- **Task `#28`**: First-Person Turn-Based Combat, Magic & Loot Chests *(depends on `#22`, `#25`)*
+  - `#29` — Subtask 2.3.1: Build in-viewport turn-based combat loop (`1x`/`2x`/`Instant` speed & `Classic`/`Rebalanced` math) *(depends on `#24`, `#27`)*
+  - `#30` — Subtask 2.3.2: Implement Arcane/Divine spellbooks (MP + Nuore) & post-battle trapped/locked 3D chests *(depends on `#29`)*
+- **Task `#31`**: Book I Signature 3D Systems: Minecarts, Wall Vein Mining, Travel & Gambling *(depends on `#25`)*
+  - `#32` — Subtask 2.4.1: Implement 3D minecart rail boarding & permanent broken-track repair with `Mining Tools` *(depends on `#26`)*
+  - `#33` — Subtask 2.4.2: Implement interactive 3D wall ore/Nuore vein mining, refinement & Mining Company Store *(depends on `#32`)*
+  - `#34` — Subtask 2.4.3: Implement horse outdoor speed buffs, boat water crossings & Tavern `GamblingModal` *(depends on `#26`)*
+- **Task `#35`**: Hybrid Keyword Dialogue, Dual HUD, Automap, Quests & End-to-End Book I Campaign *(depends on `#28`, `#31`)*
+  - `#36` — Subtask 2.5.1: Build hybrid keyword `DialogueModal` (chips, Known Topics, services & typed input) *(depends on `#24`)*
+  - `#37` — Subtask 2.5.2: Wire all Book I main & side quests + auto-logged `JournalModal` & quest graph test *(depends on `#36`)*
+  - `#38` — Subtask 2.5.3: Build Modern Widescreen & Classic Framed 4:3 `GameHud` + interactive `AutomapPanel` *(depends on `#29`, `#37`)*
+  - `#39` — Subtask 2.5.4: Add subtitled Book I prologue/epilogue, `PartyChronicle` export & Playwright E2E suite *(depends on `#37`, `#38`)*
+
+### Epic `#40` — Phase 3: *Yendorian Tales: Book I — Chapter 2* (Full Campaign & Party Carryover)
+- **Task `#41`**: Chapter 2 Seamless 68-Block World Scripts, Special Cells & Travel Magic *(depends on `#35`)*
+  - `#42` — Subtask 3.1.1: Wire all 3,108 Chapter 2 special cells (teleports, passwords, illusions, traps, finale) *(depends on `#39`)*
+  - `#43` — Subtask 3.1.2: Wire Chapter 2 regional monster spawns, lighting profiles & city transport keys / Fly *(depends on `#42`)*
+- **Task `#44`**: Chapter 2 NPCs, 928 Conditional Keywords, Cutscenes & Book I Party Import *(depends on `#41`)*
+  - `#45` — Subtask 3.2.1: Connect all 105 Chapter 2 NPCs, 928 conditional keywords & Linguistics checks *(depends on `#42`)*
+  - `#46` — Subtask 3.2.2: Implement Book I -> Chapter 2 `PartyChronicle` importer, voiced cutscenes & E2E tests *(depends on `#45`)*
+
+### Epic `#47` — Phase 4: *Yendorian Tales: The Tyrants of Thaine* (Full Campaign & Stronghold)
+- **Task `#48`**: Tyrants of Thaine World Campaign, Environmental Hazards & Dungeon Puzzles *(depends on `#44`)*
+  - `#49` — Subtask 4.1.1: Wire Tyrants world blocks, expanded bestiary/spells, NPC quests & Ch. 2 party import *(depends on `#46`)*
+  - `#50` — Subtask 4.1.2: Implement snow/volcanic environmental hazards & dungeon math/memory puzzles *(depends on `#49`)*
+- **Task `#51`**: Stronghold Real-Estate Builder & Trilogy Finale *(depends on `#48`)*
+  - `#52` — Subtask 4.2.1: Build Stronghold land purchasing, trader investment & benefits UI *(depends on `#49`)*
+  - `#53` — Subtask 4.2.2: Implement subtitled Tyrants intro/finale cutscenes & full trilogy E2E regression suite *(depends on `#50`, `#52`)*
