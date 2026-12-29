@@ -1,5 +1,6 @@
 import type { GameRuntime } from '../../engine/game-runtime';
 import { FACING_LABELS, FACING_NAMES } from '../../engine/types';
+import { resolveHazardForArea } from '../../engine/book3-hazards-puzzles';
 
 export interface GameHudProps {
   runtime: GameRuntime;
@@ -11,6 +12,10 @@ export function GameHud({ runtime }: GameHudProps) {
   const settings = runtime.settings.value;
   const torchLit = runtime.torchLit.value;
   const onRail = runtime.onRail.value;
+  const hazard =
+    runtime.activeBook.value === 'book3'
+      ? resolveHazardForArea(runtime.areaName.value)
+      : 'none';
 
   return (
     <div
@@ -39,35 +44,52 @@ export function GameHud({ runtime }: GameHudProps) {
               HORSE 1.6x
             </span>
           )}
+          {hazard !== 'none' && (
+            <span
+              class="hud-rail-indicator"
+              data-testid="hud-hazard-badge"
+              data-hazard={hazard}
+            >
+              {hazard === 'blizzard' ? 'FREEZING BLIZZARD' : 'VOLCANIC HEAT'}
+            </span>
+          )}
           <span class="hud-coords" data-testid="hud-nuore-badge">
             Nuore: {party.processedNuore}
           </span>
         </div>
 
         <div class="hud-toolbar" role="toolbar" aria-label="Game controls">
-          {(runtime.activeBook.value === 'book1' || runtime.activeBook.value === 'book2') && (
-            <>
-              <button
-                type="button"
-                class="yt-btn"
-                data-testid="hud-talk-btn"
-                onClick={() =>
-                  runtime.openNpcDialogue(
-                    runtime.activeBook.value === 'book2' ? 'governor_port_hope' : 'dewey',
-                  )
-                }
-              >
-                Talk
-              </button>
-              <button
-                type="button"
-                class="yt-btn"
-                data-testid="hud-battle-btn"
-                onClick={() => runtime.startBook1Combat(1)}
-              >
-                Battle
-              </button>
-            </>
+          <button
+            type="button"
+            class="yt-btn"
+            data-testid="hud-talk-btn"
+            onClick={() =>
+              runtime.openNpcDialogue(
+                runtime.activeBook.value === 'book2' ? 'governor_port_hope' : 'dewey',
+              )
+            }
+          >
+            Talk
+          </button>
+          <button
+            type="button"
+            class="yt-btn"
+            data-testid="hud-battle-btn"
+            onClick={() => runtime.startBook1Combat(1)}
+          >
+            Battle
+          </button>
+          {runtime.activeBook.value === 'book3' && (
+            <button
+              type="button"
+              class="yt-btn"
+              data-testid="hud-stronghold-btn"
+              onClick={() => {
+                runtime.activeModal.value = 'stronghold';
+              }}
+            >
+              Stronghold
+            </button>
           )}
           <button
             type="button"

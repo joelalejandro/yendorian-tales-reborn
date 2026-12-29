@@ -62,6 +62,8 @@ import { BOOK1_EPILOGUE_SCRIPT, BOOK1_PROLOGUE_SCRIPT } from './book1-cutscenes'
 import { generateBook1Chronicle } from './book1-quests';
 import { BOOK2_ENDING_CUTSCENE } from './book2-cutscenes';
 import { generateBook2Chronicle } from './book2-dialogue';
+import { BOOK3_FINALE_CUTSCENE } from './book3-cutscenes';
+import { generateBook3Chronicle } from './book3-dialogue';
 import { importPartyFromChronicle } from './party-import';
 import { WorldSpawner } from './spawner';
 import { WorldManager } from './world-manager';
@@ -76,7 +78,8 @@ export type ActiveModal =
   | 'journal'
   | 'party-creator'
   | 'dialogue'
-  | 'gambling';
+  | 'gambling'
+  | 'stronghold';
 
 function moodForMap(lighting: LightingProfile, mapId: string): MusicMood {
   if (mapId.endsWith(':town') || lighting === 'town') return 'town';
@@ -886,11 +889,34 @@ export class GameRuntime {
     return chronicle;
   }
 
+  async triggerBook3Victory(): Promise<PartyChronicle> {
+    const chronicle = generateBook3Chronicle(
+      this.party.value,
+      this.worldProgress.value,
+      this.settings.value.difficulty,
+      this.playTimeSeconds,
+    );
+    await this.saveManager.saveChronicle(chronicle);
+    await this.refreshChronicles();
+    this.activeModal.value = null;
+    this.activeCombat.value = null;
+    this.activeCutscene.value = BOOK3_FINALE_CUTSCENE;
+    this.screen.value = 'cutscene';
+    this.statusLog.value = 'The Tyrants of Thaine defeated! Trilogy Champion Chronicle archived.';
+    await this.playContextualMusic('cutscene', 'book3', 250);
+    this.syncDomTelemetry();
+    return chronicle;
+  }
+
   async finishCutscene(): Promise<void> {
     const scriptId = this.activeCutscene.value?.id;
     const book = this.activeCutscene.value?.book ?? this.activeBook.value;
     this.activeCutscene.value = null;
-    if (scriptId === 'book1:epilogue' || scriptId === 'book2:epilogue') {
+    if (
+      scriptId === 'book1:epilogue' ||
+      scriptId === 'book2:epilogue' ||
+      scriptId === 'book3:epilogue'
+    ) {
       await this.returnToTome();
       return;
     }

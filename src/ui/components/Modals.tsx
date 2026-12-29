@@ -8,6 +8,7 @@ import { GamblingModal } from './GamblingModal';
 import { JournalModal } from './JournalModal';
 import { PartyCreator } from './PartyCreator';
 import { PartyModal } from './PartyModal';
+import { StrongholdModal } from './StrongholdModal';
 
 function downloadJson(filename: string, content: string): void {
   const blob = new Blob([content], { type: 'application/json' });
@@ -384,6 +385,14 @@ export function Modals({ runtime }: ModalsProps) {
                   </button>
                   <button
                     type="button"
+                    class="yt-btn yt-btn-primary"
+                    data-testid="chronicle-import-book3-btn"
+                    onClick={() => void runtime.launchBookWithChronicle(ch, 'book3')}
+                  >
+                    Launch Tyrants
+                  </button>
+                  <button
+                    type="button"
                     class="yt-btn"
                     data-testid="chronicle-select-btn"
                     onClick={() => {
@@ -756,6 +765,27 @@ export function Modals({ runtime }: ModalsProps) {
           party={party}
           onUpdateParty={(nextParty) => {
             runtime.party.value = nextParty;
+          }}
+          onClose={close}
+        />
+      </ModalDialog>
+
+      {/* 8. Tyrants Stronghold Real-Estate Dialog */}
+      <ModalDialog
+        open={active === 'stronghold'}
+        testId="stronghold-dialog"
+        titleId="stronghold-dialog-title"
+        title="Stronghold of Thaine"
+        closeTestId="stronghold-dialog-close"
+        onClose={close}
+      >
+        <StrongholdModal
+          party={party}
+          world={progress}
+          onUpdate={(next) => {
+            runtime.party.value = next.party;
+            if (next.world) runtime.worldProgress.value = next.world;
+            if (next.message) runtime.statusLog.value = next.message;
           }}
           onClose={close}
         />
