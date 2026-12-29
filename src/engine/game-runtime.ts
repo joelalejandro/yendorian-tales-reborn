@@ -765,6 +765,13 @@ export class GameRuntime {
 
     // Place entities on nearby passable cells; if directly facing a door/chest/vein,
     // keep the entire forward line-of-sight (+1 and +2) clear so narrow portrait viewports see the interactable.
+    const spawnBlock = map.getBlockInfo?.(spawn.x, spawn.y) ?? null;
+    const isTownArea =
+      map.mapId === 'book1:town' ||
+      spawnBlock?.lighting === 'town' ||
+      Boolean(spawnBlock?.name.toUpperCase().includes('PORT HOPE')) ||
+      Boolean(spawnBlock?.name.toUpperCase().includes('ATHANEUM'));
+
     const perpX = -vec.dy;
     const perpY = vec.dx;
     const candidates: Array<{ x: number; y: number }> = facingInteractable
@@ -777,13 +784,16 @@ export class GameRuntime {
           { x: spawn.x - perpX, y: spawn.y - perpY },
         ]
       : [
+          { x: spawn.x + vec.dx * 3 + perpX, y: spawn.y + vec.dy * 3 + perpY },
+          { x: spawn.x + vec.dx * 3 - perpX, y: spawn.y + vec.dy * 3 - perpY },
+          { x: spawn.x + vec.dx * 2 + perpX, y: spawn.y + vec.dy * 2 + perpY },
           { x: spawn.x + vec.dx * 2, y: spawn.y + vec.dy * 2 },
-          { x: spawn.x + vec.dx, y: spawn.y + vec.dy },
-          { x: spawn.x + 1, y: spawn.y },
-          { x: spawn.x - 1, y: spawn.y },
-          { x: spawn.x, y: spawn.y + 1 },
-          { x: spawn.x, y: spawn.y - 1 },
+          { x: spawn.x + perpX * 2, y: spawn.y + perpY * 2 },
+          { x: spawn.x - perpX * 2, y: spawn.y - perpY * 2 },
         ];
+
+    const narrowEnemies = enemies.filter((e) => e.spriteCategory === 2);
+    const pool = isTownArea && narrowEnemies.length > 0 ? narrowEnemies : enemies;
 
     let placedCount = 0;
     for (const pos of candidates) {
@@ -803,22 +813,22 @@ export class GameRuntime {
           idleMode: 'static',
           height: 1.55,
         });
-      } else if (enemies.length > 0) {
-        const enemy = enemies[placedCount % enemies.length]!;
+      } else if (pool.length > 0) {
+        const enemy = pool[placedCount % pool.length]!;
         const atlasAlias =
           enemy.spriteCategory === 3 ? 'cat3_monsters_wide' : 'cat2_monsters_narrow';
         specs.push({
           id: `enemy-${enemy.index}-${placedCount}`,
-          kind: 'monster',
+          kind: isTownArea ? 'npc' : 'monster',
           gridX: pos.x,
           gridY: pos.y,
           spriteId: `${atlasAlias}:${enemy.startFrameOffset}`,
           frameCount: 10,
           idleMode: map.book === 'book1' ? 'static' : enemy.idleMode,
           idleFps: 1.5,
-          scale: 0.72,
+          scale: isTownArea ? 0.58 : 0.72,
           translucent: enemy.translucent,
-          height: 1.65,
+          height: isTownArea ? 1.5 : 1.65,
         });
       } else {
         specs.push({

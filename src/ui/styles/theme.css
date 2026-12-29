@@ -969,3 +969,108 @@ dialog.yt-dialog::backdrop {
   background: rgba(184, 137, 60, 0.25);
   color: #ffe2a4;
 }
+
+/* ============================================================================
+ * Mobile / Narrow Viewport HUD & TouchGamepad Ergonomics (Zero Overlap)
+ * ============================================================================ */
+
+@media (max-width: 720px) {
+  .game-hud {
+    padding: 0.4rem;
+    gap: 0.35rem;
+  }
+
+  .hud-top-bar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.3rem;
+  }
+
+  .hud-location-panel {
+    padding: 0.3rem 0.5rem;
+    gap: 0.45rem;
+    font-size: 0.75rem;
+    flex-wrap: wrap;
+    max-inline-size: 100%;
+  }
+
+  .hud-toolbar {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    max-inline-size: 100%;
+    padding: 0.25rem 0.35rem;
+    gap: 0.25rem;
+    scrollbar-width: none;
+  }
+
+  .hud-toolbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hud-toolbar .yt-btn {
+    flex-shrink: 0;
+    padding: 0.28rem 0.55rem;
+    font-size: 0.74rem;
+    min-block-size: 34px;
+  }
+
+  .hud-bottom-bar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.3rem;
+  }
+
+  .hud-party-panel {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.25rem;
+    padding: 0.25rem;
+    inline-size: 100%;
+  }
+
+  .hud-hero-btn {
+    min-inline-size: 0;
+    padding: 0.22rem 0.3rem;
+    font-size: 0.68rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .hud-hero-stats {
+    font-size: 0.62rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .hud-status-bar {
+    flex: none;
+    max-inline-size: 100%;
+    padding: 0.25rem 0.5rem;
+    font-size: 0.74rem;
+  }
+
+  /* Float TouchGamepad cleanly ABOVE the bottom party bar + status log */
+  .touch-gamepad {
+    inset-block-end: max(7.4rem, calc(env(safe-area-inset-bottom, 0px) + 7.2rem));
+    inset-inline: 0.5rem;
+  }
+
+  .touch-dpad {
+    grid-template-columns: repeat(3, 46px);
+    grid-template-rows: repeat(2, 46px);
+    gap: 5px;
+  }
+
+  .touch-actions {
+    grid-template-columns: repeat(2, 48px);
+    gap: 5px;
+  }
+
+  .touch-btn {
+    min-inline-size: 44px;
+    min-block-size: 44px;
+    font-size: 0.8rem;
+  }
+}

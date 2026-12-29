@@ -23,7 +23,7 @@ export interface Book2CityTransportKey {
 }
 
 export const BOOK2_CITY_TRANSPORT_KEYS: readonly Book2CityTransportKey[] = Object.freeze([
-  { id: 'port_hope', name: 'Port Hope Gate Key', blockHint: 'PORT HOPE', pose: { x: 12, y: 12, facing: 2 } },
+  { id: 'port_hope', name: 'Port Hope Gate Key', blockHint: 'PORT HOPE', pose: { x: 172, y: 40, facing: 1 } },
   { id: 'blackwing_mines', name: 'Blackwing Mines Key', blockHint: 'BLACKWING', pose: { x: 180, y: 36, facing: 0 } },
   { id: 'darkmoor', name: 'Darkmoor Citadel Key', blockHint: 'DARKMOOR', pose: { x: 340, y: 60, facing: 1 } },
   { id: 'westwind', name: 'Westwind Harbor Key', blockHint: 'WESTWIND', pose: { x: 480, y: 42, facing: 2 } },

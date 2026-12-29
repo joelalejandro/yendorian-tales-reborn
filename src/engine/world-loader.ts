@@ -572,7 +572,11 @@ async function loadBook23Map(
     return built;
   };
 
-  const spawn = findSafeSpawn(width, height, getCell, { x: 20, y: 12, facing: 1 });
+  const preferredSpawn: GridPose =
+    book === 'book3'
+      ? { x: 452, y: 32, facing: 1 }
+      : { x: 172, y: 40, facing: 1 };
+  const spawn = findSafeSpawn(width, height, getCell, preferredSpawn);
 
   return {
     book,
