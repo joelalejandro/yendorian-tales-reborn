@@ -582,6 +582,7 @@ async function loadTextureFromUrl(url: string): Promise<THREE.Texture> {
       colorSpace: THREE.SRGBColorSpace,
       flipY: false,
     });
+    texture.userData['bakedFlipY'] = true;
     return texture;
   }
 
@@ -654,13 +655,14 @@ export class AssetAtlasProvider implements TextureProvider {
       allFramesById.set(frame.id, frame);
     }
 
+    const effectiveFlipY = Boolean(texture.flipY || texture.userData?.['bakedFlipY']);
     const entry: LoadedAtlasEntry = {
       texture,
       atlasWidth: descriptor.atlasWidth,
       atlasHeight: descriptor.atlasHeight,
       frames: activeFrames,
       allFramesById,
-      flipY: texture.flipY,
+      flipY: effectiveFlipY,
     };
 
     this.entries.set(alias, entry);

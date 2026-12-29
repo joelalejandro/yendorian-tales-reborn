@@ -551,10 +551,13 @@ async function loadBook23Map(
     const rawFlags = byteOff + 4 <= binBuf.byteLength ? binView.getUint32(byteOff, true) : 0;
     const ck = cellKinds[String(cellKindId)];
     const isWall = ck !== undefined ? (ck.wall ?? 0) > 0 : cellKindId >= 2;
-    const wallTexId = ck?.wall ?? cellKindId;
-    const floorTexId = ck?.floor ?? cellKindId;
-    const ceilingTexId = ck?.ceiling ?? 0;
-    const hasCeiling = ceilingTexId > 0;
+    const rawWall = ck?.wall ?? cellKindId;
+    const rawFloor = ck?.floor ?? cellKindId;
+    const rawCeil = ck?.ceiling ?? 0;
+    const wallTexId = rawWall > 0 ? rawWall - 1 : 0;
+    const floorTexId = rawFloor;
+    const ceilingTexId = rawCeil;
+    const hasCeiling = rawCeil > 0;
     const portal = portalMap.get(cellCoordKey(ix, iy));
 
     const built: UnifiedCell = {
