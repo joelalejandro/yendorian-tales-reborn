@@ -60,6 +60,9 @@ import {
 } from './combat';
 import { BOOK1_EPILOGUE_SCRIPT, BOOK1_PROLOGUE_SCRIPT } from './book1-cutscenes';
 import { generateBook1Chronicle } from './book1-quests';
+import { BOOK2_ENDING_CUTSCENE } from './book2-cutscenes';
+import { generateBook2Chronicle } from './book2-dialogue';
+import { importPartyFromChronicle } from './party-import';
 import { WorldSpawner } from './spawner';
 import { WorldManager } from './world-manager';
 
@@ -507,29 +510,20 @@ export class GameRuntime {
   }
 
   private buildInitialPartyWithChronicle(): PartyState {
-    const base = createPrebuiltParty();
     const chron = this.activeChronicle;
-    if (!chron) return base;
-    const heroes = base.heroes.map((hero, idx) => {
-      const snap = chron.heroes[idx];
-      if (!snap) return hero;
-      const attrs = { ...hero.attributes };
-      for (const [k, bonus] of Object.entries(snap.heirloomBonus)) {
-        const key = k as keyof typeof attrs;
-        if (typeof bonus === 'number' && Number.isFinite(bonus)) {
-          attrs[key] = attrs[key] + bonus;
-        }
-      }
-      return {
-        ...hero,
-        name: snap.name,
-        gender: snap.gender,
-        characterClass: snap.characterClass,
-        portraitId: snap.portraitId,
-        attributes: attrs,
-      };
-    });
-    return { ...base, heroes };
+    if (!chron) return createPrebuiltParty();
+    try {
+      return importPartyFromChronicle(chron).party;
+    } catch {
+      return createPrebuiltParty();
+    }
+  }
+
+  async launchBookWithChronicle(chronicle: PartyChronicle, targetBook: BookId = 'book2'): Promise<void> {
+    this.activeChronicle = chronicle;
+    this.activeModal.value = null;
+    await this.launchBook(targetBook);
+    this.statusLog.value = `Imported "${chronicle.partyName}" into ${targetBook}!`;
   }
 
   getCurrentMap(): LoadedWorldMap | null {
@@ -873,11 +867,30 @@ export class GameRuntime {
     this.syncDomTelemetry();
   }
 
+  async triggerBook2Victory(): Promise<PartyChronicle> {
+    const chronicle = generateBook2Chronicle(
+      this.party.value,
+      this.worldProgress.value,
+      this.settings.value.difficulty,
+      this.playTimeSeconds,
+    );
+    await this.saveManager.saveChronicle(chronicle);
+    await this.refreshChronicles();
+    this.activeModal.value = null;
+    this.activeCombat.value = null;
+    this.activeCutscene.value = BOOK2_ENDING_CUTSCENE;
+    this.screen.value = 'cutscene';
+    this.statusLog.value = 'Chapter 2 Completed! Party Chronicle archived for Tyrants of Thaine.';
+    await this.playContextualMusic('cutscene', 'book2', 250);
+    this.syncDomTelemetry();
+    return chronicle;
+  }
+
   async finishCutscene(): Promise<void> {
     const scriptId = this.activeCutscene.value?.id;
     const book = this.activeCutscene.value?.book ?? this.activeBook.value;
     this.activeCutscene.value = null;
-    if (scriptId === 'book1:epilogue') {
+    if (scriptId === 'book1:epilogue' || scriptId === 'book2:epilogue') {
       await this.returnToTome();
       return;
     }

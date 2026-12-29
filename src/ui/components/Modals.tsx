@@ -377,6 +377,14 @@ export function Modals({ runtime }: ModalsProps) {
                   <button
                     type="button"
                     class="yt-btn yt-btn-primary"
+                    data-testid="chronicle-import-book2-btn"
+                    onClick={() => void runtime.launchBookWithChronicle(ch, 'book2')}
+                  >
+                    Launch Ch.2
+                  </button>
+                  <button
+                    type="button"
+                    class="yt-btn"
                     data-testid="chronicle-select-btn"
                     onClick={() => {
                       runtime.selectChronicle(ch);

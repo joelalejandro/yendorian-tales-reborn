@@ -45,13 +45,17 @@ export function GameHud({ runtime }: GameHudProps) {
         </div>
 
         <div class="hud-toolbar" role="toolbar" aria-label="Game controls">
-          {runtime.activeBook.value === 'book1' && (
+          {(runtime.activeBook.value === 'book1' || runtime.activeBook.value === 'book2') && (
             <>
               <button
                 type="button"
                 class="yt-btn"
                 data-testid="hud-talk-btn"
-                onClick={() => runtime.openNpcDialogue('dewey')}
+                onClick={() =>
+                  runtime.openNpcDialogue(
+                    runtime.activeBook.value === 'book2' ? 'governor_port_hope' : 'dewey',
+                  )
+                }
               >
                 Talk
               </button>
