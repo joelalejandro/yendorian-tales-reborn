@@ -735,7 +735,14 @@ export function Modals({ runtime }: ModalsProps) {
         onClose={close}
       >
         <DialogueModal
+          book={runtime.activeBook.value}
           npcId={runtime.activeDialogueNpcId.value ?? 'dewey'}
+          book23NpcId={runtime.activeBook23NpcId.value}
+          book2Dialogue={runtime.book2Dialogue.value}
+          book3Dialogue={runtime.book3Dialogue.value}
+          onSelectBook23Npc={(id) => {
+            runtime.activeBook23NpcId.value = id;
+          }}
           party={party}
           world={progress}
           difficulty={settings.difficulty}
@@ -744,7 +751,13 @@ export function Modals({ runtime }: ModalsProps) {
             if (next.world) runtime.worldProgress.value = next.world;
             if (next.statusMessage) runtime.statusLog.value = next.statusMessage;
             if (next.campaignComplete) {
-              void runtime.triggerBook1Victory();
+              if (runtime.activeBook.value === 'book2') {
+                void runtime.triggerBook2Victory();
+              } else if (runtime.activeBook.value === 'book3') {
+                void runtime.triggerBook3Victory();
+              } else {
+                void runtime.triggerBook1Victory();
+              }
             }
           }}
           onOpenGambling={() => runtime.openGamblingTable()}

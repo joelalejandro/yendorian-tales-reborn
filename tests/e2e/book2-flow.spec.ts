@@ -29,10 +29,13 @@ test.describe('Phase 3 — Chapter 2 Full Campaign, PartyChronicle Import & Cuts
     await expect(page.getByTestId('party-paperdoll')).toContainText('Lv.2');
     await page.keyboard.press('Escape');
 
-    // 3. Converse with Port Hope Governor & engage Chapter 2 turn-based battle
+    // 3. Converse with Port Hope Governor (real extracted NPC #1, portrait 185) & engage Chapter 2 battle
     await page.getByTestId('hud-talk-btn').click();
     await expect(page.getByTestId('dialogue-panel')).toBeVisible();
-    await page.getByTestId('dialogue-topic-amulet').click();
+    await expect(page.getByTestId('dialogue-panel')).toHaveAttribute('data-portrait-id', '185');
+    await expect(page.getByTestId('dialogue-transcript')).toContainText('GOVERNOR IS VERY CONCERNED');
+    await page.getByTestId('dialogue-topic-blackwing').click();
+    await expect(page.getByTestId('dialogue-transcript')).toContainText('LARGE QUANTITIES OF NUORE');
     await page.getByTestId('dialogue-close-btn').click();
 
     await page.getByTestId('hud-battle-btn').click();

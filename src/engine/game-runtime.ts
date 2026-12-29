@@ -61,9 +61,19 @@ import {
 import { BOOK1_EPILOGUE_SCRIPT, BOOK1_PROLOGUE_SCRIPT } from './book1-cutscenes';
 import { generateBook1Chronicle } from './book1-quests';
 import { BOOK2_ENDING_CUTSCENE } from './book2-cutscenes';
-import { generateBook2Chronicle } from './book2-dialogue';
+import {
+  Book2DialogueEngine,
+  generateBook2Chronicle,
+  type Book2ConvosJson,
+  type Book2NpcsJson,
+} from './book2-dialogue';
 import { BOOK3_FINALE_CUTSCENE } from './book3-cutscenes';
-import { generateBook3Chronicle } from './book3-dialogue';
+import {
+  Book3DialogueEngine,
+  generateBook3Chronicle,
+  type Book3ConvosJson,
+  type Book3NpcsJson,
+} from './book3-dialogue';
 import { importPartyFromChronicle } from './party-import';
 import { WorldSpawner } from './spawner';
 import { WorldManager } from './world-manager';
@@ -112,6 +122,9 @@ export class GameRuntime {
   readonly activeCutscene = signal<CutsceneScript | null>(null);
   readonly activeCombat = signal<CombatEncounterState | null>(null);
   readonly activeDialogueNpcId = signal<string | null>(null);
+  readonly activeBook23NpcId = signal<number>(1);
+  readonly book2Dialogue = signal<Book2DialogueEngine | null>(null);
+  readonly book3Dialogue = signal<Book3DialogueEngine | null>(null);
 
   readonly saveSlots = signal<SaveSlotMeta[]>([]);
   readonly chronicles = signal<PartyChronicle[]>([]);
@@ -438,6 +451,7 @@ export class GameRuntime {
       const [worldMap, bookEnemies] = await Promise.all([
         loadWorldMap(m, book, targetMapId),
         loadBookEnemies(m, book),
+        this.loadBook23Dialogue(m, book),
       ]);
       if (token !== this.mapLoadToken) return;
 
@@ -545,8 +559,41 @@ export class GameRuntime {
     this.statusLog.value = `Party "${customParty.heroes.map((h) => h.name).join(', ')}" enters Yendor!`;
   }
 
-  openNpcDialogue(npcId: string): void {
+  private async loadBook23Dialogue(manifest: AssetManifest, book: BookId): Promise<void> {
+    if (book === 'book1') return;
+    if (book === 'book2' && this.book2Dialogue.value) return;
+    if (book === 'book3' && this.book3Dialogue.value) return;
+    const dataPaths = manifest.books[book].dataPaths;
+    const npcsPath = dataPaths['npcs'];
+    const convosPath = dataPaths['convos'];
+    if (!npcsPath || !convosPath) return;
+    try {
+      const [npcsRes, convosRes] = await Promise.all([
+        fetch(`./assets/${npcsPath.replace(/^\.?\//, '')}`),
+        fetch(`./assets/${convosPath.replace(/^\.?\//, '')}`),
+      ]);
+      if (!npcsRes.ok || !convosRes.ok) return;
+      if (book === 'book2') {
+        const [npcsJson, convosJson] = (await Promise.all([
+          npcsRes.json(),
+          convosRes.json(),
+        ])) as [Book2NpcsJson, Book2ConvosJson];
+        this.book2Dialogue.value = new Book2DialogueEngine(npcsJson, convosJson);
+      } else {
+        const [npcsJson, convosJson] = (await Promise.all([
+          npcsRes.json(),
+          convosRes.json(),
+        ])) as [Book3NpcsJson, Book3ConvosJson];
+        this.book3Dialogue.value = new Book3DialogueEngine(npcsJson, convosJson);
+      }
+    } catch {
+      // Optional fallback to canonical dialogue profile
+    }
+  }
+
+  openNpcDialogue(npcId: string, book23NpcIndex = 1): void {
     this.activeDialogueNpcId.value = npcId;
+    this.activeBook23NpcId.value = book23NpcIndex;
     this.activeModal.value = 'dialogue';
     this.statusLog.value = `Speaking with ${npcId}.`;
   }
