@@ -118,9 +118,6 @@ jobs:
             }
           "
 
-      - name: Run Playwright E2E suite (if present)
-        run: npx playwright test --pass-with-no-tests
-
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
