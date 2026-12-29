@@ -1,0 +1,2161 @@
+{
+  "count": 308,
+  "ranges": [
+    {
+      "description": "yourself.",
+      "index": 0,
+      "maxTile": 0,
+      "minTile": 0,
+      "sheet": 0
+    },
+    {
+      "description": "grass.",
+      "index": 1,
+      "maxTile": 26,
+      "minTile": 0,
+      "sheet": 2
+    },
+    {
+      "description": "a cave entrance.",
+      "index": 2,
+      "maxTile": 27,
+      "minTile": 27,
+      "sheet": 2
+    },
+    {
+      "description": "grass.",
+      "index": 3,
+      "maxTile": 40,
+      "minTile": 28,
+      "sheet": 2
+    },
+    {
+      "description": "dirt.",
+      "index": 4,
+      "maxTile": 77,
+      "minTile": 41,
+      "sheet": 2
+    },
+    {
+      "description": "water.",
+      "index": 5,
+      "maxTile": 79,
+      "minTile": 78,
+      "sheet": 2
+    },
+    {
+      "description": "grass.",
+      "index": 6,
+      "maxTile": 96,
+      "minTile": 80,
+      "sheet": 2
+    },
+    {
+      "description": "water.",
+      "index": 7,
+      "maxTile": 97,
+      "minTile": 97,
+      "sheet": 2
+    },
+    {
+      "description": "grass.",
+      "index": 8,
+      "maxTile": 101,
+      "minTile": 98,
+      "sheet": 2
+    },
+    {
+      "description": "dirt.",
+      "index": 9,
+      "maxTile": 118,
+      "minTile": 102,
+      "sheet": 2
+    },
+    {
+      "description": "water.",
+      "index": 10,
+      "maxTile": 119,
+      "minTile": 119,
+      "sheet": 2
+    },
+    {
+      "description": "dirt.",
+      "index": 11,
+      "maxTile": 123,
+      "minTile": 120,
+      "sheet": 2
+    },
+    {
+      "description": "marsh.",
+      "index": 12,
+      "maxTile": 147,
+      "minTile": 124,
+      "sheet": 2
+    },
+    {
+      "description": "swamp.",
+      "index": 13,
+      "maxTile": 148,
+      "minTile": 148,
+      "sheet": 2
+    },
+    {
+      "description": "marsh.",
+      "index": 14,
+      "maxTile": 165,
+      "minTile": 149,
+      "sheet": 2
+    },
+    {
+      "description": "swamp.",
+      "index": 15,
+      "maxTile": 166,
+      "minTile": 166,
+      "sheet": 2
+    },
+    {
+      "description": "marsh.",
+      "index": 16,
+      "maxTile": 170,
+      "minTile": 167,
+      "sheet": 2
+    },
+    {
+      "description": "a tree.",
+      "index": 17,
+      "maxTile": 176,
+      "minTile": 171,
+      "sheet": 2
+    },
+    {
+      "description": "grass.",
+      "index": 18,
+      "maxTile": 177,
+      "minTile": 177,
+      "sheet": 2
+    },
+    {
+      "description": "some small rocks.",
+      "index": 19,
+      "maxTile": 178,
+      "minTile": 178,
+      "sheet": 2
+    },
+    {
+      "description": "a small branch.",
+      "index": 20,
+      "maxTile": 179,
+      "minTile": 179,
+      "sheet": 2
+    },
+    {
+      "description": "a tree.",
+      "index": 21,
+      "maxTile": 192,
+      "minTile": 180,
+      "sheet": 2
+    },
+    {
+      "description": "some small rocks.",
+      "index": 22,
+      "maxTile": 194,
+      "minTile": 193,
+      "sheet": 2
+    },
+    {
+      "description": "a small branch.",
+      "index": 23,
+      "maxTile": 196,
+      "minTile": 195,
+      "sheet": 2
+    },
+    {
+      "description": "a large rock.",
+      "index": 24,
+      "maxTile": 197,
+      "minTile": 197,
+      "sheet": 2
+    },
+    {
+      "description": "some small rocks.",
+      "index": 25,
+      "maxTile": 198,
+      "minTile": 198,
+      "sheet": 2
+    },
+    {
+      "description": "a small branch.",
+      "index": 26,
+      "maxTile": 199,
+      "minTile": 199,
+      "sheet": 2
+    },
+    {
+      "description": "a tree.",
+      "index": 27,
+      "maxTile": 204,
+      "minTile": 200,
+      "sheet": 2
+    },
+    {
+      "description": "a cactus.",
+      "index": 28,
+      "maxTile": 209,
+      "minTile": 205,
+      "sheet": 2
+    },
+    {
+      "description": "a tree.",
+      "index": 29,
+      "maxTile": 212,
+      "minTile": 210,
+      "sheet": 2
+    },
+    {
+      "description": "some small rocks.",
+      "index": 30,
+      "maxTile": 214,
+      "minTile": 213,
+      "sheet": 2
+    },
+    {
+      "description": "some small rocks.",
+      "index": 31,
+      "maxTile": 216,
+      "minTile": 215,
+      "sheet": 2
+    },
+    {
+      "description": "a large rock.",
+      "index": 32,
+      "maxTile": 217,
+      "minTile": 217,
+      "sheet": 2
+    },
+    {
+      "description": "some small rocks.",
+      "index": 33,
+      "maxTile": 218,
+      "minTile": 218,
+      "sheet": 2
+    },
+    {
+      "description": "a small branch.",
+      "index": 34,
+      "maxTile": 219,
+      "minTile": 219,
+      "sheet": 2
+    },
+    {
+      "description": "a tree.",
+      "index": 35,
+      "maxTile": 227,
+      "minTile": 220,
+      "sheet": 2
+    },
+    {
+      "description": "a bush.",
+      "index": 36,
+      "maxTile": 229,
+      "minTile": 228,
+      "sheet": 2
+    },
+    {
+      "description": "a tree.",
+      "index": 37,
+      "maxTile": 235,
+      "minTile": 230,
+      "sheet": 2
+    },
+    {
+      "description": "a bush.",
+      "index": 38,
+      "maxTile": 239,
+      "minTile": 236,
+      "sheet": 2
+    },
+    {
+      "description": "grass.",
+      "index": 39,
+      "maxTile": 240,
+      "minTile": 240,
+      "sheet": 2
+    },
+    {
+      "description": "a tree.",
+      "index": 40,
+      "maxTile": 245,
+      "minTile": 241,
+      "sheet": 2
+    },
+    {
+      "description": "a bush.",
+      "index": 41,
+      "maxTile": 249,
+      "minTile": 246,
+      "sheet": 2
+    },
+    {
+      "description": "a tree.",
+      "index": 42,
+      "maxTile": 255,
+      "minTile": 250,
+      "sheet": 2
+    },
+    {
+      "description": "a bush.",
+      "index": 43,
+      "maxTile": 259,
+      "minTile": 256,
+      "sheet": 2
+    },
+    {
+      "description": "a cactus.",
+      "index": 44,
+      "maxTile": 272,
+      "minTile": 260,
+      "sheet": 2
+    },
+    {
+      "description": "a dead tree.",
+      "index": 45,
+      "maxTile": 299,
+      "minTile": 273,
+      "sheet": 2
+    },
+    {
+      "description": "a cliffside.",
+      "index": 46,
+      "maxTile": 312,
+      "minTile": 300,
+      "sheet": 2
+    },
+    {
+      "description": "a tree.",
+      "index": 47,
+      "maxTile": 319,
+      "minTile": 313,
+      "sheet": 2
+    },
+    {
+      "description": "a cave entrance.",
+      "index": 48,
+      "maxTile": 320,
+      "minTile": 320,
+      "sheet": 2
+    },
+    {
+      "description": "the mist..",
+      "index": 49,
+      "maxTile": 325,
+      "minTile": 321,
+      "sheet": 2
+    },
+    {
+      "description": "the mist..",
+      "index": 50,
+      "maxTile": 334,
+      "minTile": 330,
+      "sheet": 2
+    },
+    {
+      "description": "a mine entrance.",
+      "index": 51,
+      "maxTile": 344,
+      "minTile": 339,
+      "sheet": 2
+    },
+    {
+      "description": "a cliffedge.",
+      "index": 52,
+      "maxTile": 348,
+      "minTile": 345,
+      "sheet": 2
+    },
+    {
+      "description": "dirt.",
+      "index": 53,
+      "maxTile": 365,
+      "minTile": 349,
+      "sheet": 2
+    },
+    {
+      "description": "grass.",
+      "index": 54,
+      "maxTile": 366,
+      "minTile": 366,
+      "sheet": 2
+    },
+    {
+      "description": "dirt.",
+      "index": 55,
+      "maxTile": 370,
+      "minTile": 367,
+      "sheet": 2
+    },
+    {
+      "description": "grass.",
+      "index": 56,
+      "maxTile": 374,
+      "minTile": 371,
+      "sheet": 2
+    },
+    {
+      "description": "swamp.",
+      "index": 57,
+      "maxTile": 375,
+      "minTile": 375,
+      "sheet": 2
+    },
+    {
+      "description": "grass.",
+      "index": 58,
+      "maxTile": 377,
+      "minTile": 376,
+      "sheet": 2
+    },
+    {
+      "description": "a tree.",
+      "index": 59,
+      "maxTile": 381,
+      "minTile": 378,
+      "sheet": 2
+    },
+    {
+      "description": "a small branch.",
+      "index": 60,
+      "maxTile": 382,
+      "minTile": 382,
+      "sheet": 2
+    },
+    {
+      "description": "a large rock.",
+      "index": 61,
+      "maxTile": 383,
+      "minTile": 383,
+      "sheet": 2
+    },
+    {
+      "description": "some small rocks.",
+      "index": 62,
+      "maxTile": 384,
+      "minTile": 384,
+      "sheet": 2
+    },
+    {
+      "description": "a bush.",
+      "index": 63,
+      "maxTile": 385,
+      "minTile": 385,
+      "sheet": 2
+    },
+    {
+      "description": "the mist..",
+      "index": 64,
+      "maxTile": 429,
+      "minTile": 386,
+      "sheet": 2
+    },
+    {
+      "description": "a cave entrance.",
+      "index": 65,
+      "maxTile": 433,
+      "minTile": 430,
+      "sheet": 2
+    },
+    {
+      "description": "lava.",
+      "index": 66,
+      "maxTile": 455,
+      "minTile": 434,
+      "sheet": 2
+    },
+    {
+      "description": "lava.",
+      "index": 67,
+      "maxTile": 480,
+      "minTile": 480,
+      "sheet": 2
+    },
+    {
+      "description": "the great red gem.",
+      "index": 68,
+      "maxTile": 639,
+      "minTile": 639,
+      "sheet": 2
+    },
+    {
+      "description": "a pile of bones.",
+      "index": 69,
+      "maxTile": 658,
+      "minTile": 658,
+      "sheet": 2
+    },
+    {
+      "description": "an empty pedestal.",
+      "index": 70,
+      "maxTile": 679,
+      "minTile": 679,
+      "sheet": 2
+    },
+    {
+      "description": "the healing stone.",
+      "index": 71,
+      "maxTile": 680,
+      "minTile": 680,
+      "sheet": 2
+    },
+    {
+      "description": "the hourglass.",
+      "index": 72,
+      "maxTile": 683,
+      "minTile": 683,
+      "sheet": 2
+    },
+    {
+      "description": "a hole in the wall.",
+      "index": 73,
+      "maxTile": 686,
+      "minTile": 686,
+      "sheet": 2
+    },
+    {
+      "description": "Zamora's orb",
+      "index": 74,
+      "maxTile": 693,
+      "minTile": 693,
+      "sheet": 2
+    },
+    {
+      "description": "an empty table.",
+      "index": 75,
+      "maxTile": 696,
+      "minTile": 696,
+      "sheet": 2
+    },
+    {
+      "description": "Zamora's journal.",
+      "index": 76,
+      "maxTile": 740,
+      "minTile": 740,
+      "sheet": 2
+    },
+    {
+      "description": "a bottle of wine.",
+      "index": 77,
+      "maxTile": 743,
+      "minTile": 743,
+      "sheet": 2
+    },
+    {
+      "description": "a stone barrier.",
+      "index": 78,
+      "maxTile": 779,
+      "minTile": 779,
+      "sheet": 2
+    },
+    {
+      "description": "a bridge.",
+      "index": 79,
+      "maxTile": 780,
+      "minTile": 780,
+      "sheet": 2
+    },
+    {
+      "description": "a guardian.",
+      "index": 80,
+      "maxTile": 997,
+      "minTile": 992,
+      "sheet": 2
+    },
+    {
+      "description": "a wooden floor.",
+      "index": 81,
+      "maxTile": 0,
+      "minTile": 0,
+      "sheet": 3
+    },
+    {
+      "description": "a brick floor.",
+      "index": 82,
+      "maxTile": 1,
+      "minTile": 1,
+      "sheet": 3
+    },
+    {
+      "description": "a tiled floor.",
+      "index": 83,
+      "maxTile": 2,
+      "minTile": 2,
+      "sheet": 3
+    },
+    {
+      "description": "a stone floor.",
+      "index": 84,
+      "maxTile": 3,
+      "minTile": 3,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 85,
+      "maxTile": 40,
+      "minTile": 4,
+      "sheet": 3
+    },
+    {
+      "description": "grass.",
+      "index": 86,
+      "maxTile": 42,
+      "minTile": 41,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 87,
+      "maxTile": 44,
+      "minTile": 43,
+      "sheet": 3
+    },
+    {
+      "description": "grass.",
+      "index": 88,
+      "maxTile": 45,
+      "minTile": 45,
+      "sheet": 3
+    },
+    {
+      "description": "dirt.",
+      "index": 89,
+      "maxTile": 46,
+      "minTile": 46,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 90,
+      "maxTile": 47,
+      "minTile": 47,
+      "sheet": 3
+    },
+    {
+      "description": "nothing.",
+      "index": 91,
+      "maxTile": 48,
+      "minTile": 48,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 92,
+      "maxTile": 49,
+      "minTile": 49,
+      "sheet": 3
+    },
+    {
+      "description": "dirt.",
+      "index": 93,
+      "maxTile": 51,
+      "minTile": 50,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 94,
+      "maxTile": 53,
+      "minTile": 52,
+      "sheet": 3
+    },
+    {
+      "description": "dirt.",
+      "index": 95,
+      "maxTile": 54,
+      "minTile": 54,
+      "sheet": 3
+    },
+    {
+      "description": "a wooden floor.",
+      "index": 96,
+      "maxTile": 55,
+      "minTile": 55,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 97,
+      "maxTile": 56,
+      "minTile": 56,
+      "sheet": 3
+    },
+    {
+      "description": "a flagpole.",
+      "index": 98,
+      "maxTile": 57,
+      "minTile": 57,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 99,
+      "maxTile": 58,
+      "minTile": 58,
+      "sheet": 3
+    },
+    {
+      "description": "a wooden floor.",
+      "index": 100,
+      "maxTile": 60,
+      "minTile": 59,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 101,
+      "maxTile": 62,
+      "minTile": 61,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 102,
+      "maxTile": 63,
+      "minTile": 63,
+      "sheet": 3
+    },
+    {
+      "description": "a brick floor.",
+      "index": 103,
+      "maxTile": 64,
+      "minTile": 64,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 104,
+      "maxTile": 65,
+      "minTile": 65,
+      "sheet": 3
+    },
+    {
+      "description": "firewood.",
+      "index": 105,
+      "maxTile": 66,
+      "minTile": 66,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 106,
+      "maxTile": 67,
+      "minTile": 67,
+      "sheet": 3
+    },
+    {
+      "description": "a brick floor.",
+      "index": 107,
+      "maxTile": 69,
+      "minTile": 68,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 108,
+      "maxTile": 71,
+      "minTile": 70,
+      "sheet": 3
+    },
+    {
+      "description": "a brick floor.",
+      "index": 109,
+      "maxTile": 72,
+      "minTile": 72,
+      "sheet": 3
+    },
+    {
+      "description": "a tiled floor.",
+      "index": 110,
+      "maxTile": 73,
+      "minTile": 73,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 111,
+      "maxTile": 74,
+      "minTile": 74,
+      "sheet": 3
+    },
+    {
+      "description": "firewood.",
+      "index": 112,
+      "maxTile": 75,
+      "minTile": 75,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 113,
+      "maxTile": 76,
+      "minTile": 76,
+      "sheet": 3
+    },
+    {
+      "description": "a tiled floor.",
+      "index": 114,
+      "maxTile": 78,
+      "minTile": 77,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 115,
+      "maxTile": 80,
+      "minTile": 79,
+      "sheet": 3
+    },
+    {
+      "description": "a tiled floor.",
+      "index": 116,
+      "maxTile": 81,
+      "minTile": 81,
+      "sheet": 3
+    },
+    {
+      "description": "firewood.",
+      "index": 117,
+      "maxTile": 84,
+      "minTile": 84,
+      "sheet": 3
+    },
+    {
+      "description": "a doorway.",
+      "index": 118,
+      "maxTile": 108,
+      "minTile": 91,
+      "sheet": 3
+    },
+    {
+      "description": "a wooden door.",
+      "index": 119,
+      "maxTile": 112,
+      "minTile": 109,
+      "sheet": 3
+    },
+    {
+      "description": "a steel door.",
+      "index": 120,
+      "maxTile": 116,
+      "minTile": 113,
+      "sheet": 3
+    },
+    {
+      "description": "a steel gate.",
+      "index": 121,
+      "maxTile": 119,
+      "minTile": 117,
+      "sheet": 3
+    },
+    {
+      "description": "a bale of hay.",
+      "index": 122,
+      "maxTile": 121,
+      "minTile": 120,
+      "sheet": 3
+    },
+    {
+      "description": "a hitching rail.",
+      "index": 123,
+      "maxTile": 124,
+      "minTile": 122,
+      "sheet": 3
+    },
+    {
+      "description": "a wooden door.",
+      "index": 124,
+      "maxTile": 126,
+      "minTile": 126,
+      "sheet": 3
+    },
+    {
+      "description": "a steel door.",
+      "index": 125,
+      "maxTile": 127,
+      "minTile": 127,
+      "sheet": 3
+    },
+    {
+      "description": "grass.",
+      "index": 126,
+      "maxTile": 128,
+      "minTile": 128,
+      "sheet": 3
+    },
+    {
+      "description": "a water well.",
+      "index": 127,
+      "maxTile": 129,
+      "minTile": 129,
+      "sheet": 3
+    },
+    {
+      "description": "a doorway.",
+      "index": 128,
+      "maxTile": 135,
+      "minTile": 130,
+      "sheet": 3
+    },
+    {
+      "description": "a wooden door.",
+      "index": 129,
+      "maxTile": 136,
+      "minTile": 136,
+      "sheet": 3
+    },
+    {
+      "description": "a steel door.",
+      "index": 130,
+      "maxTile": 137,
+      "minTile": 137,
+      "sheet": 3
+    },
+    {
+      "description": "a water well.",
+      "index": 131,
+      "maxTile": 139,
+      "minTile": 138,
+      "sheet": 3
+    },
+    {
+      "description": "a doorway.",
+      "index": 132,
+      "maxTile": 145,
+      "minTile": 140,
+      "sheet": 3
+    },
+    {
+      "description": "a wooden door.",
+      "index": 133,
+      "maxTile": 146,
+      "minTile": 146,
+      "sheet": 3
+    },
+    {
+      "description": "a steel door.",
+      "index": 134,
+      "maxTile": 147,
+      "minTile": 147,
+      "sheet": 3
+    },
+    {
+      "description": "a water well.",
+      "index": 135,
+      "maxTile": 148,
+      "minTile": 148,
+      "sheet": 3
+    },
+    {
+      "description": "a doorway.",
+      "index": 136,
+      "maxTile": 155,
+      "minTile": 150,
+      "sheet": 3
+    },
+    {
+      "description": "a wooden door.",
+      "index": 137,
+      "maxTile": 156,
+      "minTile": 156,
+      "sheet": 3
+    },
+    {
+      "description": "a steel door.",
+      "index": 138,
+      "maxTile": 157,
+      "minTile": 157,
+      "sheet": 3
+    },
+    {
+      "description": "a window.",
+      "index": 139,
+      "maxTile": 161,
+      "minTile": 158,
+      "sheet": 3
+    },
+    {
+      "description": "a stained glass.",
+      "index": 140,
+      "maxTile": 164,
+      "minTile": 162,
+      "sheet": 3
+    },
+    {
+      "description": "a window.",
+      "index": 141,
+      "maxTile": 169,
+      "minTile": 165,
+      "sheet": 3
+    },
+    {
+      "description": "a stained glass.",
+      "index": 142,
+      "maxTile": 172,
+      "minTile": 170,
+      "sheet": 3
+    },
+    {
+      "description": "a window.",
+      "index": 143,
+      "maxTile": 173,
+      "minTile": 173,
+      "sheet": 3
+    },
+    {
+      "description": "a wooden fence.",
+      "index": 144,
+      "maxTile": 179,
+      "minTile": 174,
+      "sheet": 3
+    },
+    {
+      "description": "a wooden gate.",
+      "index": 145,
+      "maxTile": 185,
+      "minTile": 180,
+      "sheet": 3
+    },
+    {
+      "description": "a wooden fence.",
+      "index": 146,
+      "maxTile": 187,
+      "minTile": 186,
+      "sheet": 3
+    },
+    {
+      "description": "a wooden post.",
+      "index": 147,
+      "maxTile": 190,
+      "minTile": 188,
+      "sheet": 3
+    },
+    {
+      "description": "a wooden rail.",
+      "index": 148,
+      "maxTile": 191,
+      "minTile": 191,
+      "sheet": 3
+    },
+    {
+      "description": "a trap door.",
+      "index": 149,
+      "maxTile": 192,
+      "minTile": 192,
+      "sheet": 3
+    },
+    {
+      "description": "a wooden platform.",
+      "index": 150,
+      "maxTile": 201,
+      "minTile": 193,
+      "sheet": 3
+    },
+    {
+      "description": "a rug.",
+      "index": 151,
+      "maxTile": 205,
+      "minTile": 202,
+      "sheet": 3
+    },
+    {
+      "description": "a platform.",
+      "index": 152,
+      "maxTile": 213,
+      "minTile": 206,
+      "sheet": 3
+    },
+    {
+      "description": "a book.",
+      "index": 153,
+      "maxTile": 214,
+      "minTile": 214,
+      "sheet": 3
+    },
+    {
+      "description": "a table.",
+      "index": 154,
+      "maxTile": 217,
+      "minTile": 215,
+      "sheet": 3
+    },
+    {
+      "description": "a mug.",
+      "index": 155,
+      "maxTile": 218,
+      "minTile": 218,
+      "sheet": 3
+    },
+    {
+      "description": "a bottle and a mug.",
+      "index": 156,
+      "maxTile": 219,
+      "minTile": 219,
+      "sheet": 3
+    },
+    {
+      "description": "a bottle.",
+      "index": 157,
+      "maxTile": 220,
+      "minTile": 220,
+      "sheet": 3
+    },
+    {
+      "description": "a table.",
+      "index": 158,
+      "maxTile": 226,
+      "minTile": 221,
+      "sheet": 3
+    },
+    {
+      "description": "a bench.",
+      "index": 159,
+      "maxTile": 238,
+      "minTile": 227,
+      "sheet": 3
+    },
+    {
+      "description": "a stool.",
+      "index": 160,
+      "maxTile": 241,
+      "minTile": 239,
+      "sheet": 3
+    },
+    {
+      "description": "jail bars.",
+      "index": 161,
+      "maxTile": 247,
+      "minTile": 242,
+      "sheet": 3
+    },
+    {
+      "description": "jail bars.",
+      "index": 162,
+      "maxTile": 247,
+      "minTile": 242,
+      "sheet": 3
+    },
+    {
+      "description": "a gravemarker.",
+      "index": 163,
+      "maxTile": 257,
+      "minTile": 248,
+      "sheet": 3
+    },
+    {
+      "description": "a counter.",
+      "index": 164,
+      "maxTile": 273,
+      "minTile": 258,
+      "sheet": 3
+    },
+    {
+      "description": "a book.",
+      "index": 165,
+      "maxTile": 274,
+      "minTile": 274,
+      "sheet": 3
+    },
+    {
+      "description": "a bottle and a mug.",
+      "index": 166,
+      "maxTile": 275,
+      "minTile": 275,
+      "sheet": 3
+    },
+    {
+      "description": "a mug.",
+      "index": 167,
+      "maxTile": 276,
+      "minTile": 276,
+      "sheet": 3
+    },
+    {
+      "description": "a money box.",
+      "index": 168,
+      "maxTile": 277,
+      "minTile": 277,
+      "sheet": 3
+    },
+    {
+      "description": "various weapons.",
+      "index": 169,
+      "maxTile": 282,
+      "minTile": 278,
+      "sheet": 3
+    },
+    {
+      "description": "some assorted armor.",
+      "index": 170,
+      "maxTile": 287,
+      "minTile": 283,
+      "sheet": 3
+    },
+    {
+      "description": "a suit of armor.",
+      "index": 171,
+      "maxTile": 288,
+      "minTile": 288,
+      "sheet": 3
+    },
+    {
+      "description": "mugs.",
+      "index": 172,
+      "maxTile": 289,
+      "minTile": 289,
+      "sheet": 3
+    },
+    {
+      "description": "bottles.",
+      "index": 173,
+      "maxTile": 291,
+      "minTile": 290,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 174,
+      "maxTile": 292,
+      "minTile": 292,
+      "sheet": 3
+    },
+    {
+      "description": "a barrel.",
+      "index": 175,
+      "maxTile": 293,
+      "minTile": 293,
+      "sheet": 3
+    },
+    {
+      "description": "a crucible.",
+      "index": 176,
+      "maxTile": 294,
+      "minTile": 294,
+      "sheet": 3
+    },
+    {
+      "description": "various potions.",
+      "index": 177,
+      "maxTile": 295,
+      "minTile": 295,
+      "sheet": 3
+    },
+    {
+      "description": "a storage box.",
+      "index": 178,
+      "maxTile": 296,
+      "minTile": 296,
+      "sheet": 3
+    },
+    {
+      "description": "candles.",
+      "index": 179,
+      "maxTile": 297,
+      "minTile": 297,
+      "sheet": 3
+    },
+    {
+      "description": "sacks.",
+      "index": 180,
+      "maxTile": 298,
+      "minTile": 298,
+      "sheet": 3
+    },
+    {
+      "description": "torches.",
+      "index": 181,
+      "maxTile": 299,
+      "minTile": 299,
+      "sheet": 3
+    },
+    {
+      "description": "some rope.",
+      "index": 182,
+      "maxTile": 300,
+      "minTile": 300,
+      "sheet": 3
+    },
+    {
+      "description": "a book.",
+      "index": 183,
+      "maxTile": 301,
+      "minTile": 301,
+      "sheet": 3
+    },
+    {
+      "description": "a bottle and a mug.",
+      "index": 184,
+      "maxTile": 302,
+      "minTile": 302,
+      "sheet": 3
+    },
+    {
+      "description": "a mug.",
+      "index": 185,
+      "maxTile": 303,
+      "minTile": 303,
+      "sheet": 3
+    },
+    {
+      "description": "a money box.",
+      "index": 186,
+      "maxTile": 304,
+      "minTile": 304,
+      "sheet": 3
+    },
+    {
+      "description": "various weapons.",
+      "index": 187,
+      "maxTile": 309,
+      "minTile": 305,
+      "sheet": 3
+    },
+    {
+      "description": "some assorted armor.",
+      "index": 188,
+      "maxTile": 314,
+      "minTile": 310,
+      "sheet": 3
+    },
+    {
+      "description": "mugs.",
+      "index": 189,
+      "maxTile": 315,
+      "minTile": 315,
+      "sheet": 3
+    },
+    {
+      "description": "bottles.",
+      "index": 190,
+      "maxTile": 317,
+      "minTile": 316,
+      "sheet": 3
+    },
+    {
+      "description": "a barrel.",
+      "index": 191,
+      "maxTile": 318,
+      "minTile": 318,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 192,
+      "maxTile": 319,
+      "minTile": 319,
+      "sheet": 3
+    },
+    {
+      "description": "a crucible.",
+      "index": 193,
+      "maxTile": 320,
+      "minTile": 320,
+      "sheet": 3
+    },
+    {
+      "description": "various potions.",
+      "index": 194,
+      "maxTile": 321,
+      "minTile": 321,
+      "sheet": 3
+    },
+    {
+      "description": "a storage box.",
+      "index": 195,
+      "maxTile": 322,
+      "minTile": 322,
+      "sheet": 3
+    },
+    {
+      "description": "candles.",
+      "index": 196,
+      "maxTile": 323,
+      "minTile": 323,
+      "sheet": 3
+    },
+    {
+      "description": "sacks.",
+      "index": 197,
+      "maxTile": 324,
+      "minTile": 324,
+      "sheet": 3
+    },
+    {
+      "description": "torches.",
+      "index": 198,
+      "maxTile": 325,
+      "minTile": 325,
+      "sheet": 3
+    },
+    {
+      "description": "a water basin.",
+      "index": 199,
+      "maxTile": 326,
+      "minTile": 326,
+      "sheet": 3
+    },
+    {
+      "description": "a mug.",
+      "index": 200,
+      "maxTile": 327,
+      "minTile": 327,
+      "sheet": 3
+    },
+    {
+      "description": "a water basin.",
+      "index": 201,
+      "maxTile": 328,
+      "minTile": 328,
+      "sheet": 3
+    },
+    {
+      "description": "a mug.",
+      "index": 202,
+      "maxTile": 329,
+      "minTile": 329,
+      "sheet": 3
+    },
+    {
+      "description": "a water basin.",
+      "index": 203,
+      "maxTile": 330,
+      "minTile": 330,
+      "sheet": 3
+    },
+    {
+      "description": "a mug.",
+      "index": 204,
+      "maxTile": 332,
+      "minTile": 331,
+      "sheet": 3
+    },
+    {
+      "description": "a water basin.",
+      "index": 205,
+      "maxTile": 333,
+      "minTile": 333,
+      "sheet": 3
+    },
+    {
+      "description": "a mug.",
+      "index": 206,
+      "maxTile": 334,
+      "minTile": 334,
+      "sheet": 3
+    },
+    {
+      "description": "a water basin.",
+      "index": 207,
+      "maxTile": 335,
+      "minTile": 335,
+      "sheet": 3
+    },
+    {
+      "description": "a mug.",
+      "index": 208,
+      "maxTile": 336,
+      "minTile": 336,
+      "sheet": 3
+    },
+    {
+      "description": "a water basin.",
+      "index": 209,
+      "maxTile": 337,
+      "minTile": 337,
+      "sheet": 3
+    },
+    {
+      "description": "a mug.",
+      "index": 210,
+      "maxTile": 338,
+      "minTile": 338,
+      "sheet": 3
+    },
+    {
+      "description": "a water basin.",
+      "index": 211,
+      "maxTile": 339,
+      "minTile": 339,
+      "sheet": 3
+    },
+    {
+      "description": "a shelf.",
+      "index": 212,
+      "maxTile": 355,
+      "minTile": 340,
+      "sheet": 3
+    },
+    {
+      "description": "various books.",
+      "index": 213,
+      "maxTile": 358,
+      "minTile": 356,
+      "sheet": 3
+    },
+    {
+      "description": "alchemist supplies.",
+      "index": 214,
+      "maxTile": 359,
+      "minTile": 359,
+      "sheet": 3
+    },
+    {
+      "description": "various scrolls.",
+      "index": 215,
+      "maxTile": 360,
+      "minTile": 360,
+      "sheet": 3
+    },
+    {
+      "description": "various books.",
+      "index": 216,
+      "maxTile": 361,
+      "minTile": 361,
+      "sheet": 3
+    },
+    {
+      "description": "a map.",
+      "index": 217,
+      "maxTile": 362,
+      "minTile": 362,
+      "sheet": 3
+    },
+    {
+      "description": "a shelf.",
+      "index": 218,
+      "maxTile": 379,
+      "minTile": 363,
+      "sheet": 3
+    },
+    {
+      "description": "various books.",
+      "index": 219,
+      "maxTile": 382,
+      "minTile": 380,
+      "sheet": 3
+    },
+    {
+      "description": "alchemist supplies.",
+      "index": 220,
+      "maxTile": 383,
+      "minTile": 383,
+      "sheet": 3
+    },
+    {
+      "description": "various scrolls.",
+      "index": 221,
+      "maxTile": 384,
+      "minTile": 384,
+      "sheet": 3
+    },
+    {
+      "description": "various books.",
+      "index": 222,
+      "maxTile": 385,
+      "minTile": 385,
+      "sheet": 3
+    },
+    {
+      "description": "a cross.",
+      "index": 223,
+      "maxTile": 387,
+      "minTile": 386,
+      "sheet": 3
+    },
+    {
+      "description": "a rug.",
+      "index": 224,
+      "maxTile": 399,
+      "minTile": 388,
+      "sheet": 3
+    },
+    {
+      "description": "a tapestry.",
+      "index": 225,
+      "maxTile": 407,
+      "minTile": 400,
+      "sheet": 3
+    },
+    {
+      "description": "a staircase.",
+      "index": 226,
+      "maxTile": 417,
+      "minTile": 408,
+      "sheet": 3
+    },
+    {
+      "description": "a wooden floor.",
+      "index": 227,
+      "maxTile": 419,
+      "minTile": 418,
+      "sheet": 3
+    },
+    {
+      "description": "a staircase.",
+      "index": 228,
+      "maxTile": 421,
+      "minTile": 420,
+      "sheet": 3
+    },
+    {
+      "description": "a fireplace.",
+      "index": 229,
+      "maxTile": 424,
+      "minTile": 422,
+      "sheet": 3
+    },
+    {
+      "description": "a bed.",
+      "index": 230,
+      "maxTile": 441,
+      "minTile": 425,
+      "sheet": 3
+    },
+    {
+      "description": "a chest.",
+      "index": 231,
+      "maxTile": 447,
+      "minTile": 442,
+      "sheet": 3
+    },
+    {
+      "description": "a crate.",
+      "index": 232,
+      "maxTile": 469,
+      "minTile": 448,
+      "sheet": 3
+    },
+    {
+      "description": "a barrel.",
+      "index": 233,
+      "maxTile": 477,
+      "minTile": 470,
+      "sheet": 3
+    },
+    {
+      "description": "a counter.",
+      "index": 234,
+      "maxTile": 479,
+      "minTile": 478,
+      "sheet": 3
+    },
+    {
+      "description": "a fireplace.",
+      "index": 235,
+      "maxTile": 482,
+      "minTile": 480,
+      "sheet": 3
+    },
+    {
+      "description": "the mist..",
+      "index": 236,
+      "maxTile": 483,
+      "minTile": 483,
+      "sheet": 3
+    },
+    {
+      "description": "a table.",
+      "index": 237,
+      "maxTile": 486,
+      "minTile": 484,
+      "sheet": 3
+    },
+    {
+      "description": "a stool.",
+      "index": 238,
+      "maxTile": 487,
+      "minTile": 487,
+      "sheet": 3
+    },
+    {
+      "description": "a money box.",
+      "index": 239,
+      "maxTile": 488,
+      "minTile": 488,
+      "sheet": 3
+    },
+    {
+      "description": "some horseshoes.",
+      "index": 240,
+      "maxTile": 489,
+      "minTile": 489,
+      "sheet": 3
+    },
+    {
+      "description": "various tools.",
+      "index": 241,
+      "maxTile": 490,
+      "minTile": 490,
+      "sheet": 3
+    },
+    {
+      "description": "an anvil.",
+      "index": 242,
+      "maxTile": 491,
+      "minTile": 491,
+      "sheet": 3
+    },
+    {
+      "description": "a mine wall.",
+      "index": 243,
+      "maxTile": 504,
+      "minTile": 492,
+      "sheet": 3
+    },
+    {
+      "description": "a cave entrance.",
+      "index": 244,
+      "maxTile": 505,
+      "minTile": 505,
+      "sheet": 3
+    },
+    {
+      "description": "a mine wall.",
+      "index": 245,
+      "maxTile": 509,
+      "minTile": 506,
+      "sheet": 3
+    },
+    {
+      "description": "track.",
+      "index": 246,
+      "maxTile": 519,
+      "minTile": 510,
+      "sheet": 3
+    },
+    {
+      "description": "a mine entrance.",
+      "index": 247,
+      "maxTile": 525,
+      "minTile": 520,
+      "sheet": 3
+    },
+    {
+      "description": "a large rock.",
+      "index": 248,
+      "maxTile": 527,
+      "minTile": 526,
+      "sheet": 3
+    },
+    {
+      "description": "a giant table.",
+      "index": 249,
+      "maxTile": 538,
+      "minTile": 528,
+      "sheet": 3
+    },
+    {
+      "description": "track.",
+      "index": 250,
+      "maxTile": 539,
+      "minTile": 539,
+      "sheet": 3
+    },
+    {
+      "description": "a giant bed.",
+      "index": 251,
+      "maxTile": 561,
+      "minTile": 540,
+      "sheet": 3
+    },
+    {
+      "description": "jail bars.",
+      "index": 252,
+      "maxTile": 567,
+      "minTile": 562,
+      "sheet": 3
+    },
+    {
+      "description": "track.",
+      "index": 253,
+      "maxTile": 568,
+      "minTile": 568,
+      "sheet": 3
+    },
+    {
+      "description": "a mine entrance.",
+      "index": 254,
+      "maxTile": 569,
+      "minTile": 569,
+      "sheet": 3
+    },
+    {
+      "description": "a giant bed.",
+      "index": 255,
+      "maxTile": 571,
+      "minTile": 570,
+      "sheet": 3
+    },
+    {
+      "description": "jail bars.",
+      "index": 256,
+      "maxTile": 577,
+      "minTile": 572,
+      "sheet": 3
+    },
+    {
+      "description": "a mine entrance.",
+      "index": 257,
+      "maxTile": 580,
+      "minTile": 578,
+      "sheet": 3
+    },
+    {
+      "description": "some Nuore.",
+      "index": 258,
+      "maxTile": 582,
+      "minTile": 581,
+      "sheet": 3
+    },
+    {
+      "description": "a sign THE GREAT HALL.",
+      "index": 259,
+      "maxTile": 586,
+      "minTile": 583,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 260,
+      "maxTile": 588,
+      "minTile": 587,
+      "sheet": 3
+    },
+    {
+      "description": "a window.",
+      "index": 261,
+      "maxTile": 589,
+      "minTile": 589,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 262,
+      "maxTile": 594,
+      "minTile": 590,
+      "sheet": 3
+    },
+    {
+      "description": "a window.",
+      "index": 263,
+      "maxTile": 595,
+      "minTile": 595,
+      "sheet": 3
+    },
+    {
+      "description": "some mining tools.",
+      "index": 264,
+      "maxTile": 599,
+      "minTile": 596,
+      "sheet": 3
+    },
+    {
+      "description": "a cave entrance.",
+      "index": 265,
+      "maxTile": 600,
+      "minTile": 600,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 266,
+      "maxTile": 602,
+      "minTile": 601,
+      "sheet": 3
+    },
+    {
+      "description": "a wooden door.",
+      "index": 267,
+      "maxTile": 603,
+      "minTile": 603,
+      "sheet": 3
+    },
+    {
+      "description": "a steel door.",
+      "index": 268,
+      "maxTile": 604,
+      "minTile": 604,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 269,
+      "maxTile": 606,
+      "minTile": 605,
+      "sheet": 3
+    },
+    {
+      "description": "a wooden door.",
+      "index": 270,
+      "maxTile": 607,
+      "minTile": 607,
+      "sheet": 3
+    },
+    {
+      "description": "a steel door.",
+      "index": 271,
+      "maxTile": 608,
+      "minTile": 608,
+      "sheet": 3
+    },
+    {
+      "description": "a stone wall.",
+      "index": 272,
+      "maxTile": 609,
+      "minTile": 609,
+      "sheet": 3
+    },
+    {
+      "description": "various potions.",
+      "index": 273,
+      "maxTile": 610,
+      "minTile": 610,
+      "sheet": 3
+    },
+    {
+      "description": "a book.",
+      "index": 274,
+      "maxTile": 611,
+      "minTile": 611,
+      "sheet": 3
+    },
+    {
+      "description": "some processed Nuore.",
+      "index": 275,
+      "maxTile": 612,
+      "minTile": 612,
+      "sheet": 3
+    },
+    {
+      "description": "dirt.",
+      "index": 276,
+      "maxTile": 614,
+      "minTile": 613,
+      "sheet": 3
+    },
+    {
+      "description": "a cave entrance.",
+      "index": 277,
+      "maxTile": 618,
+      "minTile": 615,
+      "sheet": 3
+    },
+    {
+      "description": "some ore.",
+      "index": 278,
+      "maxTile": 620,
+      "minTile": 619,
+      "sheet": 3
+    },
+    {
+      "description": "a mound of dirt.",
+      "index": 279,
+      "maxTile": 621,
+      "minTile": 621,
+      "sheet": 3
+    },
+    {
+      "description": "a work of art.",
+      "index": 280,
+      "maxTile": 622,
+      "minTile": 622,
+      "sheet": 3
+    },
+    {
+      "description": "water.",
+      "index": 281,
+      "maxTile": 2,
+      "minTile": 0,
+      "sheet": 5
+    },
+    {
+      "description": "a waterfall.",
+      "index": 282,
+      "maxTile": 9,
+      "minTile": 3,
+      "sheet": 5
+    },
+    {
+      "description": "water.",
+      "index": 283,
+      "maxTile": 13,
+      "minTile": 10,
+      "sheet": 5
+    },
+    {
+      "description": "a large branch.",
+      "index": 284,
+      "maxTile": 76,
+      "minTile": 72,
+      "sheet": 5
+    },
+    {
+      "description": "a large rock.",
+      "index": 285,
+      "maxTile": 77,
+      "minTile": 77,
+      "sheet": 5
+    },
+    {
+      "description": "a dead tree.",
+      "index": 286,
+      "maxTile": 80,
+      "minTile": 80,
+      "sheet": 5
+    },
+    {
+      "description": "water.",
+      "index": 287,
+      "maxTile": 83,
+      "minTile": 83,
+      "sheet": 5
+    },
+    {
+      "description": "a flag.",
+      "index": 288,
+      "maxTile": 105,
+      "minTile": 86,
+      "sheet": 5
+    },
+    {
+      "description": "a candelobra.",
+      "index": 289,
+      "maxTile": 110,
+      "minTile": 110,
+      "sheet": 5
+    },
+    {
+      "description": "a candle.",
+      "index": 290,
+      "maxTile": 122,
+      "minTile": 113,
+      "sheet": 5
+    },
+    {
+      "description": "a fireplace.",
+      "index": 291,
+      "maxTile": 125,
+      "minTile": 125,
+      "sheet": 5
+    },
+    {
+      "description": "a forge.",
+      "index": 292,
+      "maxTile": 128,
+      "minTile": 128,
+      "sheet": 5
+    },
+    {
+      "description": "a giant candelobra.",
+      "index": 293,
+      "maxTile": 132,
+      "minTile": 132,
+      "sheet": 5
+    },
+    {
+      "description": "a giant table.",
+      "index": 294,
+      "maxTile": 133,
+      "minTile": 133,
+      "sheet": 5
+    },
+    {
+      "description": "a torch.",
+      "index": 295,
+      "maxTile": 141,
+      "minTile": 136,
+      "sheet": 5
+    },
+    {
+      "description": "a magic fountain.",
+      "index": 296,
+      "maxTile": 143,
+      "minTile": 142,
+      "sheet": 5
+    },
+    {
+      "description": "dirt.",
+      "index": 297,
+      "maxTile": 144,
+      "minTile": 144,
+      "sheet": 5
+    },
+    {
+      "description": "a magic portal.",
+      "index": 298,
+      "maxTile": 156,
+      "minTile": 149,
+      "sheet": 5
+    },
+    {
+      "description": "a bed.",
+      "index": 299,
+      "maxTile": 172,
+      "minTile": 161,
+      "sheet": 5
+    },
+    {
+      "description": "a doorway.",
+      "index": 300,
+      "maxTile": 227,
+      "minTile": 226,
+      "sheet": 5
+    },
+    {
+      "description": "stone.",
+      "index": 301,
+      "maxTile": 243,
+      "minTile": 243,
+      "sheet": 5
+    },
+    {
+      "description": "a platform.",
+      "index": 302,
+      "maxTile": 244,
+      "minTile": 244,
+      "sheet": 5
+    },
+    {
+      "description": "a mine entrance.",
+      "index": 303,
+      "maxTile": 254,
+      "minTile": 253,
+      "sheet": 5
+    },
+    {
+      "description": "a bed.",
+      "index": 304,
+      "maxTile": 258,
+      "minTile": 255,
+      "sheet": 5
+    },
+    {
+      "description": "a cave entrance.",
+      "index": 305,
+      "maxTile": 262,
+      "minTile": 259,
+      "sheet": 5
+    },
+    {
+      "description": "a lavafall.",
+      "index": 306,
+      "maxTile": 521,
+      "minTile": 480,
+      "sheet": 5
+    },
+    {
+      "description": "an old campsite.",
+      "index": 307,
+      "maxTile": 120,
+      "minTile": 120,
+      "sheet": 7
+    }
+  ]
+}

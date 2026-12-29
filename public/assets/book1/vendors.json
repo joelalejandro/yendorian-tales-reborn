@@ -1,0 +1,580 @@
+{
+  "count": 24,
+  "vendors": [
+    {
+      "exeOffset": 44609,
+      "id": 0,
+      "invalidItemIds": [],
+      "itemIds": [
+        21,
+        22,
+        25,
+        26,
+        27,
+        28,
+        29,
+        64
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        },
+        {
+          "cmd": 2,
+          "label": "SELL"
+        }
+      ],
+      "rawItemCount": 8
+    },
+    {
+      "exeOffset": 44667,
+      "id": 1,
+      "invalidItemIds": [],
+      "itemIds": [
+        16,
+        35,
+        36,
+        38,
+        39,
+        40,
+        42,
+        44,
+        45,
+        46,
+        49,
+        50,
+        84,
+        102
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        },
+        {
+          "cmd": 2,
+          "label": "SELL"
+        }
+      ],
+      "rawItemCount": 14
+    },
+    {
+      "exeOffset": 44737,
+      "id": 2,
+      "invalidItemIds": [],
+      "itemIds": [
+        270,
+        267,
+        19
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        },
+        {
+          "cmd": 2,
+          "label": "SELL"
+        },
+        {
+          "cmd": 3,
+          "label": "PAY"
+        }
+      ],
+      "rawItemCount": 3
+    },
+    {
+      "exeOffset": 45088,
+      "id": 3,
+      "invalidItemIds": [],
+      "itemIds": [
+        15,
+        36,
+        37,
+        41,
+        43,
+        44,
+        45,
+        47,
+        56,
+        57,
+        59,
+        60,
+        87,
+        121
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        },
+        {
+          "cmd": 2,
+          "label": "SELL"
+        }
+      ],
+      "rawItemCount": 14
+    },
+    {
+      "exeOffset": 45259,
+      "id": 4,
+      "invalidItemIds": [],
+      "itemIds": [
+        295,
+        296,
+        298,
+        300,
+        304,
+        306
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        }
+      ],
+      "rawItemCount": 6
+    },
+    {
+      "exeOffset": 45313,
+      "id": 5,
+      "invalidItemIds": [],
+      "itemIds": [
+        270,
+        267,
+        19
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        },
+        {
+          "cmd": 3,
+          "label": "PAY"
+        }
+      ],
+      "rawItemCount": 3
+    },
+    {
+      "exeOffset": 45549,
+      "id": 6,
+      "invalidItemIds": [],
+      "itemIds": [
+        15,
+        16,
+        37,
+        41,
+        47,
+        48,
+        52,
+        53,
+        55,
+        57,
+        58,
+        60,
+        91,
+        127
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        },
+        {
+          "cmd": 2,
+          "label": "SELL"
+        }
+      ],
+      "rawItemCount": 14
+    },
+    {
+      "exeOffset": 45619,
+      "id": 7,
+      "invalidItemIds": [],
+      "itemIds": [
+        4,
+        276,
+        278,
+        280,
+        282,
+        284
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        },
+        {
+          "cmd": 2,
+          "label": "SELL"
+        }
+      ],
+      "rawItemCount": 6
+    },
+    {
+      "exeOffset": 45747,
+      "id": 8,
+      "invalidItemIds": [],
+      "itemIds": [
+        349,
+        268,
+        270,
+        271,
+        336
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        }
+      ],
+      "rawItemCount": 5
+    },
+    {
+      "exeOffset": 45883,
+      "id": 9,
+      "invalidItemIds": [],
+      "itemIds": [
+        270,
+        267,
+        19
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        },
+        {
+          "cmd": 3,
+          "label": "PAY"
+        }
+      ],
+      "rawItemCount": 3
+    },
+    {
+      "exeOffset": 46073,
+      "id": 10,
+      "invalidItemIds": [],
+      "itemIds": [
+        21,
+        23,
+        24,
+        26,
+        29,
+        31,
+        32,
+        33,
+        71
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        },
+        {
+          "cmd": 2,
+          "label": "SELL"
+        }
+      ],
+      "rawItemCount": 9
+    },
+    {
+      "exeOffset": 46702,
+      "id": 11,
+      "invalidItemIds": [],
+      "itemIds": [
+        4,
+        277,
+        279,
+        281,
+        283,
+        285
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        },
+        {
+          "cmd": 2,
+          "label": "SELL"
+        }
+      ],
+      "rawItemCount": 6
+    },
+    {
+      "exeOffset": 46931,
+      "id": 12,
+      "invalidItemIds": [],
+      "itemIds": [
+        4,
+        276,
+        279,
+        280,
+        283,
+        286
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        },
+        {
+          "cmd": 2,
+          "label": "SELL"
+        }
+      ],
+      "rawItemCount": 6
+    },
+    {
+      "exeOffset": 47090,
+      "id": 13,
+      "invalidItemIds": [],
+      "itemIds": [
+        349,
+        268,
+        270,
+        271,
+        336
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        }
+      ],
+      "rawItemCount": 5
+    },
+    {
+      "exeOffset": 47174,
+      "id": 14,
+      "invalidItemIds": [
+        650
+      ],
+      "itemIds": [
+        21,
+        23,
+        25,
+        26,
+        27,
+        30,
+        31
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        },
+        {
+          "cmd": 2,
+          "label": "SELL"
+        }
+      ],
+      "rawItemCount": 8
+    },
+    {
+      "exeOffset": 47232,
+      "id": 15,
+      "invalidItemIds": [],
+      "itemIds": [
+        22,
+        24,
+        28,
+        30,
+        32,
+        34
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        },
+        {
+          "cmd": 2,
+          "label": "SELL"
+        }
+      ],
+      "rawItemCount": 6
+    },
+    {
+      "exeOffset": 47296,
+      "id": 16,
+      "invalidItemIds": [],
+      "itemIds": [
+        270,
+        267,
+        19
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        },
+        {
+          "cmd": 3,
+          "label": "PAY"
+        }
+      ],
+      "rawItemCount": 3
+    },
+    {
+      "exeOffset": 47468,
+      "id": 17,
+      "invalidItemIds": [],
+      "itemIds": [
+        295,
+        298,
+        301,
+        302,
+        303,
+        306
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        }
+      ],
+      "rawItemCount": 6
+    },
+    {
+      "exeOffset": 48035,
+      "id": 18,
+      "invalidItemIds": [],
+      "itemIds": [
+        15,
+        16,
+        40,
+        43,
+        46,
+        48,
+        50,
+        51,
+        53,
+        54,
+        59,
+        61,
+        94,
+        139
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        },
+        {
+          "cmd": 2,
+          "label": "SELL"
+        }
+      ],
+      "rawItemCount": 14
+    },
+    {
+      "exeOffset": 48115,
+      "id": 19,
+      "invalidItemIds": [],
+      "itemIds": [
+        270,
+        267,
+        19
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        },
+        {
+          "cmd": 3,
+          "label": "PAY"
+        }
+      ],
+      "rawItemCount": 3
+    },
+    {
+      "exeOffset": 48306,
+      "id": 20,
+      "invalidItemIds": [],
+      "itemIds": [
+        4,
+        277,
+        278,
+        279,
+        281,
+        282,
+        285
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        },
+        {
+          "cmd": 2,
+          "label": "SELL"
+        }
+      ],
+      "rawItemCount": 7
+    },
+    {
+      "exeOffset": 48436,
+      "id": 21,
+      "invalidItemIds": [],
+      "itemIds": [
+        268,
+        270,
+        271,
+        336
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        }
+      ],
+      "rawItemCount": 4
+    },
+    {
+      "exeOffset": 48552,
+      "id": 22,
+      "invalidItemIds": [],
+      "itemIds": [
+        297,
+        300,
+        300,
+        301,
+        305,
+        306
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        }
+      ],
+      "rawItemCount": 6
+    },
+    {
+      "exeOffset": 48648,
+      "id": 23,
+      "invalidItemIds": [],
+      "itemIds": [
+        270,
+        267,
+        19
+      ],
+      "menuOptions": [
+        {
+          "cmd": 1,
+          "label": "BUY"
+        },
+        {
+          "cmd": 3,
+          "label": "PAY"
+        }
+      ],
+      "rawItemCount": 3
+    }
+  ]
+}

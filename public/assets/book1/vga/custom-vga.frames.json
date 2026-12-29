@@ -1,0 +1,277 @@
+{
+  "atlasHeight": 256,
+  "atlasWidth": 512,
+  "count": 31,
+  "frames": [
+    {
+      "category": "rail",
+      "h": 64,
+      "id": "rail_straight_ns",
+      "transparentIndex": 255,
+      "w": 64,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "category": "rail",
+      "h": 64,
+      "id": "rail_straight_ew",
+      "transparentIndex": 255,
+      "w": 64,
+      "x": 64,
+      "y": 0
+    },
+    {
+      "category": "rail",
+      "h": 64,
+      "id": "rail_curve_ne",
+      "transparentIndex": 255,
+      "w": 64,
+      "x": 128,
+      "y": 0
+    },
+    {
+      "category": "rail",
+      "h": 64,
+      "id": "rail_curve_nw",
+      "transparentIndex": 255,
+      "w": 64,
+      "x": 192,
+      "y": 0
+    },
+    {
+      "category": "rail",
+      "h": 64,
+      "id": "rail_curve_se",
+      "transparentIndex": 255,
+      "w": 64,
+      "x": 256,
+      "y": 0
+    },
+    {
+      "category": "rail",
+      "h": 64,
+      "id": "rail_curve_sw",
+      "transparentIndex": 255,
+      "w": 64,
+      "x": 320,
+      "y": 0
+    },
+    {
+      "category": "rail",
+      "h": 64,
+      "id": "rail_junction",
+      "transparentIndex": 255,
+      "w": 64,
+      "x": 384,
+      "y": 0
+    },
+    {
+      "category": "rail",
+      "h": 64,
+      "id": "rail_end",
+      "transparentIndex": 255,
+      "w": 64,
+      "x": 448,
+      "y": 0
+    },
+    {
+      "category": "rail",
+      "h": 64,
+      "id": "rail_broken",
+      "transparentIndex": 255,
+      "w": 64,
+      "x": 0,
+      "y": 64
+    },
+    {
+      "category": "prop",
+      "h": 64,
+      "id": "minecart_prop",
+      "transparentIndex": 255,
+      "w": 64,
+      "x": 64,
+      "y": 64
+    },
+    {
+      "category": "prop",
+      "h": 64,
+      "id": "minecart_hud_rim",
+      "transparentIndex": 255,
+      "w": 128,
+      "x": 128,
+      "y": 64
+    },
+    {
+      "category": "prop",
+      "h": 64,
+      "id": "sign_shop",
+      "transparentIndex": 255,
+      "w": 64,
+      "x": 256,
+      "y": 64
+    },
+    {
+      "category": "prop",
+      "h": 64,
+      "id": "sign_inn",
+      "transparentIndex": 255,
+      "w": 64,
+      "x": 320,
+      "y": 64
+    },
+    {
+      "category": "prop",
+      "h": 64,
+      "id": "sign_tavern",
+      "transparentIndex": 255,
+      "w": 64,
+      "x": 384,
+      "y": 64
+    },
+    {
+      "category": "prop",
+      "h": 64,
+      "id": "sign_temple",
+      "transparentIndex": 255,
+      "w": 64,
+      "x": 448,
+      "y": 64
+    },
+    {
+      "category": "prop",
+      "h": 64,
+      "id": "sign_guild",
+      "transparentIndex": 255,
+      "w": 64,
+      "x": 0,
+      "y": 128
+    },
+    {
+      "category": "prop",
+      "h": 64,
+      "id": "sign_mine",
+      "transparentIndex": 255,
+      "w": 64,
+      "x": 64,
+      "y": 128
+    },
+    {
+      "category": "prop",
+      "h": 64,
+      "id": "orb_of_zamora",
+      "transparentIndex": 255,
+      "w": 64,
+      "x": 128,
+      "y": 128
+    },
+    {
+      "category": "prop",
+      "h": 64,
+      "id": "orb_pedestal",
+      "transparentIndex": 255,
+      "w": 64,
+      "x": 192,
+      "y": 128
+    },
+    {
+      "category": "prop",
+      "h": 64,
+      "id": "paltivar_banner",
+      "transparentIndex": 255,
+      "w": 64,
+      "x": 256,
+      "y": 128
+    },
+    {
+      "category": "prop",
+      "h": 64,
+      "id": "paltivar_brazier",
+      "transparentIndex": 255,
+      "w": 64,
+      "x": 320,
+      "y": 128
+    },
+    {
+      "category": "prop",
+      "h": 64,
+      "id": "paltivar_arch",
+      "transparentIndex": 255,
+      "w": 64,
+      "x": 384,
+      "y": 128
+    },
+    {
+      "category": "vein",
+      "h": 64,
+      "id": "vein_depleted",
+      "w": 64,
+      "x": 448,
+      "y": 128
+    },
+    {
+      "category": "vein",
+      "h": 64,
+      "id": "vein_lead",
+      "w": 64,
+      "x": 0,
+      "y": 192
+    },
+    {
+      "category": "vein",
+      "h": 64,
+      "id": "vein_iron",
+      "w": 64,
+      "x": 64,
+      "y": 192
+    },
+    {
+      "category": "vein",
+      "h": 64,
+      "id": "vein_copper",
+      "w": 64,
+      "x": 128,
+      "y": 192
+    },
+    {
+      "category": "vein",
+      "h": 64,
+      "id": "vein_nickel",
+      "w": 64,
+      "x": 192,
+      "y": 192
+    },
+    {
+      "category": "vein",
+      "h": 64,
+      "id": "vein_silver",
+      "w": 64,
+      "x": 256,
+      "y": 192
+    },
+    {
+      "category": "vein",
+      "h": 64,
+      "id": "vein_gold",
+      "w": 64,
+      "x": 320,
+      "y": 192
+    },
+    {
+      "category": "vein",
+      "h": 64,
+      "id": "vein_platinum",
+      "w": 64,
+      "x": 384,
+      "y": 192
+    },
+    {
+      "category": "vein",
+      "h": 64,
+      "id": "vein_nuore",
+      "w": 64,
+      "x": 448,
+      "y": 192
+    }
+  ]
+}

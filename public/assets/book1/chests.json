@@ -1,0 +1,2469 @@
+{
+  "chests": [
+    {
+      "empty": false,
+      "flag1": 255,
+      "flag3": 0,
+      "gold": 2500,
+      "id": 0,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 275
+        }
+      ],
+      "layer": "town",
+      "mapId": "book1:town",
+      "trapOrRegion": 3,
+      "walkable": true,
+      "x": 230,
+      "y": 168
+    },
+    {
+      "empty": false,
+      "flag1": 254,
+      "flag3": 0,
+      "gold": 100,
+      "id": 1,
+      "items": [
+        {
+          "count": 3,
+          "itemId": 267
+        },
+        {
+          "count": 3,
+          "itemId": 270
+        },
+        {
+          "count": 40,
+          "itemId": 9
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 26,
+      "y": 13
+    },
+    {
+      "empty": false,
+      "flag1": 253,
+      "flag3": 0,
+      "gold": 1200,
+      "id": 2,
+      "items": [
+        {
+          "count": 250,
+          "itemId": 4
+        },
+        {
+          "count": 2,
+          "itemId": 52
+        },
+        {
+          "count": 1,
+          "itemId": 287
+        },
+        {
+          "count": 2,
+          "itemId": 269
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 10,
+      "walkable": true,
+      "x": 92,
+      "y": 186
+    },
+    {
+      "empty": false,
+      "flag1": 252,
+      "flag3": 0,
+      "gold": 0,
+      "id": 3,
+      "items": [
+        {
+          "count": 35,
+          "itemId": 15
+        },
+        {
+          "count": 35,
+          "itemId": 16
+        },
+        {
+          "count": 7,
+          "itemId": 269
+        },
+        {
+          "count": 1,
+          "itemId": 288
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 11,
+      "walkable": true,
+      "x": 243,
+      "y": 181
+    },
+    {
+      "empty": false,
+      "flag1": 251,
+      "flag3": 2,
+      "gold": 250,
+      "id": 4,
+      "items": [
+        {
+          "count": 6,
+          "itemId": 268
+        },
+        {
+          "count": 1,
+          "itemId": 59
+        },
+        {
+          "count": 15,
+          "itemId": 15
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 2,
+      "walkable": true,
+      "x": 84,
+      "y": 18
+    },
+    {
+      "empty": false,
+      "flag1": 250,
+      "flag3": 2,
+      "gold": 650,
+      "id": 5,
+      "items": [
+        {
+          "count": 2,
+          "itemId": 92
+        },
+        {
+          "count": 1,
+          "itemId": 346
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 8,
+      "walkable": true,
+      "x": 83,
+      "y": 121
+    },
+    {
+      "empty": false,
+      "flag1": 249,
+      "flag3": 2,
+      "gold": 325,
+      "id": 6,
+      "items": [
+        {
+          "count": 25,
+          "itemId": 10
+        },
+        {
+          "count": 25,
+          "itemId": 11
+        },
+        {
+          "count": 2,
+          "itemId": 37
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 4,
+      "walkable": true,
+      "x": 45,
+      "y": 6
+    },
+    {
+      "empty": false,
+      "flag1": 248,
+      "flag3": 2,
+      "gold": 800,
+      "id": 7,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 267
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 5,
+      "walkable": true,
+      "x": 9,
+      "y": 38
+    },
+    {
+      "empty": false,
+      "flag1": 247,
+      "flag3": 0,
+      "gold": 0,
+      "id": 8,
+      "items": [
+        {
+          "count": 20,
+          "itemId": 267
+        },
+        {
+          "count": 15,
+          "itemId": 21
+        },
+        {
+          "count": 6,
+          "itemId": 36
+        },
+        {
+          "count": 3,
+          "itemId": 41
+        },
+        {
+          "count": 2,
+          "itemId": 43
+        },
+        {
+          "count": 5,
+          "itemId": 45
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 9,
+      "walkable": true,
+      "x": 25,
+      "y": 148
+    },
+    {
+      "empty": false,
+      "flag1": 246,
+      "flag3": 2,
+      "gold": 75,
+      "id": 9,
+      "items": [
+        {
+          "count": 5,
+          "itemId": 267
+        },
+        {
+          "count": 1,
+          "itemId": 276
+        },
+        {
+          "count": 1,
+          "itemId": 22
+        },
+        {
+          "count": 75,
+          "itemId": 8
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 53,
+      "y": 13
+    },
+    {
+      "empty": false,
+      "flag1": 245,
+      "flag3": 0,
+      "gold": 0,
+      "id": 10,
+      "items": [
+        {
+          "count": 75,
+          "itemId": 4
+        },
+        {
+          "count": 2,
+          "itemId": 281
+        },
+        {
+          "count": 2,
+          "itemId": 284
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 6,
+      "walkable": true,
+      "x": 9,
+      "y": 62
+    },
+    {
+      "empty": false,
+      "flag1": 244,
+      "flag3": 0,
+      "gold": 275,
+      "id": 11,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 31
+        },
+        {
+          "count": 1,
+          "itemId": 41
+        },
+        {
+          "count": 1,
+          "itemId": 23
+        },
+        {
+          "count": 1,
+          "itemId": 347
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 3,
+      "walkable": true,
+      "x": 121,
+      "y": 19
+    },
+    {
+      "empty": false,
+      "flag1": 243,
+      "flag3": 0,
+      "gold": 300,
+      "id": 12,
+      "items": [
+        {
+          "count": 30,
+          "itemId": 4
+        },
+        {
+          "count": 1,
+          "itemId": 97
+        },
+        {
+          "count": 1,
+          "itemId": 271
+        },
+        {
+          "count": 1,
+          "itemId": 280
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 5,
+      "walkable": true,
+      "x": 77,
+      "y": 83
+    },
+    {
+      "empty": false,
+      "flag1": 242,
+      "flag3": 0,
+      "gold": 450,
+      "id": 13,
+      "items": [
+        {
+          "count": 2,
+          "itemId": 39
+        },
+        {
+          "count": 2,
+          "itemId": 21
+        },
+        {
+          "count": 2,
+          "itemId": 27
+        },
+        {
+          "count": 4,
+          "itemId": 267
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 57,
+      "y": 67
+    },
+    {
+      "empty": false,
+      "flag1": 241,
+      "flag3": 0,
+      "gold": 200,
+      "id": 14,
+      "items": [
+        {
+          "count": 3,
+          "itemId": 268
+        },
+        {
+          "count": 2,
+          "itemId": 270
+        },
+        {
+          "count": 1,
+          "itemId": 346
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 7,
+      "walkable": true,
+      "x": 63,
+      "y": 92
+    },
+    {
+      "empty": false,
+      "flag1": 240,
+      "flag3": 0,
+      "gold": 700,
+      "id": 15,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 32
+        },
+        {
+          "count": 1,
+          "itemId": 37
+        },
+        {
+          "count": 1,
+          "itemId": 22
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 4,
+      "walkable": true,
+      "x": 15,
+      "y": 88
+    },
+    {
+      "empty": false,
+      "flag1": 239,
+      "flag3": 0,
+      "gold": 0,
+      "id": 16,
+      "items": [
+        {
+          "count": 150,
+          "itemId": 12
+        },
+        {
+          "count": 2,
+          "itemId": 270
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 97,
+      "y": 113
+    },
+    {
+      "empty": false,
+      "flag1": 238,
+      "flag3": 0,
+      "gold": 550,
+      "id": 17,
+      "items": [
+        {
+          "count": 10,
+          "itemId": 57
+        },
+        {
+          "count": 1,
+          "itemId": 21
+        },
+        {
+          "count": 2,
+          "itemId": 267
+        },
+        {
+          "count": 1,
+          "itemId": 270
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 5,
+      "walkable": true,
+      "x": 86,
+      "y": 110
+    },
+    {
+      "empty": false,
+      "flag1": 237,
+      "flag3": 0,
+      "gold": 975,
+      "id": 18,
+      "items": [
+        {
+          "count": 40,
+          "itemId": 4
+        },
+        {
+          "count": 1,
+          "itemId": 47
+        },
+        {
+          "count": 1,
+          "itemId": 346
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 4,
+      "walkable": true,
+      "x": 87,
+      "y": 109
+    },
+    {
+      "empty": true,
+      "flag1": 236,
+      "flag3": 0,
+      "gold": 0,
+      "id": 19,
+      "items": [],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 1,
+      "walkable": false,
+      "x": 2,
+      "y": 2
+    },
+    {
+      "empty": false,
+      "flag1": 235,
+      "flag3": 0,
+      "gold": 175,
+      "id": 20,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 316
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 10,
+      "walkable": true,
+      "x": 86,
+      "y": 108
+    },
+    {
+      "empty": false,
+      "flag1": 234,
+      "flag3": 0,
+      "gold": 750,
+      "id": 21,
+      "items": [
+        {
+          "count": 2,
+          "itemId": 32
+        },
+        {
+          "count": 2,
+          "itemId": 41
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 112,
+      "y": 155
+    },
+    {
+      "empty": false,
+      "flag1": 233,
+      "flag3": 0,
+      "gold": 1000,
+      "id": 22,
+      "items": [
+        {
+          "count": 100,
+          "itemId": 4
+        },
+        {
+          "count": 3,
+          "itemId": 269
+        },
+        {
+          "count": 1,
+          "itemId": 278
+        },
+        {
+          "count": 1,
+          "itemId": 314
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 121,
+      "y": 163
+    },
+    {
+      "empty": false,
+      "flag1": 232,
+      "flag3": 0,
+      "gold": 330,
+      "id": 23,
+      "items": [
+        {
+          "count": 25,
+          "itemId": 4
+        },
+        {
+          "count": 2,
+          "itemId": 269
+        },
+        {
+          "count": 1,
+          "itemId": 42
+        },
+        {
+          "count": 2,
+          "itemId": 267
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 5,
+      "walkable": true,
+      "x": 112,
+      "y": 162
+    },
+    {
+      "empty": false,
+      "flag1": 231,
+      "flag3": 0,
+      "gold": 0,
+      "id": 24,
+      "items": [
+        {
+          "count": 17,
+          "itemId": 14
+        },
+        {
+          "count": 23,
+          "itemId": 13
+        },
+        {
+          "count": 31,
+          "itemId": 12
+        },
+        {
+          "count": 1,
+          "itemId": 346
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 3,
+      "walkable": true,
+      "x": 16,
+      "y": 173
+    },
+    {
+      "empty": false,
+      "flag1": 230,
+      "flag3": 0,
+      "gold": 444,
+      "id": 25,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 61
+        },
+        {
+          "count": 30,
+          "itemId": 16
+        },
+        {
+          "count": 1,
+          "itemId": 310
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 4,
+      "walkable": true,
+      "x": 163,
+      "y": 184
+    },
+    {
+      "empty": false,
+      "flag1": 229,
+      "flag3": 0,
+      "gold": 0,
+      "id": 26,
+      "items": [
+        {
+          "count": 75,
+          "itemId": 4
+        },
+        {
+          "count": 3,
+          "itemId": 278
+        },
+        {
+          "count": 2,
+          "itemId": 283
+        },
+        {
+          "count": 3,
+          "itemId": 280
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 232,
+      "y": 6
+    },
+    {
+      "empty": false,
+      "flag1": 228,
+      "flag3": 0,
+      "gold": 0,
+      "id": 27,
+      "items": [
+        {
+          "count": 100,
+          "itemId": 6
+        },
+        {
+          "count": 50,
+          "itemId": 15
+        },
+        {
+          "count": 100,
+          "itemId": 16
+        },
+        {
+          "count": 1,
+          "itemId": 66
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 5,
+      "walkable": true,
+      "x": 236,
+      "y": 31
+    },
+    {
+      "empty": false,
+      "flag1": 227,
+      "flag3": 0,
+      "gold": 0,
+      "id": 28,
+      "items": [
+        {
+          "count": 3,
+          "itemId": 281
+        },
+        {
+          "count": 3,
+          "itemId": 278
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 3,
+      "walkable": true,
+      "x": 212,
+      "y": 97
+    },
+    {
+      "empty": false,
+      "flag1": 226,
+      "flag3": 2,
+      "gold": 0,
+      "id": 29,
+      "items": [
+        {
+          "count": 5,
+          "itemId": 270
+        },
+        {
+          "count": 3,
+          "itemId": 278
+        }
+      ],
+      "layer": "world",
+      "mapId": "book1:world",
+      "trapOrRegion": 11,
+      "walkable": true,
+      "x": 150,
+      "y": 196
+    },
+    {
+      "empty": false,
+      "flag1": 225,
+      "flag3": 2,
+      "gold": 360,
+      "id": 30,
+      "items": [
+        {
+          "count": 6,
+          "itemId": 267
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 9,
+      "y": 6
+    },
+    {
+      "empty": false,
+      "flag1": 224,
+      "flag3": 2,
+      "gold": 250,
+      "id": 31,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 21
+        },
+        {
+          "count": 1,
+          "itemId": 45
+        },
+        {
+          "count": 18,
+          "itemId": 9
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 21,
+      "y": 6
+    },
+    {
+      "empty": false,
+      "flag1": 223,
+      "flag3": 2,
+      "gold": 358,
+      "id": 32,
+      "items": [
+        {
+          "count": 3,
+          "itemId": 15
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 2,
+      "walkable": true,
+      "x": 52,
+      "y": 35
+    },
+    {
+      "empty": false,
+      "flag1": 222,
+      "flag3": 2,
+      "gold": 172,
+      "id": 33,
+      "items": [
+        {
+          "count": 16,
+          "itemId": 9
+        },
+        {
+          "count": 12,
+          "itemId": 10
+        },
+        {
+          "count": 12,
+          "itemId": 11
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 8,
+      "walkable": true,
+      "x": 69,
+      "y": 6
+    },
+    {
+      "empty": false,
+      "flag1": 221,
+      "flag3": 2,
+      "gold": 750,
+      "id": 34,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 68
+        },
+        {
+          "count": 1,
+          "itemId": 62
+        },
+        {
+          "count": 1,
+          "itemId": 76
+        },
+        {
+          "count": 30,
+          "itemId": 4
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 3,
+      "walkable": true,
+      "x": 61,
+      "y": 43
+    },
+    {
+      "empty": false,
+      "flag1": 220,
+      "flag3": 2,
+      "gold": 0,
+      "id": 35,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 59
+        },
+        {
+          "count": 25,
+          "itemId": 15
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 12,
+      "y": 48
+    },
+    {
+      "empty": false,
+      "flag1": 219,
+      "flag3": 2,
+      "gold": 0,
+      "id": 36,
+      "items": [
+        {
+          "count": 150,
+          "itemId": 9
+        },
+        {
+          "count": 1,
+          "itemId": 313
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 7,
+      "walkable": true,
+      "x": 94,
+      "y": 5
+    },
+    {
+      "empty": false,
+      "flag1": 218,
+      "flag3": 2,
+      "gold": 800,
+      "id": 37,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 346
+        },
+        {
+          "count": 1,
+          "itemId": 88
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 3,
+      "walkable": true,
+      "x": 102,
+      "y": 49
+    },
+    {
+      "empty": false,
+      "flag1": 217,
+      "flag3": 2,
+      "gold": 333,
+      "id": 38,
+      "items": [
+        {
+          "count": 11,
+          "itemId": 267
+        },
+        {
+          "count": 11,
+          "itemId": 10
+        },
+        {
+          "count": 11,
+          "itemId": 57
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 110,
+      "y": 21
+    },
+    {
+      "empty": false,
+      "flag1": 216,
+      "flag3": 2,
+      "gold": 1000,
+      "id": 39,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 278
+        },
+        {
+          "count": 2,
+          "itemId": 284
+        },
+        {
+          "count": 2,
+          "itemId": 285
+        },
+        {
+          "count": 1,
+          "itemId": 286
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 81,
+      "y": 33
+    },
+    {
+      "empty": false,
+      "flag1": 215,
+      "flag3": 2,
+      "gold": 175,
+      "id": 40,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 280
+        },
+        {
+          "count": 1,
+          "itemId": 284
+        },
+        {
+          "count": 1,
+          "itemId": 271
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 6,
+      "walkable": true,
+      "x": 108,
+      "y": 62
+    },
+    {
+      "empty": false,
+      "flag1": 214,
+      "flag3": 2,
+      "gold": 200,
+      "id": 41,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 73
+        },
+        {
+          "count": 1,
+          "itemId": 91
+        },
+        {
+          "count": 1,
+          "itemId": 64
+        },
+        {
+          "count": 2,
+          "itemId": 269
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 7,
+      "walkable": true,
+      "x": 134,
+      "y": 31
+    },
+    {
+      "empty": false,
+      "flag1": 213,
+      "flag3": 2,
+      "gold": 600,
+      "id": 42,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 70
+        },
+        {
+          "count": 1,
+          "itemId": 99
+        },
+        {
+          "count": 30,
+          "itemId": 15
+        },
+        {
+          "count": 2,
+          "itemId": 269
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 4,
+      "walkable": true,
+      "x": 151,
+      "y": 41
+    },
+    {
+      "empty": false,
+      "flag1": 212,
+      "flag3": 2,
+      "gold": 888,
+      "id": 43,
+      "items": [
+        {
+          "count": 2,
+          "itemId": 109
+        },
+        {
+          "count": 70,
+          "itemId": 4
+        },
+        {
+          "count": 1,
+          "itemId": 339
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 7,
+      "walkable": true,
+      "x": 127,
+      "y": 6
+    },
+    {
+      "empty": false,
+      "flag1": 211,
+      "flag3": 2,
+      "gold": 2500,
+      "id": 44,
+      "items": [
+        {
+          "count": 100,
+          "itemId": 4
+        },
+        {
+          "count": 3,
+          "itemId": 51
+        },
+        {
+          "count": 1,
+          "itemId": 337
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 3,
+      "walkable": true,
+      "x": 37,
+      "y": 57
+    },
+    {
+      "empty": false,
+      "flag1": 210,
+      "flag3": 2,
+      "gold": 0,
+      "id": 45,
+      "items": [
+        {
+          "count": 10,
+          "itemId": 267
+        },
+        {
+          "count": 75,
+          "itemId": 9
+        },
+        {
+          "count": 25,
+          "itemId": 10
+        },
+        {
+          "count": 75,
+          "itemId": 11
+        },
+        {
+          "count": 1,
+          "itemId": 269
+        },
+        {
+          "count": 1,
+          "itemId": 293
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 4,
+      "walkable": true,
+      "x": 26,
+      "y": 117
+    },
+    {
+      "empty": false,
+      "flag1": 209,
+      "flag3": 2,
+      "gold": 350,
+      "id": 46,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 338
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 11,
+      "walkable": true,
+      "x": 60,
+      "y": 117
+    },
+    {
+      "empty": false,
+      "flag1": 208,
+      "flag3": 2,
+      "gold": 450,
+      "id": 47,
+      "items": [
+        {
+          "count": 3,
+          "itemId": 279
+        },
+        {
+          "count": 3,
+          "itemId": 280
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 7,
+      "walkable": true,
+      "x": 63,
+      "y": 117
+    },
+    {
+      "empty": false,
+      "flag1": 207,
+      "flag3": 2,
+      "gold": 150,
+      "id": 48,
+      "items": [
+        {
+          "count": 88,
+          "itemId": 16
+        },
+        {
+          "count": 1,
+          "itemId": 102
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 7,
+      "walkable": true,
+      "x": 81,
+      "y": 128
+    },
+    {
+      "empty": false,
+      "flag1": 206,
+      "flag3": 2,
+      "gold": 2000,
+      "id": 49,
+      "items": [],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 243,
+      "y": 30
+    },
+    {
+      "empty": false,
+      "flag1": 205,
+      "flag3": 2,
+      "gold": 0,
+      "id": 50,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 345
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 11,
+      "walkable": true,
+      "x": 239,
+      "y": 54
+    },
+    {
+      "empty": false,
+      "flag1": 204,
+      "flag3": 2,
+      "gold": 0,
+      "id": 51,
+      "items": [
+        {
+          "count": 6,
+          "itemId": 283
+        },
+        {
+          "count": 2,
+          "itemId": 281
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 242,
+      "y": 96
+    },
+    {
+      "empty": true,
+      "flag1": 203,
+      "flag3": 2,
+      "gold": 0,
+      "id": 52,
+      "items": [],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 1,
+      "y": 1
+    },
+    {
+      "empty": false,
+      "flag1": 202,
+      "flag3": 2,
+      "gold": 0,
+      "id": 53,
+      "items": [
+        {
+          "count": 240,
+          "itemId": 6
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 2,
+      "walkable": true,
+      "x": 246,
+      "y": 91
+    },
+    {
+      "empty": false,
+      "flag1": 201,
+      "flag3": 2,
+      "gold": 500,
+      "id": 54,
+      "items": [
+        {
+          "count": 200,
+          "itemId": 12
+        },
+        {
+          "count": 150,
+          "itemId": 13
+        },
+        {
+          "count": 140,
+          "itemId": 14
+        },
+        {
+          "count": 5,
+          "itemId": 270
+        },
+        {
+          "count": 50,
+          "itemId": 269
+        },
+        {
+          "count": 1,
+          "itemId": 292
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 3,
+      "walkable": true,
+      "x": 88,
+      "y": 146
+    },
+    {
+      "empty": false,
+      "flag1": 200,
+      "flag3": 2,
+      "gold": 550,
+      "id": 55,
+      "items": [
+        {
+          "count": 10,
+          "itemId": 267
+        },
+        {
+          "count": 1,
+          "itemId": 74
+        },
+        {
+          "count": 1,
+          "itemId": 93
+        },
+        {
+          "count": 1,
+          "itemId": 63
+        },
+        {
+          "count": 1,
+          "itemId": 315
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 2,
+      "walkable": true,
+      "x": 78,
+      "y": 145
+    },
+    {
+      "empty": false,
+      "flag1": 199,
+      "flag3": 2,
+      "gold": 800,
+      "id": 56,
+      "items": [
+        {
+          "count": 2,
+          "itemId": 282
+        },
+        {
+          "count": 2,
+          "itemId": 276
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 8,
+      "walkable": true,
+      "x": 87,
+      "y": 141
+    },
+    {
+      "empty": false,
+      "flag1": 198,
+      "flag3": 2,
+      "gold": 0,
+      "id": 57,
+      "items": [
+        {
+          "count": 100,
+          "itemId": 12
+        },
+        {
+          "count": 75,
+          "itemId": 6
+        },
+        {
+          "count": 50,
+          "itemId": 13
+        },
+        {
+          "count": 2,
+          "itemId": 25
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 2,
+      "walkable": true,
+      "x": 42,
+      "y": 106
+    },
+    {
+      "empty": false,
+      "flag1": 197,
+      "flag3": 2,
+      "gold": 275,
+      "id": 58,
+      "items": [
+        {
+          "count": 32,
+          "itemId": 267
+        },
+        {
+          "count": 10,
+          "itemId": 270
+        },
+        {
+          "count": 75,
+          "itemId": 6
+        },
+        {
+          "count": 50,
+          "itemId": 13
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 9,
+      "walkable": true,
+      "x": 76,
+      "y": 108
+    },
+    {
+      "empty": false,
+      "flag1": 196,
+      "flag3": 2,
+      "gold": 325,
+      "id": 59,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 33
+        },
+        {
+          "count": 1,
+          "itemId": 344
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 3,
+      "walkable": true,
+      "x": 65,
+      "y": 69
+    },
+    {
+      "empty": false,
+      "flag1": 195,
+      "flag3": 2,
+      "gold": 650,
+      "id": 60,
+      "items": [
+        {
+          "count": 100,
+          "itemId": 6
+        },
+        {
+          "count": 20,
+          "itemId": 57
+        },
+        {
+          "count": 10,
+          "itemId": 16
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 3,
+      "walkable": true,
+      "x": 144,
+      "y": 101
+    },
+    {
+      "empty": false,
+      "flag1": 194,
+      "flag3": 2,
+      "gold": 575,
+      "id": 61,
+      "items": [
+        {
+          "count": 20,
+          "itemId": 57
+        },
+        {
+          "count": 10,
+          "itemId": 15
+        },
+        {
+          "count": 1,
+          "itemId": 309
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 2,
+      "walkable": true,
+      "x": 146,
+      "y": 101
+    },
+    {
+      "empty": false,
+      "flag1": 193,
+      "flag3": 2,
+      "gold": 0,
+      "id": 62,
+      "items": [
+        {
+          "count": 200,
+          "itemId": 6
+        },
+        {
+          "count": 5,
+          "itemId": 9
+        },
+        {
+          "count": 1,
+          "itemId": 283
+        },
+        {
+          "count": 1,
+          "itemId": 284
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 3,
+      "walkable": true,
+      "x": 119,
+      "y": 90
+    },
+    {
+      "empty": false,
+      "flag1": 192,
+      "flag3": 2,
+      "gold": 140,
+      "id": 63,
+      "items": [
+        {
+          "count": 2,
+          "itemId": 346
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 8,
+      "walkable": true,
+      "x": 139,
+      "y": 93
+    },
+    {
+      "empty": false,
+      "flag1": 191,
+      "flag3": 2,
+      "gold": 745,
+      "id": 64,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 55
+        },
+        {
+          "count": 1,
+          "itemId": 34
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 11,
+      "walkable": true,
+      "x": 35,
+      "y": 108
+    },
+    {
+      "empty": false,
+      "flag1": 190,
+      "flag3": 2,
+      "gold": 0,
+      "id": 65,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 317
+        },
+        {
+          "count": 1,
+          "itemId": 346
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 4,
+      "walkable": true,
+      "x": 113,
+      "y": 160
+    },
+    {
+      "empty": false,
+      "flag1": 189,
+      "flag3": 2,
+      "gold": 195,
+      "id": 66,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 341
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 4,
+      "walkable": true,
+      "x": 115,
+      "y": 188
+    },
+    {
+      "empty": false,
+      "flag1": 188,
+      "flag3": 2,
+      "gold": 343,
+      "id": 67,
+      "items": [
+        {
+          "count": 16,
+          "itemId": 267
+        },
+        {
+          "count": 2,
+          "itemId": 277
+        },
+        {
+          "count": 2,
+          "itemId": 282
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 95,
+      "y": 194
+    },
+    {
+      "empty": false,
+      "flag1": 187,
+      "flag3": 2,
+      "gold": 659,
+      "id": 68,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 32
+        },
+        {
+          "count": 1,
+          "itemId": 33
+        },
+        {
+          "count": 1,
+          "itemId": 88
+        },
+        {
+          "count": 1,
+          "itemId": 95
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 2,
+      "walkable": true,
+      "x": 70,
+      "y": 169
+    },
+    {
+      "empty": false,
+      "flag1": 186,
+      "flag3": 2,
+      "gold": 480,
+      "id": 69,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 269
+        },
+        {
+          "count": 1,
+          "itemId": 346
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 7,
+      "walkable": true,
+      "x": 52,
+      "y": 122
+    },
+    {
+      "empty": false,
+      "flag1": 185,
+      "flag3": 2,
+      "gold": 415,
+      "id": 70,
+      "items": [
+        {
+          "count": 60,
+          "itemId": 4
+        },
+        {
+          "count": 3,
+          "itemId": 269
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 11,
+      "y": 182
+    },
+    {
+      "empty": false,
+      "flag1": 184,
+      "flag3": 2,
+      "gold": 0,
+      "id": 71,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 312
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 10,
+      "walkable": true,
+      "x": 125,
+      "y": 196
+    },
+    {
+      "empty": false,
+      "flag1": 183,
+      "flag3": 2,
+      "gold": 0,
+      "id": 72,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 70
+        },
+        {
+          "count": 1,
+          "itemId": 82
+        },
+        {
+          "count": 3,
+          "itemId": 277
+        },
+        {
+          "count": 2,
+          "itemId": 286
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 8,
+      "walkable": true,
+      "x": 134,
+      "y": 119
+    },
+    {
+      "empty": false,
+      "flag1": 182,
+      "flag3": 2,
+      "gold": 950,
+      "id": 73,
+      "items": [
+        {
+          "count": 2,
+          "itemId": 69
+        },
+        {
+          "count": 2,
+          "itemId": 86
+        },
+        {
+          "count": 6,
+          "itemId": 269
+        },
+        {
+          "count": 10,
+          "itemId": 268
+        },
+        {
+          "count": 1,
+          "itemId": 271
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 9,
+      "walkable": true,
+      "x": 120,
+      "y": 121
+    },
+    {
+      "empty": false,
+      "flag1": 181,
+      "flag3": 2,
+      "gold": 0,
+      "id": 74,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 336
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 142,
+      "y": 121
+    },
+    {
+      "empty": false,
+      "flag1": 180,
+      "flag3": 2,
+      "gold": 1234,
+      "id": 75,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 271
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 119,
+      "y": 148
+    },
+    {
+      "empty": false,
+      "flag1": 179,
+      "flag3": 2,
+      "gold": 720,
+      "id": 76,
+      "items": [
+        {
+          "count": 50,
+          "itemId": 98
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 142,
+      "y": 124
+    },
+    {
+      "empty": false,
+      "flag1": 178,
+      "flag3": 2,
+      "gold": 0,
+      "id": 77,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 342
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 9,
+      "walkable": true,
+      "x": 159,
+      "y": 49
+    },
+    {
+      "empty": false,
+      "flag1": 177,
+      "flag3": 2,
+      "gold": 0,
+      "id": 78,
+      "items": [
+        {
+          "count": 175,
+          "itemId": 4
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 3,
+      "walkable": true,
+      "x": 185,
+      "y": 48
+    },
+    {
+      "empty": false,
+      "flag1": 176,
+      "flag3": 2,
+      "gold": 0,
+      "id": 79,
+      "items": [
+        {
+          "count": 75,
+          "itemId": 8
+        },
+        {
+          "count": 3,
+          "itemId": 270
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 192,
+      "y": 31
+    },
+    {
+      "empty": false,
+      "flag1": 175,
+      "flag3": 2,
+      "gold": 0,
+      "id": 80,
+      "items": [
+        {
+          "count": 100,
+          "itemId": 4
+        },
+        {
+          "count": 10,
+          "itemId": 281
+        },
+        {
+          "count": 1,
+          "itemId": 308
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 2,
+      "walkable": true,
+      "x": 179,
+      "y": 35
+    },
+    {
+      "empty": false,
+      "flag1": 174,
+      "flag3": 2,
+      "gold": 670,
+      "id": 81,
+      "items": [
+        {
+          "count": 5,
+          "itemId": 278
+        },
+        {
+          "count": 2,
+          "itemId": 280
+        },
+        {
+          "count": 2,
+          "itemId": 281
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 6,
+      "walkable": true,
+      "x": 198,
+      "y": 15
+    },
+    {
+      "empty": false,
+      "flag1": 173,
+      "flag3": 2,
+      "gold": 0,
+      "id": 82,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 291
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 4,
+      "walkable": true,
+      "x": 226,
+      "y": 31
+    },
+    {
+      "empty": false,
+      "flag1": 172,
+      "flag3": 2,
+      "gold": 380,
+      "id": 83,
+      "items": [
+        {
+          "count": 50,
+          "itemId": 15
+        },
+        {
+          "count": 50,
+          "itemId": 16
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 223,
+      "y": 49
+    },
+    {
+      "empty": false,
+      "flag1": 171,
+      "flag3": 2,
+      "gold": 230,
+      "id": 84,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 343
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 11,
+      "walkable": true,
+      "x": 192,
+      "y": 76
+    },
+    {
+      "empty": false,
+      "flag1": 170,
+      "flag3": 2,
+      "gold": 290,
+      "id": 85,
+      "items": [
+        {
+          "count": 25,
+          "itemId": 4
+        },
+        {
+          "count": 25,
+          "itemId": 286
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 220,
+      "y": 98
+    },
+    {
+      "empty": false,
+      "flag1": 169,
+      "flag3": 2,
+      "gold": 50,
+      "id": 86,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 3
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 11,
+      "walkable": true,
+      "x": 207,
+      "y": 105
+    },
+    {
+      "empty": false,
+      "flag1": 168,
+      "flag3": 2,
+      "gold": 0,
+      "id": 87,
+      "items": [
+        {
+          "count": 10,
+          "itemId": 14
+        },
+        {
+          "count": 1,
+          "itemId": 48
+        },
+        {
+          "count": 1,
+          "itemId": 64
+        },
+        {
+          "count": 1,
+          "itemId": 307
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 213,
+      "y": 132
+    },
+    {
+      "empty": false,
+      "flag1": 167,
+      "flag3": 2,
+      "gold": 4000,
+      "id": 88,
+      "items": [
+        {
+          "count": 3,
+          "itemId": 279
+        },
+        {
+          "count": 3,
+          "itemId": 282
+        },
+        {
+          "count": 3,
+          "itemId": 283
+        },
+        {
+          "count": 5,
+          "itemId": 270
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 202,
+      "y": 143
+    },
+    {
+      "empty": false,
+      "flag1": 166,
+      "flag3": 2,
+      "gold": 0,
+      "id": 89,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 3
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 11,
+      "walkable": true,
+      "x": 172,
+      "y": 126
+    },
+    {
+      "empty": false,
+      "flag1": 165,
+      "flag3": 2,
+      "gold": 0,
+      "id": 90,
+      "items": [
+        {
+          "count": 250,
+          "itemId": 4
+        },
+        {
+          "count": 6,
+          "itemId": 21
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 3,
+      "walkable": true,
+      "x": 171,
+      "y": 88
+    },
+    {
+      "empty": false,
+      "flag1": 164,
+      "flag3": 2,
+      "gold": 600,
+      "id": 91,
+      "items": [
+        {
+          "count": 100,
+          "itemId": 4
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 4,
+      "walkable": true,
+      "x": 161,
+      "y": 67
+    },
+    {
+      "empty": false,
+      "flag1": 163,
+      "flag3": 2,
+      "gold": 750,
+      "id": 92,
+      "items": [
+        {
+          "count": 75,
+          "itemId": 15
+        },
+        {
+          "count": 75,
+          "itemId": 16
+        },
+        {
+          "count": 1,
+          "itemId": 270
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 85,
+      "y": 79
+    },
+    {
+      "empty": false,
+      "flag1": 162,
+      "flag3": 2,
+      "gold": 0,
+      "id": 93,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 311
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 1,
+      "walkable": true,
+      "x": 146,
+      "y": 79
+    },
+    {
+      "empty": false,
+      "flag1": 161,
+      "flag3": 2,
+      "gold": 543,
+      "id": 94,
+      "items": [
+        {
+          "count": 50,
+          "itemId": 13
+        },
+        {
+          "count": 50,
+          "itemId": 14
+        },
+        {
+          "count": 50,
+          "itemId": 9
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 2,
+      "walkable": true,
+      "x": 99,
+      "y": 76
+    },
+    {
+      "empty": false,
+      "flag1": 160,
+      "flag3": 2,
+      "gold": 500,
+      "id": 95,
+      "items": [
+        {
+          "count": 5,
+          "itemId": 267
+        },
+        {
+          "count": 1,
+          "itemId": 270
+        },
+        {
+          "count": 1,
+          "itemId": 277
+        },
+        {
+          "count": 1,
+          "itemId": 49
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 5,
+      "walkable": true,
+      "x": 92,
+      "y": 25
+    },
+    {
+      "empty": false,
+      "flag1": 159,
+      "flag3": 0,
+      "gold": 0,
+      "id": 96,
+      "items": [
+        {
+          "count": 1,
+          "itemId": 97
+        },
+        {
+          "count": 1,
+          "itemId": 318
+        }
+      ],
+      "layer": "mine",
+      "mapId": "book1:mine",
+      "trapOrRegion": 10,
+      "walkable": true,
+      "x": 84,
+      "y": 78
+    }
+  ],
+  "count": 97
+}

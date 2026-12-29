@@ -1,0 +1,143 @@
+{
+  "book": "book2",
+  "count": 15,
+  "height": 198,
+  "screens": [
+    {
+      "height": 198,
+      "id": "book2_screen_00",
+      "index": 0,
+      "paletteIndex": 1,
+      "path": "book2/screens/screen_00.png",
+      "transparentOverlay": false,
+      "width": 318
+    },
+    {
+      "height": 198,
+      "id": "book2_screen_01",
+      "index": 1,
+      "paletteIndex": 3,
+      "path": "book2/screens/screen_01.png",
+      "transparentOverlay": false,
+      "width": 318
+    },
+    {
+      "height": 198,
+      "id": "book2_screen_02",
+      "index": 2,
+      "paletteIndex": 3,
+      "path": "book2/screens/screen_02.png",
+      "transparentOverlay": false,
+      "width": 318
+    },
+    {
+      "height": 198,
+      "id": "book2_screen_03",
+      "index": 3,
+      "paletteIndex": 0,
+      "path": "book2/screens/screen_03.png",
+      "transparentOverlay": false,
+      "width": 318
+    },
+    {
+      "height": 198,
+      "id": "book2_screen_04",
+      "index": 4,
+      "paletteIndex": 2,
+      "path": "book2/screens/screen_04.png",
+      "transparentOverlay": false,
+      "width": 318
+    },
+    {
+      "height": 198,
+      "id": "book2_screen_05",
+      "index": 5,
+      "paletteIndex": 2,
+      "path": "book2/screens/screen_05.png",
+      "transparentOverlay": false,
+      "width": 318
+    },
+    {
+      "height": 198,
+      "id": "book2_screen_06",
+      "index": 6,
+      "paletteIndex": 3,
+      "path": "book2/screens/screen_06.png",
+      "transparentOverlay": false,
+      "width": 318
+    },
+    {
+      "height": 198,
+      "id": "book2_screen_07",
+      "index": 7,
+      "paletteIndex": 3,
+      "path": "book2/screens/screen_07.png",
+      "transparentOverlay": false,
+      "width": 318
+    },
+    {
+      "height": 198,
+      "id": "book2_screen_08",
+      "index": 8,
+      "paletteIndex": 1,
+      "path": "book2/screens/screen_08.png",
+      "transparentOverlay": true,
+      "width": 318
+    },
+    {
+      "height": 198,
+      "id": "book2_screen_09",
+      "index": 9,
+      "paletteIndex": 0,
+      "path": "book2/screens/screen_09.png",
+      "transparentOverlay": false,
+      "width": 318
+    },
+    {
+      "height": 198,
+      "id": "book2_screen_10",
+      "index": 10,
+      "paletteIndex": 3,
+      "path": "book2/screens/screen_10.png",
+      "transparentOverlay": false,
+      "width": 318
+    },
+    {
+      "height": 198,
+      "id": "book2_screen_11",
+      "index": 11,
+      "paletteIndex": 1,
+      "path": "book2/screens/screen_11.png",
+      "transparentOverlay": false,
+      "width": 318
+    },
+    {
+      "height": 198,
+      "id": "book2_screen_12",
+      "index": 12,
+      "paletteIndex": 5,
+      "path": "book2/screens/screen_12.png",
+      "transparentOverlay": false,
+      "width": 318
+    },
+    {
+      "height": 198,
+      "id": "book2_screen_13",
+      "index": 13,
+      "paletteIndex": 3,
+      "path": "book2/screens/screen_13.png",
+      "transparentOverlay": false,
+      "width": 318
+    },
+    {
+      "height": 198,
+      "id": "book2_screen_14",
+      "index": 14,
+      "paletteIndex": 3,
+      "path": "book2/screens/screen_14.png",
+      "transparentOverlay": false,
+      "width": 318
+    }
+  ],
+  "width": 318
+}

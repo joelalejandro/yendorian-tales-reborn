@@ -1,0 +1,87 @@
+{
+  "book1CustomVgaAtlas": {
+    "framesPath": "book1/vga/custom-vga.frames.json",
+    "imagePath": "book1/vga/custom-vga.png"
+  },
+  "book1TerrainVgaAtlas": {
+    "framesPath": "book1/vga/terrain-vga.frames.json",
+    "imagePath": "book1/vga/terrain-vga.png"
+  },
+  "fontAtlas": {
+    "framesPath": "common/vga/font-8x8.frames.json",
+    "imagePath": "common/vga/font-8x8.png"
+  },
+  "palettePath": "common/vga/vga-palette.json",
+  "railFrameIds": {
+    "broken": "rail_broken",
+    "curve_ne": "rail_curve_ne",
+    "curve_nw": "rail_curve_nw",
+    "curve_se": "rail_curve_se",
+    "curve_sw": "rail_curve_sw",
+    "end": "rail_end",
+    "junction": "rail_junction",
+    "straight_ew": "rail_straight_ew",
+    "straight_ns": "rail_straight_ns"
+  },
+  "sanctumFrameIds": {
+    "orbOfZamora": "orb_of_zamora",
+    "orbPedestal": "orb_pedestal",
+    "paltivarArch": "paltivar_arch",
+    "paltivarBanner": "paltivar_banner",
+    "paltivarBrazier": "paltivar_brazier"
+  },
+  "sharedAtlasRefs": {
+    "book2Ceilings": {
+      "framesPath": "book2/atlases/cat5_ceilings.frames.json",
+      "imagePath": "book2/atlases/cat5_ceilings.png"
+    },
+    "book2Floors": {
+      "framesPath": "book2/atlases/cat4_floors.frames.json",
+      "imagePath": "book2/atlases/cat4_floors.png"
+    },
+    "book2MonstersNarrow": {
+      "framesPath": "book2/atlases/cat2_monsters_narrow.frames.json",
+      "imagePath": "book2/atlases/cat2_monsters_narrow.png"
+    },
+    "book2MonstersWide": {
+      "framesPath": "book2/atlases/cat3_monsters_wide.frames.json",
+      "imagePath": "book2/atlases/cat3_monsters_wide.png"
+    },
+    "book2Walls": {
+      "framesPath": "book2/atlases/cat1_walls.frames.json",
+      "imagePath": "book2/atlases/cat1_walls.png"
+    }
+  },
+  "sharedMonsterSourceBook": "book2",
+  "sharedWallSourceBook": "book2",
+  "signFrameIds": {
+    "guild": "sign_guild",
+    "inn": "sign_inn",
+    "mine": "sign_mine",
+    "shop": "sign_shop",
+    "tavern": "sign_tavern",
+    "temple": "sign_temple"
+  },
+  "terrainFrameIds": {
+    "grass": "book1_floor_grass",
+    "mine_floor": "book1_floor_mine_stone",
+    "mine_wall": "book1_wall_mine_rock",
+    "mountain": "book1_wall_mountain_cliff",
+    "road": "book1_floor_road",
+    "town_floor": "book1_floor_town_cobble",
+    "town_wall": "book1_wall_town_timber",
+    "water": "book1_floor_water"
+  },
+  "veinFrameIds": {
+    "copper": "vein_copper",
+    "depleted": "vein_depleted",
+    "gold": "vein_gold",
+    "iron": "vein_iron",
+    "lead": "vein_lead",
+    "nickel": "vein_nickel",
+    "nuore": "vein_nuore",
+    "platinum": "vein_platinum",
+    "silver": "vein_silver"
+  },
+  "version": 1
+}

@@ -1,0 +1,4009 @@
+{
+  "book": "book3",
+  "cellKindCount": 63,
+  "cellKinds": {
+    "0": {
+      "ceiling": 0,
+      "floor": 0,
+      "icon": 29,
+      "id": 0,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "1": {
+      "ceiling": 0,
+      "floor": 1,
+      "icon": 30,
+      "id": 1,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "2": {
+      "ceiling": 0,
+      "floor": 0,
+      "icon": 31,
+      "id": 2,
+      "unk3": 22,
+      "wall": 120,
+      "wallVariantOff": 0
+    },
+    "3": {
+      "ceiling": 0,
+      "floor": 0,
+      "icon": 66,
+      "id": 3,
+      "unk3": 22,
+      "wall": 71,
+      "wallVariantOff": 14
+    },
+    "4": {
+      "ceiling": 0,
+      "floor": 0,
+      "icon": 83,
+      "id": 4,
+      "unk3": 22,
+      "wall": 90,
+      "wallVariantOff": 28
+    },
+    "5": {
+      "ceiling": 0,
+      "floor": 0,
+      "icon": 31,
+      "id": 5,
+      "unk3": 22,
+      "wall": 96,
+      "wallVariantOff": 0
+    },
+    "6": {
+      "ceiling": 0,
+      "floor": 0,
+      "icon": 92,
+      "id": 6,
+      "unk3": 22,
+      "wall": 26,
+      "wallVariantOff": 42
+    },
+    "7": {
+      "ceiling": 0,
+      "floor": 0,
+      "icon": 122,
+      "id": 7,
+      "unk3": 23,
+      "wall": 127,
+      "wallVariantOff": 0
+    },
+    "8": {
+      "ceiling": 0,
+      "floor": 0,
+      "icon": 135,
+      "id": 8,
+      "unk3": 23,
+      "wall": 143,
+      "wallVariantOff": 14
+    },
+    "100": {
+      "ceiling": 0,
+      "floor": 0,
+      "icon": 0,
+      "id": 100,
+      "unk3": 22,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "101": {
+      "ceiling": 0,
+      "floor": 0,
+      "icon": 0,
+      "id": 101,
+      "unk3": 22,
+      "wall": 0,
+      "wallVariantOff": 14
+    },
+    "102": {
+      "ceiling": 0,
+      "floor": 0,
+      "icon": 0,
+      "id": 102,
+      "unk3": 22,
+      "wall": 0,
+      "wallVariantOff": 28
+    },
+    "200": {
+      "ceiling": 0,
+      "floor": 4,
+      "icon": 32,
+      "id": 200,
+      "unk3": 22,
+      "wall": 14,
+      "wallVariantOff": 0
+    },
+    "201": {
+      "ceiling": 0,
+      "floor": 0,
+      "icon": 52,
+      "id": 201,
+      "unk3": 22,
+      "wall": 23,
+      "wallVariantOff": 0
+    },
+    "202": {
+      "ceiling": 0,
+      "floor": 13,
+      "icon": 32,
+      "id": 202,
+      "unk3": 22,
+      "wall": 72,
+      "wallVariantOff": 14
+    },
+    "203": {
+      "ceiling": 0,
+      "floor": 13,
+      "icon": 84,
+      "id": 203,
+      "unk3": 22,
+      "wall": 91,
+      "wallVariantOff": 28
+    },
+    "204": {
+      "ceiling": 0,
+      "floor": 0,
+      "icon": 102,
+      "id": 204,
+      "unk3": 22,
+      "wall": 109,
+      "wallVariantOff": 14
+    },
+    "205": {
+      "ceiling": 0,
+      "floor": 0,
+      "icon": 103,
+      "id": 205,
+      "unk3": 22,
+      "wall": 111,
+      "wallVariantOff": 28
+    },
+    "206": {
+      "ceiling": 0,
+      "floor": 13,
+      "icon": 32,
+      "id": 206,
+      "unk3": 23,
+      "wall": 128,
+      "wallVariantOff": 0
+    },
+    "207": {
+      "ceiling": 0,
+      "floor": 0,
+      "icon": 123,
+      "id": 207,
+      "unk3": 23,
+      "wall": 130,
+      "wallVariantOff": 0
+    },
+    "300": {
+      "ceiling": 0,
+      "floor": 2,
+      "icon": 33,
+      "id": 300,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "301": {
+      "ceiling": 0,
+      "floor": 3,
+      "icon": 34,
+      "id": 301,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "302": {
+      "ceiling": 0,
+      "floor": 8,
+      "icon": 38,
+      "id": 302,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "303": {
+      "ceiling": 0,
+      "floor": 9,
+      "icon": 39,
+      "id": 303,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "304": {
+      "ceiling": 4,
+      "floor": 4,
+      "icon": 48,
+      "id": 304,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "305": {
+      "ceiling": 5,
+      "floor": 5,
+      "icon": 48,
+      "id": 305,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "306": {
+      "ceiling": 0,
+      "floor": 12,
+      "icon": 54,
+      "id": 306,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "307": {
+      "ceiling": 0,
+      "floor": 13,
+      "icon": 55,
+      "id": 307,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "308": {
+      "ceiling": 0,
+      "floor": 10,
+      "icon": 64,
+      "id": 308,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "309": {
+      "ceiling": 0,
+      "floor": 11,
+      "icon": 65,
+      "id": 309,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "310": {
+      "ceiling": 0,
+      "floor": 14,
+      "icon": 80,
+      "id": 310,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "311": {
+      "ceiling": 0,
+      "floor": 15,
+      "icon": 80,
+      "id": 311,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "312": {
+      "ceiling": 4,
+      "floor": 16,
+      "icon": 81,
+      "id": 312,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "313": {
+      "ceiling": 5,
+      "floor": 17,
+      "icon": 81,
+      "id": 313,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "314": {
+      "ceiling": 8,
+      "floor": 4,
+      "icon": 48,
+      "id": 314,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "315": {
+      "ceiling": 9,
+      "floor": 5,
+      "icon": 48,
+      "id": 315,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "316": {
+      "ceiling": 6,
+      "floor": 18,
+      "icon": 87,
+      "id": 316,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "317": {
+      "ceiling": 7,
+      "floor": 19,
+      "icon": 88,
+      "id": 317,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "318": {
+      "ceiling": 6,
+      "floor": 14,
+      "icon": 80,
+      "id": 318,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "319": {
+      "ceiling": 7,
+      "floor": 15,
+      "icon": 80,
+      "id": 319,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "320": {
+      "ceiling": 10,
+      "floor": 18,
+      "icon": 87,
+      "id": 320,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "321": {
+      "ceiling": 11,
+      "floor": 19,
+      "icon": 88,
+      "id": 321,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "322": {
+      "ceiling": 6,
+      "floor": 6,
+      "icon": 38,
+      "id": 322,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "323": {
+      "ceiling": 7,
+      "floor": 7,
+      "icon": 39,
+      "id": 323,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "324": {
+      "ceiling": 0,
+      "floor": 16,
+      "icon": 81,
+      "id": 324,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "325": {
+      "ceiling": 0,
+      "floor": 17,
+      "icon": 81,
+      "id": 325,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "326": {
+      "ceiling": 10,
+      "floor": 6,
+      "icon": 38,
+      "id": 326,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "327": {
+      "ceiling": 11,
+      "floor": 7,
+      "icon": 39,
+      "id": 327,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "328": {
+      "ceiling": 0,
+      "floor": 20,
+      "icon": 115,
+      "id": 328,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "329": {
+      "ceiling": 0,
+      "floor": 21,
+      "icon": 116,
+      "id": 329,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "330": {
+      "ceiling": 0,
+      "floor": 22,
+      "icon": 124,
+      "id": 330,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "331": {
+      "ceiling": 0,
+      "floor": 23,
+      "icon": 125,
+      "id": 331,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "332": {
+      "ceiling": 0,
+      "floor": 24,
+      "icon": 126,
+      "id": 332,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "333": {
+      "ceiling": 0,
+      "floor": 25,
+      "icon": 127,
+      "id": 333,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "334": {
+      "ceiling": 6,
+      "floor": 22,
+      "icon": 124,
+      "id": 334,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "335": {
+      "ceiling": 7,
+      "floor": 23,
+      "icon": 125,
+      "id": 335,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "336": {
+      "ceiling": 6,
+      "floor": 24,
+      "icon": 126,
+      "id": 336,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "337": {
+      "ceiling": 7,
+      "floor": 25,
+      "icon": 127,
+      "id": 337,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "338": {
+      "ceiling": 6,
+      "floor": 20,
+      "icon": 115,
+      "id": 338,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "339": {
+      "ceiling": 7,
+      "floor": 21,
+      "icon": 116,
+      "id": 339,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "340": {
+      "ceiling": 12,
+      "floor": 26,
+      "icon": 133,
+      "id": 340,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "341": {
+      "ceiling": 13,
+      "floor": 27,
+      "icon": 134,
+      "id": 341,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    },
+    "400": {
+      "ceiling": 0,
+      "floor": 0,
+      "icon": 0,
+      "id": 400,
+      "unk3": 0,
+      "wall": 0,
+      "wallVariantOff": 0
+    }
+  },
+  "objectKindCount": 137,
+  "objectKinds": {
+    "0": {
+      "icon": 0,
+      "id": 0,
+      "picE": 0,
+      "picN": 0,
+      "picS": 0,
+      "picW": 0
+    },
+    "1": {
+      "icon": 35,
+      "id": 1,
+      "picE": 2,
+      "picN": 1,
+      "picS": 1,
+      "picW": 2
+    },
+    "2": {
+      "icon": 40,
+      "id": 2,
+      "picE": 6,
+      "picN": 5,
+      "picS": 5,
+      "picW": 6
+    },
+    "3": {
+      "icon": 41,
+      "id": 3,
+      "picE": 4,
+      "picN": 3,
+      "picS": 3,
+      "picW": 4
+    },
+    "4": {
+      "icon": 59,
+      "id": 4,
+      "picE": 8,
+      "picN": 7,
+      "picS": 7,
+      "picW": 8
+    },
+    "5": {
+      "icon": 0,
+      "id": 5,
+      "picE": 9,
+      "picN": 9,
+      "picS": 9,
+      "picW": 9
+    },
+    "6": {
+      "icon": 117,
+      "id": 6,
+      "picE": 251,
+      "picN": 250,
+      "picS": 250,
+      "picW": 251
+    },
+    "7": {
+      "icon": 40,
+      "id": 7,
+      "picE": 255,
+      "picN": 254,
+      "picS": 254,
+      "picW": 255
+    },
+    "8": {
+      "icon": 118,
+      "id": 8,
+      "picE": 252,
+      "picN": 252,
+      "picS": 252,
+      "picW": 252
+    },
+    "9": {
+      "icon": 141,
+      "id": 9,
+      "picE": 257,
+      "picN": 256,
+      "picS": 256,
+      "picW": 257
+    },
+    "10": {
+      "icon": 142,
+      "id": 10,
+      "picE": 259,
+      "picN": 258,
+      "picS": 258,
+      "picW": 259
+    },
+    "100": {
+      "icon": 36,
+      "id": 100,
+      "picE": 18,
+      "picN": 16,
+      "picS": 17,
+      "picW": 19
+    },
+    "101": {
+      "icon": 44,
+      "id": 101,
+      "picE": 19,
+      "picN": 17,
+      "picS": 16,
+      "picW": 18
+    },
+    "102": {
+      "icon": 45,
+      "id": 102,
+      "picE": 16,
+      "picN": 19,
+      "picS": 18,
+      "picW": 17
+    },
+    "103": {
+      "icon": 46,
+      "id": 103,
+      "picE": 17,
+      "picN": 18,
+      "picS": 19,
+      "picW": 16
+    },
+    "104": {
+      "icon": 47,
+      "id": 104,
+      "picE": 53,
+      "picN": 52,
+      "picS": 52,
+      "picW": 53
+    },
+    "105": {
+      "icon": 49,
+      "id": 105,
+      "picE": 29,
+      "picN": 27,
+      "picS": 28,
+      "picW": 29
+    },
+    "106": {
+      "icon": 49,
+      "id": 106,
+      "picE": 32,
+      "picN": 30,
+      "picS": 28,
+      "picW": 31
+    },
+    "107": {
+      "icon": 49,
+      "id": 107,
+      "picE": 29,
+      "picN": 28,
+      "picS": 27,
+      "picW": 29
+    },
+    "108": {
+      "icon": 49,
+      "id": 108,
+      "picE": 31,
+      "picN": 28,
+      "picS": 30,
+      "picW": 32
+    },
+    "109": {
+      "icon": 50,
+      "id": 109,
+      "picE": 27,
+      "picN": 29,
+      "picS": 29,
+      "picW": 28
+    },
+    "110": {
+      "icon": 50,
+      "id": 110,
+      "picE": 30,
+      "picN": 31,
+      "picS": 32,
+      "picW": 28
+    },
+    "111": {
+      "icon": 50,
+      "id": 111,
+      "picE": 28,
+      "picN": 29,
+      "picS": 29,
+      "picW": 27
+    },
+    "112": {
+      "icon": 50,
+      "id": 112,
+      "picE": 28,
+      "picN": 32,
+      "picS": 31,
+      "picW": 30
+    },
+    "113": {
+      "icon": 51,
+      "id": 113,
+      "picE": 49,
+      "picN": 46,
+      "picS": 48,
+      "picW": 47
+    },
+    "114": {
+      "icon": 56,
+      "id": 114,
+      "picE": 55,
+      "picN": 56,
+      "picS": 54,
+      "picW": 55
+    },
+    "115": {
+      "icon": 56,
+      "id": 115,
+      "picE": 55,
+      "picN": 54,
+      "picS": 56,
+      "picW": 55
+    },
+    "116": {
+      "icon": 56,
+      "id": 116,
+      "picE": 56,
+      "picN": 55,
+      "picS": 55,
+      "picW": 54
+    },
+    "117": {
+      "icon": 56,
+      "id": 117,
+      "picE": 54,
+      "picN": 55,
+      "picS": 55,
+      "picW": 56
+    },
+    "118": {
+      "icon": 57,
+      "id": 118,
+      "picE": 58,
+      "picN": 57,
+      "picS": 57,
+      "picW": 58
+    },
+    "119": {
+      "icon": 58,
+      "id": 119,
+      "picE": 57,
+      "picN": 58,
+      "picS": 58,
+      "picW": 57
+    },
+    "120": {
+      "icon": 56,
+      "id": 120,
+      "picE": 62,
+      "picN": 59,
+      "picS": 61,
+      "picW": 62
+    },
+    "121": {
+      "icon": 56,
+      "id": 121,
+      "picE": 62,
+      "picN": 61,
+      "picS": 59,
+      "picW": 62
+    },
+    "122": {
+      "icon": 56,
+      "id": 122,
+      "picE": 59,
+      "picN": 62,
+      "picS": 62,
+      "picW": 61
+    },
+    "123": {
+      "icon": 56,
+      "id": 123,
+      "picE": 61,
+      "picN": 62,
+      "picS": 62,
+      "picW": 59
+    },
+    "124": {
+      "icon": 56,
+      "id": 124,
+      "picE": 55,
+      "picN": 60,
+      "picS": 54,
+      "picW": 55
+    },
+    "125": {
+      "icon": 56,
+      "id": 125,
+      "picE": 55,
+      "picN": 54,
+      "picS": 60,
+      "picW": 55
+    },
+    "126": {
+      "icon": 56,
+      "id": 126,
+      "picE": 60,
+      "picN": 55,
+      "picS": 55,
+      "picW": 54
+    },
+    "127": {
+      "icon": 56,
+      "id": 127,
+      "picE": 54,
+      "picN": 55,
+      "picS": 55,
+      "picW": 60
+    },
+    "128": {
+      "icon": 60,
+      "id": 128,
+      "picE": 65,
+      "picN": 63,
+      "picS": 64,
+      "picW": 65
+    },
+    "129": {
+      "icon": 60,
+      "id": 129,
+      "picE": 69,
+      "picN": 66,
+      "picS": 67,
+      "picW": 68
+    },
+    "130": {
+      "icon": 60,
+      "id": 130,
+      "picE": 65,
+      "picN": 64,
+      "picS": 63,
+      "picW": 65
+    },
+    "131": {
+      "icon": 60,
+      "id": 131,
+      "picE": 68,
+      "picN": 67,
+      "picS": 66,
+      "picW": 69
+    },
+    "132": {
+      "icon": 61,
+      "id": 132,
+      "picE": 63,
+      "picN": 65,
+      "picS": 65,
+      "picW": 64
+    },
+    "133": {
+      "icon": 61,
+      "id": 133,
+      "picE": 66,
+      "picN": 68,
+      "picS": 69,
+      "picW": 67
+    },
+    "134": {
+      "icon": 61,
+      "id": 134,
+      "picE": 64,
+      "picN": 65,
+      "picS": 65,
+      "picW": 63
+    },
+    "135": {
+      "icon": 61,
+      "id": 135,
+      "picE": 67,
+      "picN": 69,
+      "picS": 68,
+      "picW": 66
+    },
+    "136": {
+      "icon": 70,
+      "id": 136,
+      "picE": 86,
+      "picN": 86,
+      "picS": 86,
+      "picW": 86
+    },
+    "137": {
+      "icon": 70,
+      "id": 137,
+      "picE": 87,
+      "picN": 87,
+      "picS": 87,
+      "picW": 87
+    },
+    "138": {
+      "icon": 56,
+      "id": 138,
+      "picE": 62,
+      "picN": 89,
+      "picS": 61,
+      "picW": 62
+    },
+    "139": {
+      "icon": 56,
+      "id": 139,
+      "picE": 62,
+      "picN": 61,
+      "picS": 89,
+      "picW": 62
+    },
+    "140": {
+      "icon": 56,
+      "id": 140,
+      "picE": 89,
+      "picN": 62,
+      "picS": 62,
+      "picW": 61
+    },
+    "141": {
+      "icon": 56,
+      "id": 141,
+      "picE": 61,
+      "picN": 62,
+      "picS": 62,
+      "picW": 89
+    },
+    "142": {
+      "icon": 91,
+      "id": 142,
+      "picE": 105,
+      "picN": 105,
+      "picS": 105,
+      "picW": 105
+    },
+    "143": {
+      "icon": 93,
+      "id": 143,
+      "picE": 106,
+      "picN": 106,
+      "picS": 106,
+      "picW": 106
+    },
+    "144": {
+      "icon": 104,
+      "id": 144,
+      "picE": 113,
+      "picN": 113,
+      "picS": 113,
+      "picW": 113
+    },
+    "145": {
+      "icon": 113,
+      "id": 145,
+      "picE": 0,
+      "picN": 0,
+      "picS": 0,
+      "picW": 0
+    },
+    "146": {
+      "icon": 113,
+      "id": 146,
+      "picE": 0,
+      "picN": 0,
+      "picS": 0,
+      "picW": 0
+    },
+    "147": {
+      "icon": 113,
+      "id": 147,
+      "picE": 0,
+      "picN": 0,
+      "picS": 0,
+      "picW": 0
+    },
+    "148": {
+      "icon": 113,
+      "id": 148,
+      "picE": 0,
+      "picN": 0,
+      "picS": 0,
+      "picW": 0
+    },
+    "149": {
+      "icon": 114,
+      "id": 149,
+      "picE": 122,
+      "picN": 122,
+      "picS": 122,
+      "picW": 122
+    },
+    "150": {
+      "icon": 121,
+      "id": 150,
+      "picE": 126,
+      "picN": 125,
+      "picS": 125,
+      "picW": 126
+    },
+    "151": {
+      "icon": 56,
+      "id": 151,
+      "picE": 55,
+      "picN": 136,
+      "picS": 54,
+      "picW": 55
+    },
+    "152": {
+      "icon": 56,
+      "id": 152,
+      "picE": 55,
+      "picN": 54,
+      "picS": 136,
+      "picW": 55
+    },
+    "153": {
+      "icon": 56,
+      "id": 153,
+      "picE": 136,
+      "picN": 55,
+      "picS": 55,
+      "picW": 54
+    },
+    "154": {
+      "icon": 56,
+      "id": 154,
+      "picE": 54,
+      "picN": 55,
+      "picS": 55,
+      "picW": 136
+    },
+    "155": {
+      "icon": 104,
+      "id": 155,
+      "picE": 113,
+      "picN": 113,
+      "picS": 113,
+      "picW": 113
+    },
+    "156": {
+      "icon": 0,
+      "id": 156,
+      "picE": 0,
+      "picN": 0,
+      "picS": 0,
+      "picW": 0
+    },
+    "157": {
+      "icon": 0,
+      "id": 157,
+      "picE": 0,
+      "picN": 0,
+      "picS": 0,
+      "picW": 0
+    },
+    "158": {
+      "icon": 0,
+      "id": 158,
+      "picE": 0,
+      "picN": 0,
+      "picS": 0,
+      "picW": 0
+    },
+    "159": {
+      "icon": 0,
+      "id": 159,
+      "picE": 0,
+      "picN": 0,
+      "picS": 0,
+      "picW": 0
+    },
+    "160": {
+      "icon": 129,
+      "id": 160,
+      "picE": 139,
+      "picN": 138,
+      "picS": 138,
+      "picW": 139
+    },
+    "161": {
+      "icon": 136,
+      "id": 161,
+      "picE": 145,
+      "picN": 144,
+      "picS": 144,
+      "picW": 145
+    },
+    "162": {
+      "icon": 104,
+      "id": 162,
+      "picE": 113,
+      "picN": 113,
+      "picS": 113,
+      "picW": 113
+    },
+    "163": {
+      "icon": 104,
+      "id": 163,
+      "picE": 113,
+      "picN": 113,
+      "picS": 113,
+      "picW": 113
+    },
+    "164": {
+      "icon": 104,
+      "id": 164,
+      "picE": 113,
+      "picN": 113,
+      "picS": 113,
+      "picW": 113
+    },
+    "165": {
+      "icon": 104,
+      "id": 165,
+      "picE": 113,
+      "picN": 113,
+      "picS": 113,
+      "picW": 113
+    },
+    "166": {
+      "icon": 104,
+      "id": 166,
+      "picE": 113,
+      "picN": 113,
+      "picS": 113,
+      "picW": 113
+    },
+    "167": {
+      "icon": 137,
+      "id": 167,
+      "picE": 151,
+      "picN": 149,
+      "picS": 150,
+      "picW": 152
+    },
+    "168": {
+      "icon": 138,
+      "id": 168,
+      "picE": 151,
+      "picN": 150,
+      "picS": 149,
+      "picW": 152
+    },
+    "169": {
+      "icon": 139,
+      "id": 169,
+      "picE": 149,
+      "picN": 152,
+      "picS": 151,
+      "picW": 150
+    },
+    "170": {
+      "icon": 140,
+      "id": 170,
+      "picE": 150,
+      "picN": 151,
+      "picS": 152,
+      "picW": 149
+    },
+    "200": {
+      "icon": 37,
+      "id": 200,
+      "picE": 20,
+      "picN": 20,
+      "picS": 20,
+      "picW": 20
+    },
+    "201": {
+      "icon": 42,
+      "id": 201,
+      "picE": 50,
+      "picN": 50,
+      "picS": 50,
+      "picW": 50
+    },
+    "202": {
+      "icon": 43,
+      "id": 202,
+      "picE": 51,
+      "picN": 51,
+      "picS": 51,
+      "picW": 51
+    },
+    "203": {
+      "icon": 31,
+      "id": 203,
+      "picE": 0,
+      "picN": 22,
+      "picS": 0,
+      "picW": 0
+    },
+    "204": {
+      "icon": 31,
+      "id": 204,
+      "picE": 0,
+      "picN": 0,
+      "picS": 22,
+      "picW": 0
+    },
+    "205": {
+      "icon": 31,
+      "id": 205,
+      "picE": 22,
+      "picN": 0,
+      "picS": 0,
+      "picW": 0
+    },
+    "206": {
+      "icon": 31,
+      "id": 206,
+      "picE": 0,
+      "picN": 0,
+      "picS": 0,
+      "picW": 22
+    },
+    "207": {
+      "icon": 32,
+      "id": 207,
+      "picE": 21,
+      "picN": 21,
+      "picS": 21,
+      "picW": 21
+    },
+    "208": {
+      "icon": 53,
+      "id": 208,
+      "picE": 33,
+      "picN": 33,
+      "picS": 33,
+      "picW": 33
+    },
+    "209": {
+      "icon": 62,
+      "id": 209,
+      "picE": 25,
+      "picN": 25,
+      "picS": 25,
+      "picW": 25
+    },
+    "210": {
+      "icon": 63,
+      "id": 210,
+      "picE": 70,
+      "picN": 70,
+      "picS": 70,
+      "picW": 70
+    },
+    "211": {
+      "icon": 53,
+      "id": 211,
+      "picE": 74,
+      "picN": 74,
+      "picS": 74,
+      "picW": 74
+    },
+    "212": {
+      "icon": 67,
+      "id": 212,
+      "picE": 75,
+      "picN": 75,
+      "picS": 75,
+      "picW": 75
+    },
+    "213": {
+      "icon": 69,
+      "id": 213,
+      "picE": 76,
+      "picN": 76,
+      "picS": 76,
+      "picW": 76
+    },
+    "214": {
+      "icon": 68,
+      "id": 214,
+      "picE": 77,
+      "picN": 77,
+      "picS": 77,
+      "picW": 77
+    },
+    "215": {
+      "icon": 71,
+      "id": 215,
+      "picE": 78,
+      "picN": 78,
+      "picS": 78,
+      "picW": 78
+    },
+    "216": {
+      "icon": 72,
+      "id": 216,
+      "picE": 79,
+      "picN": 79,
+      "picS": 79,
+      "picW": 79
+    },
+    "217": {
+      "icon": 73,
+      "id": 217,
+      "picE": 80,
+      "picN": 80,
+      "picS": 80,
+      "picW": 80
+    },
+    "218": {
+      "icon": 74,
+      "id": 218,
+      "picE": 81,
+      "picN": 81,
+      "picS": 81,
+      "picW": 81
+    },
+    "219": {
+      "icon": 75,
+      "id": 219,
+      "picE": 82,
+      "picN": 82,
+      "picS": 82,
+      "picW": 82
+    },
+    "220": {
+      "icon": 76,
+      "id": 220,
+      "picE": 83,
+      "picN": 83,
+      "picS": 83,
+      "picW": 83
+    },
+    "221": {
+      "icon": 77,
+      "id": 221,
+      "picE": 84,
+      "picN": 84,
+      "picS": 84,
+      "picW": 84
+    },
+    "222": {
+      "icon": 78,
+      "id": 222,
+      "picE": 85,
+      "picN": 85,
+      "picS": 85,
+      "picW": 85
+    },
+    "223": {
+      "icon": 79,
+      "id": 223,
+      "picE": 88,
+      "picN": 88,
+      "picS": 88,
+      "picW": 88
+    },
+    "224": {
+      "icon": 82,
+      "id": 224,
+      "picE": 95,
+      "picN": 95,
+      "picS": 95,
+      "picW": 95
+    },
+    "225": {
+      "icon": 85,
+      "id": 225,
+      "picE": 94,
+      "picN": 94,
+      "picS": 94,
+      "picW": 94
+    },
+    "226": {
+      "icon": 84,
+      "id": 226,
+      "picE": 93,
+      "picN": 93,
+      "picS": 93,
+      "picW": 93
+    },
+    "227": {
+      "icon": 86,
+      "id": 227,
+      "picE": 97,
+      "picN": 97,
+      "picS": 97,
+      "picW": 97
+    },
+    "228": {
+      "icon": 89,
+      "id": 228,
+      "picE": 98,
+      "picN": 98,
+      "picS": 98,
+      "picW": 98
+    },
+    "229": {
+      "icon": 90,
+      "id": 229,
+      "picE": 104,
+      "picN": 104,
+      "picS": 104,
+      "picW": 104
+    },
+    "230": {
+      "icon": 90,
+      "id": 230,
+      "picE": 107,
+      "picN": 107,
+      "picS": 107,
+      "picW": 107
+    },
+    "231": {
+      "icon": 53,
+      "id": 231,
+      "picE": 108,
+      "picN": 108,
+      "picS": 108,
+      "picW": 108
+    },
+    "232": {
+      "icon": 105,
+      "id": 232,
+      "picE": 114,
+      "picN": 114,
+      "picS": 114,
+      "picW": 114
+    },
+    "233": {
+      "icon": 86,
+      "id": 233,
+      "picE": 115,
+      "picN": 115,
+      "picS": 115,
+      "picW": 115
+    },
+    "234": {
+      "icon": 110,
+      "id": 234,
+      "picE": 116,
+      "picN": 116,
+      "picS": 116,
+      "picW": 116
+    },
+    "235": {
+      "icon": 106,
+      "id": 235,
+      "picE": 117,
+      "picN": 117,
+      "picS": 117,
+      "picW": 117
+    },
+    "236": {
+      "icon": 107,
+      "id": 236,
+      "picE": 117,
+      "picN": 117,
+      "picS": 117,
+      "picW": 117
+    },
+    "237": {
+      "icon": 108,
+      "id": 237,
+      "picE": 117,
+      "picN": 117,
+      "picS": 117,
+      "picW": 117
+    },
+    "238": {
+      "icon": 109,
+      "id": 238,
+      "picE": 117,
+      "picN": 117,
+      "picS": 117,
+      "picW": 117
+    },
+    "239": {
+      "icon": 111,
+      "id": 239,
+      "picE": 118,
+      "picN": 118,
+      "picS": 118,
+      "picW": 118
+    },
+    "240": {
+      "icon": 112,
+      "id": 240,
+      "picE": 119,
+      "picN": 119,
+      "picS": 119,
+      "picW": 119
+    },
+    "241": {
+      "icon": 69,
+      "id": 241,
+      "picE": 121,
+      "picN": 121,
+      "picS": 121,
+      "picW": 121
+    },
+    "242": {
+      "icon": 119,
+      "id": 242,
+      "picE": 123,
+      "picN": 123,
+      "picS": 123,
+      "picW": 123
+    },
+    "243": {
+      "icon": 120,
+      "id": 243,
+      "picE": 124,
+      "picN": 124,
+      "picS": 124,
+      "picW": 124
+    },
+    "244": {
+      "icon": 111,
+      "id": 244,
+      "picE": 132,
+      "picN": 132,
+      "picS": 132,
+      "picW": 132
+    },
+    "245": {
+      "icon": 128,
+      "id": 245,
+      "picE": 133,
+      "picN": 133,
+      "picS": 133,
+      "picW": 133
+    },
+    "246": {
+      "icon": 31,
+      "id": 246,
+      "picE": 137,
+      "picN": 137,
+      "picS": 137,
+      "picW": 137
+    },
+    "247": {
+      "icon": 130,
+      "id": 247,
+      "picE": 140,
+      "picN": 140,
+      "picS": 140,
+      "picW": 140
+    },
+    "248": {
+      "icon": 131,
+      "id": 248,
+      "picE": 141,
+      "picN": 141,
+      "picS": 141,
+      "picW": 141
+    },
+    "249": {
+      "icon": 132,
+      "id": 249,
+      "picE": 142,
+      "picN": 142,
+      "picS": 142,
+      "picW": 142
+    },
+    "250": {
+      "icon": 68,
+      "id": 250,
+      "picE": 146,
+      "picN": 146,
+      "picS": 146,
+      "picW": 146
+    },
+    "251": {
+      "icon": 111,
+      "id": 251,
+      "picE": 148,
+      "picN": 148,
+      "picS": 148,
+      "picW": 148
+    },
+    "252": {
+      "icon": 143,
+      "id": 252,
+      "picE": 153,
+      "picN": 153,
+      "picS": 153,
+      "picW": 153
+    },
+    "253": {
+      "icon": 144,
+      "id": 253,
+      "picE": 154,
+      "picN": 154,
+      "picS": 154,
+      "picW": 154
+    },
+    "300": {
+      "icon": 0,
+      "id": 300,
+      "picE": 0,
+      "picN": 0,
+      "picS": 0,
+      "picW": 0
+    }
+  },
+  "passwordCount": 35,
+  "passwords": [
+    {
+      "id": 0,
+      "params": [
+        7,
+        53169,
+        8192,
+        26,
+        0
+      ],
+      "word": "NOBLEMAN"
+    },
+    {
+      "id": 1,
+      "params": [
+        10,
+        53171,
+        32768,
+        26,
+        0
+      ],
+      "word": "GAUNTLET"
+    },
+    {
+      "id": 2,
+      "params": [
+        25,
+        53173,
+        128,
+        26,
+        0
+      ],
+      "word": "COMPASSION"
+    },
+    {
+      "id": 3,
+      "params": [
+        28,
+        53175,
+        8192,
+        26,
+        0
+      ],
+      "word": "PATRIARCH"
+    },
+    {
+      "id": 4,
+      "params": [
+        36,
+        53177,
+        512,
+        26,
+        0
+      ],
+      "word": "PARCHMENT"
+    },
+    {
+      "id": 5,
+      "params": [
+        38,
+        53189,
+        4,
+        0,
+        0
+      ],
+      "word": ""
+    },
+    {
+      "id": 6,
+      "params": [
+        40,
+        53189,
+        16,
+        0,
+        0
+      ],
+      "word": ""
+    },
+    {
+      "id": 7,
+      "params": [
+        42,
+        53177,
+        256,
+        0,
+        0
+      ],
+      "word": ""
+    },
+    {
+      "id": 8,
+      "params": [
+        46,
+        53177,
+        16,
+        26,
+        0
+      ],
+      "word": "RUSE"
+    },
+    {
+      "id": 9,
+      "params": [
+        48,
+        53179,
+        16384,
+        0,
+        0
+      ],
+      "word": ""
+    },
+    {
+      "id": 10,
+      "params": [
+        50,
+        53179,
+        4096,
+        0,
+        0
+      ],
+      "word": ""
+    },
+    {
+      "id": 11,
+      "params": [
+        56,
+        53179,
+        32,
+        26,
+        0
+      ],
+      "word": "GEMSTONE"
+    },
+    {
+      "id": 12,
+      "params": [
+        58,
+        53181,
+        128,
+        0,
+        374
+      ],
+      "word": ""
+    },
+    {
+      "id": 13,
+      "params": [
+        60,
+        53179,
+        1,
+        26,
+        0
+      ],
+      "word": "CALANTHA"
+    },
+    {
+      "id": 14,
+      "params": [
+        62,
+        53181,
+        32768,
+        26,
+        0
+      ],
+      "word": "ALLIANCE"
+    },
+    {
+      "id": 15,
+      "params": [
+        65,
+        53181,
+        16,
+        0,
+        0
+      ],
+      "word": ""
+    },
+    {
+      "id": 16,
+      "params": [
+        66,
+        53181,
+        8,
+        0,
+        0
+      ],
+      "word": ""
+    },
+    {
+      "id": 17,
+      "params": [
+        67,
+        53181,
+        4,
+        0,
+        0
+      ],
+      "word": ""
+    },
+    {
+      "id": 18,
+      "params": [
+        68,
+        53181,
+        2,
+        0,
+        0
+      ],
+      "word": ""
+    },
+    {
+      "id": 19,
+      "params": [
+        69,
+        53181,
+        1,
+        0,
+        0
+      ],
+      "word": ""
+    },
+    {
+      "id": 20,
+      "params": [
+        70,
+        53183,
+        32768,
+        0,
+        0
+      ],
+      "word": ""
+    },
+    {
+      "id": 21,
+      "params": [
+        71,
+        53183,
+        16384,
+        0,
+        0
+      ],
+      "word": ""
+    },
+    {
+      "id": 22,
+      "params": [
+        72,
+        53183,
+        8192,
+        0,
+        0
+      ],
+      "word": ""
+    },
+    {
+      "id": 23,
+      "params": [
+        73,
+        53183,
+        2048,
+        0,
+        0
+      ],
+      "word": ""
+    },
+    {
+      "id": 24,
+      "params": [
+        75,
+        53185,
+        16,
+        26,
+        0
+      ],
+      "word": "TIMBER"
+    },
+    {
+      "id": 25,
+      "params": [
+        89,
+        53187,
+        64,
+        0,
+        0
+      ],
+      "word": ""
+    },
+    {
+      "id": 26,
+      "params": [
+        92,
+        53187,
+        16,
+        0,
+        0
+      ],
+      "word": ""
+    },
+    {
+      "id": 27,
+      "params": [
+        93,
+        53187,
+        4,
+        0,
+        0
+      ],
+      "word": ""
+    },
+    {
+      "id": 28,
+      "params": [
+        94,
+        53187,
+        1,
+        0,
+        0
+      ],
+      "word": ""
+    },
+    {
+      "id": 29,
+      "params": [
+        95,
+        53189,
+        16384,
+        0,
+        0
+      ],
+      "word": ""
+    },
+    {
+      "id": 30,
+      "params": [
+        96,
+        53189,
+        4096,
+        0,
+        0
+      ],
+      "word": ""
+    },
+    {
+      "id": 31,
+      "params": [
+        98,
+        53191,
+        8192,
+        0,
+        0
+      ],
+      "word": ""
+    },
+    {
+      "id": 32,
+      "params": [
+        108,
+        53191,
+        8,
+        26,
+        0
+      ],
+      "word": "SOLITAIRE"
+    },
+    {
+      "id": 33,
+      "params": [
+        133,
+        53193,
+        512,
+        26,
+        0
+      ],
+      "word": "DELIA"
+    },
+    {
+      "id": 34,
+      "params": [
+        134,
+        53193,
+        64,
+        26,
+        0
+      ],
+      "word": "DRAGONSKIN"
+    }
+  ],
+  "teleportCount": 139,
+  "teleports": [
+    {
+      "destX": 63,
+      "destY": 59,
+      "facingBits": 16384,
+      "id": 0,
+      "params": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 460,
+      "destY": 46,
+      "facingBits": 32768,
+      "id": 1,
+      "params": [
+        32,
+        0,
+        0,
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "destX": 365,
+      "destY": 76,
+      "facingBits": 8192,
+      "id": 2,
+      "params": [
+        44,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 514,
+      "destY": 44,
+      "facingBits": 32768,
+      "id": 3,
+      "params": [
+        32,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 339,
+      "destY": 84,
+      "facingBits": 16384,
+      "id": 4,
+      "params": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 514,
+      "destY": 44,
+      "facingBits": 32768,
+      "id": 5,
+      "params": [
+        32,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 539,
+      "destY": 41,
+      "facingBits": 32768,
+      "id": 6,
+      "params": [
+        0,
+        0,
+        0,
+        3,
+        32768,
+        32768
+      ]
+    },
+    {
+      "destX": 499,
+      "destY": 41,
+      "facingBits": 32768,
+      "id": 7,
+      "params": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 69,
+      "destY": 49,
+      "facingBits": 32768,
+      "id": 8,
+      "params": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 540,
+      "destY": 125,
+      "facingBits": 16384,
+      "id": 9,
+      "params": [
+        0,
+        0,
+        0,
+        1,
+        32768,
+        0
+      ]
+    },
+    {
+      "destX": 540,
+      "destY": 123,
+      "facingBits": 32768,
+      "id": 10,
+      "params": [
+        0,
+        0,
+        0,
+        4,
+        0,
+        8192
+      ]
+    },
+    {
+      "destX": 322,
+      "destY": 74,
+      "facingBits": 32768,
+      "id": 11,
+      "params": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 580,
+      "destY": 27,
+      "facingBits": 16384,
+      "id": 12,
+      "params": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        32768
+      ]
+    },
+    {
+      "destX": 488,
+      "destY": 32,
+      "facingBits": 4096,
+      "id": 13,
+      "params": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 675,
+      "destY": 30,
+      "facingBits": 8192,
+      "id": 14,
+      "params": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        32768
+      ]
+    },
+    {
+      "destX": 646,
+      "destY": 44,
+      "facingBits": 32768,
+      "id": 15,
+      "params": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        32768
+      ]
+    },
+    {
+      "destX": 59,
+      "destY": 51,
+      "facingBits": 4096,
+      "id": 16,
+      "params": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 655,
+      "destY": 39,
+      "facingBits": 32768,
+      "id": 17,
+      "params": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        32768
+      ]
+    },
+    {
+      "destX": 655,
+      "destY": 43,
+      "facingBits": 16384,
+      "id": 18,
+      "params": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        32768
+      ]
+    },
+    {
+      "destX": 647,
+      "destY": 30,
+      "facingBits": 8192,
+      "id": 19,
+      "params": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        32768
+      ]
+    },
+    {
+      "destX": 651,
+      "destY": 30,
+      "facingBits": 4096,
+      "id": 20,
+      "params": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        32768
+      ]
+    },
+    {
+      "destX": 56,
+      "destY": 55,
+      "facingBits": 16384,
+      "id": 21,
+      "params": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 699,
+      "destY": 45,
+      "facingBits": 32768,
+      "id": 22,
+      "params": [
+        32,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 499,
+      "destY": 30,
+      "facingBits": 16384,
+      "id": 23,
+      "params": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 724,
+      "destY": 35,
+      "facingBits": 4096,
+      "id": 24,
+      "params": [
+        0,
+        0,
+        0,
+        6,
+        32768,
+        8192
+      ]
+    },
+    {
+      "destX": 686,
+      "destY": 26,
+      "facingBits": 4096,
+      "id": 25,
+      "params": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 301,
+      "destY": 37,
+      "facingBits": 4096,
+      "id": 26,
+      "params": [
+        44,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 444,
+      "destY": 60,
+      "facingBits": 4096,
+      "id": 27,
+      "params": [
+        32,
+        0,
+        0,
+        1,
+        32768,
+        0
+      ]
+    },
+    {
+      "destX": 303,
+      "destY": 37,
+      "facingBits": 8192,
+      "id": 28,
+      "params": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 499,
+      "destY": 70,
+      "facingBits": 32768,
+      "id": 29,
+      "params": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        32768
+      ]
+    },
+    {
+      "destX": 315,
+      "destY": 45,
+      "facingBits": 16384,
+      "id": 30,
+      "params": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 547,
+      "destY": 59,
+      "facingBits": 8192,
+      "id": 31,
+      "params": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        32768
+      ]
+    },
+    {
+      "destX": 506,
+      "destY": 59,
+      "facingBits": 8192,
+      "id": 32,
+      "params": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        32768
+      ]
+    },
+    {
+      "destX": 315,
+      "destY": 45,
+      "facingBits": 16384,
+      "id": 33,
+      "params": [
+        44,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 148,
+      "destY": 25,
+      "facingBits": 8192,
+      "id": 34,
+      "params": [
+        44,
+        0,
+        0,
+        7,
+        0,
+        1
+      ]
+    },
+    {
+      "destX": 121,
+      "destY": 51,
+      "facingBits": 4096,
+      "id": 35,
+      "params": [
+        33,
+        0,
+        0,
+        7,
+        32768,
+        0
+      ]
+    },
+    {
+      "destX": 121,
+      "destY": 35,
+      "facingBits": 4096,
+      "id": 36,
+      "params": [
+        33,
+        0,
+        0,
+        7,
+        0,
+        1
+      ]
+    },
+    {
+      "destX": 161,
+      "destY": 35,
+      "facingBits": 4096,
+      "id": 37,
+      "params": [
+        84,
+        0,
+        0,
+        7,
+        16384,
+        1
+      ]
+    },
+    {
+      "destX": 158,
+      "destY": 35,
+      "facingBits": 8192,
+      "id": 38,
+      "params": [
+        84,
+        0,
+        0,
+        7,
+        0,
+        1
+      ]
+    },
+    {
+      "destX": 137,
+      "destY": 73,
+      "facingBits": 16384,
+      "id": 39,
+      "params": [
+        84,
+        0,
+        0,
+        7,
+        16384,
+        0
+      ]
+    },
+    {
+      "destX": 137,
+      "destY": 70,
+      "facingBits": 32768,
+      "id": 40,
+      "params": [
+        84,
+        0,
+        0,
+        7,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 579,
+      "destY": 68,
+      "facingBits": 32768,
+      "id": 41,
+      "params": [
+        0,
+        0,
+        0,
+        3,
+        16384,
+        32768
+      ]
+    },
+    {
+      "destX": 156,
+      "destY": 69,
+      "facingBits": 16384,
+      "id": 42,
+      "params": [
+        0,
+        0,
+        0,
+        7,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 592,
+      "destY": 52,
+      "facingBits": 16384,
+      "id": 43,
+      "params": [
+        44,
+        0,
+        0,
+        3,
+        0,
+        32768
+      ]
+    },
+    {
+      "destX": 575,
+      "destY": 61,
+      "facingBits": 8192,
+      "id": 44,
+      "params": [
+        44,
+        0,
+        0,
+        3,
+        0,
+        32768
+      ]
+    },
+    {
+      "destX": 620,
+      "destY": 68,
+      "facingBits": 32768,
+      "id": 45,
+      "params": [
+        32,
+        0,
+        0,
+        6,
+        32768,
+        0
+      ]
+    },
+    {
+      "destX": 465,
+      "destY": 60,
+      "facingBits": 8192,
+      "id": 46,
+      "params": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 675,
+      "destY": 66,
+      "facingBits": 8192,
+      "id": 47,
+      "params": [
+        32,
+        0,
+        0,
+        6,
+        16384,
+        8192
+      ]
+    },
+    {
+      "destX": 620,
+      "destY": 60,
+      "facingBits": 16384,
+      "id": 48,
+      "params": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 644,
+      "destY": 66,
+      "facingBits": 4096,
+      "id": 49,
+      "params": [
+        44,
+        0,
+        0,
+        6,
+        16384,
+        8192
+      ]
+    },
+    {
+      "destX": 668,
+      "destY": 58,
+      "facingBits": 32768,
+      "id": 50,
+      "params": [
+        44,
+        0,
+        0,
+        6,
+        0,
+        8192
+      ]
+    },
+    {
+      "destX": 655,
+      "destY": 58,
+      "facingBits": 32768,
+      "id": 51,
+      "params": [
+        44,
+        0,
+        0,
+        6,
+        0,
+        8192
+      ]
+    },
+    {
+      "destX": 660,
+      "destY": 61,
+      "facingBits": 32768,
+      "id": 52,
+      "params": [
+        44,
+        0,
+        0,
+        6,
+        0,
+        8192
+      ]
+    },
+    {
+      "destX": 643,
+      "destY": 61,
+      "facingBits": 32768,
+      "id": 53,
+      "params": [
+        43,
+        0,
+        0,
+        6,
+        0,
+        8192
+      ]
+    },
+    {
+      "destX": 365,
+      "destY": 57,
+      "facingBits": 8192,
+      "id": 54,
+      "params": [
+        44,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 715,
+      "destY": 59,
+      "facingBits": 8192,
+      "id": 55,
+      "params": [
+        32,
+        0,
+        0,
+        1,
+        32768,
+        0
+      ]
+    },
+    {
+      "destX": 365,
+      "destY": 57,
+      "facingBits": 4096,
+      "id": 56,
+      "params": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 361,
+      "destY": 57,
+      "facingBits": 8192,
+      "id": 57,
+      "params": [
+        44,
+        0,
+        0,
+        2,
+        32768,
+        0
+      ]
+    },
+    {
+      "destX": 684,
+      "destY": 59,
+      "facingBits": 4096,
+      "id": 58,
+      "params": [
+        44,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 740,
+      "destY": 67,
+      "facingBits": 32768,
+      "id": 59,
+      "params": [
+        0,
+        0,
+        0,
+        3,
+        32768,
+        32768
+      ]
+    },
+    {
+      "destX": 380,
+      "destY": 50,
+      "facingBits": 16384,
+      "id": 60,
+      "params": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 474,
+      "destY": 84,
+      "facingBits": 8192,
+      "id": 61,
+      "params": [
+        32,
+        0,
+        0,
+        6,
+        32768,
+        8192
+      ]
+    },
+    {
+      "destX": 701,
+      "destY": 59,
+      "facingBits": 4096,
+      "id": 62,
+      "params": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 579,
+      "destY": 130,
+      "facingBits": 32768,
+      "id": 63,
+      "params": [
+        117,
+        0,
+        0,
+        6,
+        0,
+        32768
+      ]
+    },
+    {
+      "destX": 587,
+      "destY": 126,
+      "facingBits": 32768,
+      "id": 64,
+      "params": [
+        44,
+        0,
+        0,
+        6,
+        16384,
+        32768
+      ]
+    },
+    {
+      "destX": 572,
+      "destY": 126,
+      "facingBits": 32768,
+      "id": 65,
+      "params": [
+        44,
+        0,
+        0,
+        6,
+        16384,
+        32768
+      ]
+    },
+    {
+      "destX": 586,
+      "destY": 130,
+      "facingBits": 8192,
+      "id": 66,
+      "params": [
+        44,
+        0,
+        0,
+        6,
+        16384,
+        32768
+      ]
+    },
+    {
+      "destX": 586,
+      "destY": 130,
+      "facingBits": 8192,
+      "id": 67,
+      "params": [
+        44,
+        0,
+        0,
+        6,
+        16384,
+        32768
+      ]
+    },
+    {
+      "destX": 566,
+      "destY": 130,
+      "facingBits": 16384,
+      "id": 68,
+      "params": [
+        44,
+        0,
+        0,
+        6,
+        16384,
+        32768
+      ]
+    },
+    {
+      "destX": 566,
+      "destY": 137,
+      "facingBits": 4096,
+      "id": 69,
+      "params": [
+        44,
+        0,
+        0,
+        6,
+        16384,
+        32768
+      ]
+    },
+    {
+      "destX": 572,
+      "destY": 138,
+      "facingBits": 4096,
+      "id": 70,
+      "params": [
+        44,
+        0,
+        0,
+        6,
+        16384,
+        32768
+      ]
+    },
+    {
+      "destX": 579,
+      "destY": 135,
+      "facingBits": 32768,
+      "id": 71,
+      "params": [
+        44,
+        0,
+        0,
+        6,
+        16384,
+        32768
+      ]
+    },
+    {
+      "destX": 499,
+      "destY": 92,
+      "facingBits": 32768,
+      "id": 72,
+      "params": [
+        117,
+        0,
+        0,
+        1,
+        16384,
+        0
+      ]
+    },
+    {
+      "destX": 578,
+      "destY": 123,
+      "facingBits": 16384,
+      "id": 73,
+      "params": [
+        117,
+        0,
+        0,
+        6,
+        0,
+        32768
+      ]
+    },
+    {
+      "destX": 278,
+      "destY": 50,
+      "facingBits": 8192,
+      "id": 74,
+      "params": [
+        44,
+        0,
+        0,
+        2,
+        32768,
+        0
+      ]
+    },
+    {
+      "destX": 241,
+      "destY": 70,
+      "facingBits": 32768,
+      "id": 75,
+      "params": [
+        43,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 278,
+      "destY": 59,
+      "facingBits": 16384,
+      "id": 76,
+      "params": [
+        43,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 260,
+      "destY": 49,
+      "facingBits": 16384,
+      "id": 77,
+      "params": [
+        43,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 525,
+      "destY": 76,
+      "facingBits": 16384,
+      "id": 78,
+      "params": [
+        32,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 260,
+      "destY": 58,
+      "facingBits": 32768,
+      "id": 79,
+      "params": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 619,
+      "destY": 84,
+      "facingBits": 16384,
+      "id": 80,
+      "params": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        32770
+      ]
+    },
+    {
+      "destX": 535,
+      "destY": 89,
+      "facingBits": 4096,
+      "id": 81,
+      "params": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 580,
+      "destY": 92,
+      "facingBits": 32768,
+      "id": 82,
+      "params": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        32768
+      ]
+    },
+    {
+      "destX": 253,
+      "destY": 58,
+      "facingBits": 16384,
+      "id": 83,
+      "params": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 564,
+      "destY": 75,
+      "facingBits": 16384,
+      "id": 84,
+      "params": [
+        43,
+        0,
+        0,
+        3,
+        0,
+        32768
+      ]
+    },
+    {
+      "destX": 590,
+      "destY": 75,
+      "facingBits": 4096,
+      "id": 85,
+      "params": [
+        43,
+        0,
+        0,
+        3,
+        0,
+        32768
+      ]
+    },
+    {
+      "destX": 595,
+      "destY": 89,
+      "facingBits": 16384,
+      "id": 86,
+      "params": [
+        43,
+        0,
+        0,
+        3,
+        0,
+        32768
+      ]
+    },
+    {
+      "destX": 567,
+      "destY": 92,
+      "facingBits": 32768,
+      "id": 87,
+      "params": [
+        43,
+        0,
+        0,
+        3,
+        0,
+        32768
+      ]
+    },
+    {
+      "destX": 645,
+      "destY": 84,
+      "facingBits": 4096,
+      "id": 88,
+      "params": [
+        32,
+        0,
+        0,
+        5,
+        16384,
+        8192
+      ]
+    },
+    {
+      "destX": 549,
+      "destY": 82,
+      "facingBits": 8192,
+      "id": 89,
+      "params": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 658,
+      "destY": 89,
+      "facingBits": 32768,
+      "id": 90,
+      "params": [
+        44,
+        0,
+        0,
+        5,
+        0,
+        8192
+      ]
+    },
+    {
+      "destX": 652,
+      "destY": 78,
+      "facingBits": 16384,
+      "id": 91,
+      "params": [
+        44,
+        0,
+        0,
+        5,
+        16384,
+        8192
+      ]
+    },
+    {
+      "destX": 661,
+      "destY": 80,
+      "facingBits": 32768,
+      "id": 92,
+      "params": [
+        44,
+        0,
+        0,
+        5,
+        16384,
+        8192
+      ]
+    },
+    {
+      "destX": 670,
+      "destY": 78,
+      "facingBits": 16384,
+      "id": 93,
+      "params": [
+        44,
+        0,
+        0,
+        5,
+        16384,
+        8192
+      ]
+    },
+    {
+      "destX": 667,
+      "destY": 89,
+      "facingBits": 32768,
+      "id": 94,
+      "params": [
+        44,
+        0,
+        0,
+        5,
+        16384,
+        8192
+      ]
+    },
+    {
+      "destX": 694,
+      "destY": 82,
+      "facingBits": 8192,
+      "id": 95,
+      "params": [
+        43,
+        0,
+        0,
+        6,
+        16384,
+        8192
+      ]
+    },
+    {
+      "destX": 549,
+      "destY": 82,
+      "facingBits": 8192,
+      "id": 96,
+      "params": [
+        44,
+        0,
+        0,
+        1,
+        0,
+        8192
+      ]
+    },
+    {
+      "destX": 739,
+      "destY": 93,
+      "facingBits": 32768,
+      "id": 97,
+      "params": [
+        0,
+        0,
+        0,
+        3,
+        16384,
+        32768
+      ]
+    },
+    {
+      "destX": 194,
+      "destY": 35,
+      "facingBits": 16384,
+      "id": 98,
+      "params": [
+        0,
+        0,
+        0,
+        7,
+        0,
+        1
+      ]
+    },
+    {
+      "destX": 739,
+      "destY": 77,
+      "facingBits": 16384,
+      "id": 99,
+      "params": [
+        43,
+        0,
+        0,
+        7,
+        0,
+        3
+      ]
+    },
+    {
+      "destX": 459,
+      "destY": 100,
+      "facingBits": 16384,
+      "id": 100,
+      "params": [
+        44,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 300,
+      "destY": 88,
+      "facingBits": 32768,
+      "id": 101,
+      "params": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 459,
+      "destY": 100,
+      "facingBits": 16384,
+      "id": 102,
+      "params": [
+        32,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 500,
+      "destY": 116,
+      "facingBits": 32768,
+      "id": 103,
+      "params": [
+        0,
+        0,
+        0,
+        5,
+        0,
+        32770
+      ]
+    },
+    {
+      "destX": 312,
+      "destY": 76,
+      "facingBits": 16384,
+      "id": 104,
+      "params": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 540,
+      "destY": 107,
+      "facingBits": 16384,
+      "id": 105,
+      "params": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        32770
+      ]
+    },
+    {
+      "destX": 500,
+      "destY": 107,
+      "facingBits": 16384,
+      "id": 106,
+      "params": [
+        0,
+        0,
+        0,
+        5,
+        0,
+        32770
+      ]
+    },
+    {
+      "destX": 579,
+      "destY": 99,
+      "facingBits": 16384,
+      "id": 107,
+      "params": [
+        32,
+        0,
+        0,
+        1,
+        32768,
+        0
+      ]
+    },
+    {
+      "destX": 459,
+      "destY": 114,
+      "facingBits": 32768,
+      "id": 108,
+      "params": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 604,
+      "destY": 104,
+      "facingBits": 32768,
+      "id": 109,
+      "params": [
+        0,
+        0,
+        0,
+        6,
+        0,
+        8192
+      ]
+    },
+    {
+      "destX": 564,
+      "destY": 103,
+      "facingBits": 32768,
+      "id": 110,
+      "params": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 611,
+      "destY": 116,
+      "facingBits": 8192,
+      "id": 111,
+      "params": [
+        0,
+        0,
+        0,
+        6,
+        0,
+        8192
+      ]
+    },
+    {
+      "destX": 570,
+      "destY": 116,
+      "facingBits": 8192,
+      "id": 112,
+      "params": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 635,
+      "destY": 114,
+      "facingBits": 8192,
+      "id": 113,
+      "params": [
+        0,
+        0,
+        0,
+        6,
+        0,
+        8192
+      ]
+    },
+    {
+      "destX": 595,
+      "destY": 115,
+      "facingBits": 16384,
+      "id": 114,
+      "params": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 635,
+      "destY": 101,
+      "facingBits": 8192,
+      "id": 115,
+      "params": [
+        0,
+        0,
+        0,
+        6,
+        0,
+        8192
+      ]
+    },
+    {
+      "destX": 594,
+      "destY": 101,
+      "facingBits": 8192,
+      "id": 116,
+      "params": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 619,
+      "destY": 110,
+      "facingBits": 32768,
+      "id": 117,
+      "params": [
+        43,
+        0,
+        0,
+        6,
+        0,
+        8192
+      ]
+    },
+    {
+      "destX": 631,
+      "destY": 99,
+      "facingBits": 8192,
+      "id": 118,
+      "params": [
+        43,
+        0,
+        0,
+        6,
+        0,
+        8192
+      ]
+    },
+    {
+      "destX": 278,
+      "destY": 93,
+      "facingBits": 32768,
+      "id": 119,
+      "params": [
+        44,
+        0,
+        0,
+        7,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 272,
+      "destY": 87,
+      "facingBits": 8192,
+      "id": 120,
+      "params": [
+        43,
+        0,
+        0,
+        7,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 661,
+      "destY": 107,
+      "facingBits": 4096,
+      "id": 121,
+      "params": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        32770
+      ]
+    },
+    {
+      "destX": 254,
+      "destY": 82,
+      "facingBits": 8192,
+      "id": 122,
+      "params": [
+        0,
+        0,
+        0,
+        7,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 699,
+      "destY": 108,
+      "facingBits": 32768,
+      "id": 123,
+      "params": [
+        32,
+        0,
+        0,
+        7,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 644,
+      "destY": 112,
+      "facingBits": 16384,
+      "id": 124,
+      "params": [
+        0,
+        0,
+        0,
+        3,
+        0,
+        32768
+      ]
+    },
+    {
+      "destX": 739,
+      "destY": 98,
+      "facingBits": 16384,
+      "id": 125,
+      "params": [
+        32,
+        0,
+        0,
+        6,
+        0,
+        8194
+      ]
+    },
+    {
+      "destX": 712,
+      "destY": 101,
+      "facingBits": 32768,
+      "id": 126,
+      "params": [
+        0,
+        0,
+        0,
+        7,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 757,
+      "destY": 117,
+      "facingBits": 32768,
+      "id": 127,
+      "params": [
+        44,
+        0,
+        0,
+        6,
+        0,
+        8194
+      ]
+    },
+    {
+      "destX": 735,
+      "destY": 107,
+      "facingBits": 8192,
+      "id": 128,
+      "params": [
+        44,
+        0,
+        0,
+        6,
+        0,
+        8194
+      ]
+    },
+    {
+      "destX": 740,
+      "destY": 104,
+      "facingBits": 4096,
+      "id": 129,
+      "params": [
+        44,
+        0,
+        0,
+        6,
+        0,
+        8194
+      ]
+    },
+    {
+      "destX": 722,
+      "destY": 109,
+      "facingBits": 16384,
+      "id": 130,
+      "params": [
+        44,
+        0,
+        0,
+        6,
+        0,
+        8194
+      ]
+    },
+    {
+      "destX": 739,
+      "destY": 109,
+      "facingBits": 32768,
+      "id": 131,
+      "params": [
+        43,
+        0,
+        0,
+        6,
+        0,
+        8194
+      ]
+    },
+    {
+      "destX": 253,
+      "destY": 103,
+      "facingBits": 4096,
+      "id": 132,
+      "params": [
+        33,
+        0,
+        0,
+        2,
+        32768,
+        0
+      ]
+    },
+    {
+      "destX": 460,
+      "destY": 131,
+      "facingBits": 32768,
+      "id": 133,
+      "params": [
+        0,
+        0,
+        0,
+        3,
+        32768,
+        32768
+      ]
+    },
+    {
+      "destX": 260,
+      "destY": 107,
+      "facingBits": 16384,
+      "id": 134,
+      "params": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 514,
+      "destY": 139,
+      "facingBits": 8192,
+      "id": 135,
+      "params": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "destX": 282,
+      "destY": 31,
+      "facingBits": 4096,
+      "id": 136,
+      "params": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 278,
+      "destY": 31,
+      "facingBits": 8192,
+      "id": 137,
+      "params": [
+        84,
+        0,
+        0,
+        7,
+        0,
+        0
+      ]
+    },
+    {
+      "destX": 485,
+      "destY": 134,
+      "facingBits": 4096,
+      "id": 138,
+      "params": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        2
+      ]
+    }
+  ]
+}

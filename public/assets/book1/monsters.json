@@ -1,0 +1,300 @@
+{
+  "count": 59,
+  "monsters": [
+    {
+      "id": 1,
+      "name": "Ant",
+      "rawName": "an ant."
+    },
+    {
+      "id": 2,
+      "name": "Spider",
+      "rawName": "a spider."
+    },
+    {
+      "id": 3,
+      "name": "Rat",
+      "rawName": "a rat."
+    },
+    {
+      "id": 4,
+      "name": "Alligator",
+      "rawName": "an alligator."
+    },
+    {
+      "id": 5,
+      "name": "Ghost",
+      "rawName": "a ghost."
+    },
+    {
+      "id": 6,
+      "name": "Skeleton",
+      "rawName": "a skeleton."
+    },
+    {
+      "id": 7,
+      "name": "Mummy",
+      "rawName": "a mummy."
+    },
+    {
+      "id": 8,
+      "name": "Zombie",
+      "rawName": "a zombie."
+    },
+    {
+      "id": 9,
+      "name": "Pickpocket",
+      "rawName": "a pickpocket."
+    },
+    {
+      "id": 10,
+      "name": "Rogue",
+      "rawName": "a rogue."
+    },
+    {
+      "id": 11,
+      "name": "Harrier",
+      "rawName": "a harrier."
+    },
+    {
+      "id": 12,
+      "name": "Assassin",
+      "rawName": "an assassin."
+    },
+    {
+      "id": 13,
+      "name": "Mine Troll",
+      "rawName": "a mine troll."
+    },
+    {
+      "id": 14,
+      "name": "Vampire",
+      "rawName": "a vampire."
+    },
+    {
+      "id": 15,
+      "name": "Swamp Troll",
+      "rawName": "a swamp troll."
+    },
+    {
+      "id": 16,
+      "name": "Bridge Troll",
+      "rawName": "a bridge troll."
+    },
+    {
+      "id": 17,
+      "name": "Scorpion",
+      "rawName": "a scorpion."
+    },
+    {
+      "id": 18,
+      "name": "Stone Giant",
+      "rawName": "a stone giant."
+    },
+    {
+      "id": 19,
+      "name": "Forest Giant",
+      "rawName": "a forest giant."
+    },
+    {
+      "id": 20,
+      "name": "Cyclops",
+      "rawName": "a cyclops."
+    },
+    {
+      "id": 21,
+      "name": "Ogre",
+      "rawName": "an ogre."
+    },
+    {
+      "id": 22,
+      "name": "Gnoll",
+      "rawName": "a gnoll."
+    },
+    {
+      "id": 23,
+      "name": "Goblin",
+      "rawName": "a goblin."
+    },
+    {
+      "id": 24,
+      "name": "Hobgoblin",
+      "rawName": "a hobgoblin."
+    },
+    {
+      "id": 25,
+      "name": "Demon",
+      "rawName": "a demon."
+    },
+    {
+      "id": 26,
+      "name": "Devil",
+      "rawName": "a devil."
+    },
+    {
+      "id": 27,
+      "name": "Prince Of Evil",
+      "rawName": "a prince of evil."
+    },
+    {
+      "id": 28,
+      "name": "Gargoyle",
+      "rawName": "a gargoyle."
+    },
+    {
+      "id": 29,
+      "name": "Magician",
+      "rawName": "a magician."
+    },
+    {
+      "id": 30,
+      "name": "Wizard",
+      "rawName": "a wizard."
+    },
+    {
+      "id": 31,
+      "name": "Archmage",
+      "rawName": "an archmage."
+    },
+    {
+      "id": 32,
+      "name": "Cynotaur",
+      "rawName": "the cynotaur."
+    },
+    {
+      "id": 33,
+      "name": "Centipede",
+      "rawName": "a centipede."
+    },
+    {
+      "id": 34,
+      "name": "Wasp",
+      "rawName": "a wasp."
+    },
+    {
+      "id": 35,
+      "name": "Bat",
+      "rawName": "a bat."
+    },
+    {
+      "id": 36,
+      "name": "Green Snake",
+      "rawName": "a green snake."
+    },
+    {
+      "id": 37,
+      "name": "Silver Snake",
+      "rawName": "a silver snake."
+    },
+    {
+      "id": 38,
+      "name": "Lava Beast",
+      "rawName": "a lava beast."
+    },
+    {
+      "id": 39,
+      "name": "",
+      "rawName": ""
+    },
+    {
+      "id": 40,
+      "name": "",
+      "rawName": ""
+    },
+    {
+      "id": 41,
+      "name": "",
+      "rawName": ""
+    },
+    {
+      "id": 42,
+      "name": "",
+      "rawName": ""
+    },
+    {
+      "id": 43,
+      "name": "Paleoscincus",
+      "rawName": "the paleoscincus."
+    },
+    {
+      "id": 44,
+      "name": "",
+      "rawName": ""
+    },
+    {
+      "id": 45,
+      "name": "",
+      "rawName": ""
+    },
+    {
+      "id": 46,
+      "name": "Wyvern",
+      "rawName": "a wyvern."
+    },
+    {
+      "id": 47,
+      "name": "Red Dragon",
+      "rawName": "a red dragon."
+    },
+    {
+      "id": 48,
+      "name": "Green Dragon",
+      "rawName": "a green dragon."
+    },
+    {
+      "id": 49,
+      "name": "Alcott",
+      "rawName": "Alcott."
+    },
+    {
+      "id": 50,
+      "name": "Alcott",
+      "rawName": "Alcott."
+    },
+    {
+      "id": 51,
+      "name": "Captain Chigon",
+      "rawName": "Captain Chigon."
+    },
+    {
+      "id": 52,
+      "name": "Demonacus",
+      "rawName": "Demonacus."
+    },
+    {
+      "id": 53,
+      "name": "Mine Troll",
+      "rawName": "a mine troll."
+    },
+    {
+      "id": 54,
+      "name": "Vampire",
+      "rawName": "a vampire."
+    },
+    {
+      "id": 55,
+      "name": "Ghost",
+      "rawName": "a ghost."
+    },
+    {
+      "id": 56,
+      "name": "Mummie",
+      "rawName": "a mummie."
+    },
+    {
+      "id": 57,
+      "name": "Zombie",
+      "rawName": "a zombie."
+    },
+    {
+      "id": 58,
+      "name": "Skeleton",
+      "rawName": "a skeleton."
+    },
+    {
+      "id": 59,
+      "name": "Paltivar",
+      "rawName": "Paltivar."
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "atlasHeight": 148,
+  "atlasWidth": 4032,
+  "count": 28,
+  "frames": [
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_000",
+      "w": 224,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_001",
+      "w": 224,
+      "x": 224,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_002",
+      "w": 224,
+      "x": 448,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_003",
+      "w": 224,
+      "x": 672,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_004",
+      "w": 224,
+      "x": 896,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_005",
+      "w": 224,
+      "x": 1120,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_006",
+      "w": 224,
+      "x": 1344,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_007",
+      "w": 224,
+      "x": 1568,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_008",
+      "w": 224,
+      "x": 1792,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_009",
+      "w": 224,
+      "x": 2016,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_010",
+      "w": 224,
+      "x": 2240,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_011",
+      "w": 224,
+      "x": 2464,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_012",
+      "w": 224,
+      "x": 2688,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_013",
+      "w": 224,
+      "x": 2912,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_014",
+      "w": 224,
+      "x": 3136,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_015",
+      "w": 224,
+      "x": 3360,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_016",
+      "w": 224,
+      "x": 3584,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_017",
+      "w": 224,
+      "x": 3808,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_018",
+      "w": 224,
+      "x": 0,
+      "y": 74
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_019",
+      "w": 224,
+      "x": 224,
+      "y": 74
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_020",
+      "w": 224,
+      "x": 448,
+      "y": 74
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_021",
+      "w": 224,
+      "x": 672,
+      "y": 74
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_022",
+      "w": 224,
+      "x": 896,
+      "y": 74
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_023",
+      "w": 224,
+      "x": 1120,
+      "y": 74
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_024",
+      "w": 224,
+      "x": 1344,
+      "y": 74
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_025",
+      "w": 224,
+      "x": 1568,
+      "y": 74
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_026",
+      "w": 224,
+      "x": 1792,
+      "y": 74
+    },
+    {
+      "category": "floor",
+      "h": 74,
+      "id": "book3_cat4_027",
+      "w": 224,
+      "x": 2016,
+      "y": 74
+    }
+  ],
+  "tileHeight": 74,
+  "tileWidth": 224
+}

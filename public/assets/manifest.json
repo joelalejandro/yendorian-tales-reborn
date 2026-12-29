@@ -1,0 +1,4820 @@
+{
+  "audio": {
+    "cmf": [
+      {
+        "book": "book2",
+        "bytes": 5357,
+        "id": "book2_track_00",
+        "index": 0,
+        "mood": "title",
+        "path": "audio/cmf/book2_track_00.cmf",
+        "sha256": "c88c2c1621caf4b9b270ea133251552fef65fdde85651f26ec3f7cc5e6b7f27f"
+      },
+      {
+        "book": "book2",
+        "bytes": 2821,
+        "id": "book2_track_01",
+        "index": 1,
+        "mood": "shop",
+        "path": "audio/cmf/book2_track_01.cmf",
+        "sha256": "9d0c37698942df68393a65bb9b5d405ae47664f7f6b6a10eb77a5d2195e14b27"
+      },
+      {
+        "book": "book2",
+        "bytes": 1399,
+        "id": "book2_track_02",
+        "index": 2,
+        "mood": "mine",
+        "path": "audio/cmf/book2_track_02.cmf",
+        "sha256": "af50feb3faa866670e4072e523200210c5762e4f594004dd23c76ea5b7990cba"
+      },
+      {
+        "book": "book2",
+        "bytes": 7728,
+        "id": "book2_track_03",
+        "index": 3,
+        "mood": "town",
+        "path": "audio/cmf/book2_track_03.cmf",
+        "sha256": "41c50e021cc7377e6bb0b9fc52acc4ba4e31c31c86d10b15c59d4991bd1ef132"
+      },
+      {
+        "book": "book2",
+        "bytes": 3842,
+        "id": "book2_track_04",
+        "index": 4,
+        "mood": "overworld",
+        "path": "audio/cmf/book2_track_04.cmf",
+        "sha256": "c6b195c533bc74b9ffda5d3bd83eecd5824b1aceab1782074f479e49786d0468"
+      },
+      {
+        "book": "book2",
+        "bytes": 4231,
+        "id": "book2_track_05",
+        "index": 5,
+        "mood": "mine",
+        "path": "audio/cmf/book2_track_05.cmf",
+        "sha256": "1714e865d54ec593160baaf745ff8531af34794fac77a5ddb33efbbb4789424b"
+      },
+      {
+        "book": "book2",
+        "bytes": 8740,
+        "id": "book2_track_06",
+        "index": 6,
+        "mood": "combat",
+        "path": "audio/cmf/book2_track_06.cmf",
+        "sha256": "d4386f8257d955e6a42c92465dfec36e0e83537cb8bdd599d82e629e911003aa"
+      },
+      {
+        "book": "book2",
+        "bytes": 715,
+        "id": "book2_track_07",
+        "index": 7,
+        "mood": "town",
+        "path": "audio/cmf/book2_track_07.cmf",
+        "sha256": "ab3c11959506f64b7a5f712b6a8805f0b7ed32af637249b6f31a5a2e439219d4"
+      },
+      {
+        "book": "book2",
+        "bytes": 12174,
+        "id": "book2_track_08",
+        "index": 8,
+        "mood": "cutscene",
+        "path": "audio/cmf/book2_track_08.cmf",
+        "sha256": "ee253576dcf037696127f7e58b4030afe16d62a01d5302737d96793a5e4597fc"
+      },
+      {
+        "book": "book2",
+        "bytes": 5019,
+        "id": "book2_track_09",
+        "index": 9,
+        "mood": "mine",
+        "path": "audio/cmf/book2_track_09.cmf",
+        "sha256": "bf3289493e6bbb242967dfa837c84951983bd5ecfad5ba50ad6972418392580c"
+      },
+      {
+        "book": "book2",
+        "bytes": 6370,
+        "id": "book2_track_10",
+        "index": 10,
+        "mood": "combat",
+        "path": "audio/cmf/book2_track_10.cmf",
+        "sha256": "24e03a1d3e30e1b7bf13a592653f33a807f76e28713596a04f2593811cf6bb3f"
+      },
+      {
+        "book": "book2",
+        "bytes": 1316,
+        "id": "book2_track_11",
+        "index": 11,
+        "mood": "town",
+        "path": "audio/cmf/book2_track_11.cmf",
+        "sha256": "67deb47c6750e02435377c24190c90f50530fa6f5dc75fb553fbb4db60acd7e4"
+      },
+      {
+        "book": "book2",
+        "bytes": 6683,
+        "id": "book2_track_12",
+        "index": 12,
+        "mood": "cutscene",
+        "path": "audio/cmf/book2_track_12.cmf",
+        "sha256": "d419e216714ac1b516b7d1ee3dd95ade793c2f97190490388dde65303a190f95"
+      },
+      {
+        "book": "book2",
+        "bytes": 8186,
+        "id": "book2_track_13",
+        "index": 13,
+        "mood": "town",
+        "path": "audio/cmf/book2_track_13.cmf",
+        "sha256": "8c344bab0df51dc13be1a178b9394ac82dbc3d02034746039a39fddc4281db71"
+      },
+      {
+        "book": "book2",
+        "bytes": 6957,
+        "id": "book2_track_14",
+        "index": 14,
+        "mood": "town",
+        "path": "audio/cmf/book2_track_14.cmf",
+        "sha256": "54b522fd2cdfb41f717cd4d4cd39dda5db0afb77616f465a048269d90f9a2719"
+      },
+      {
+        "book": "book2",
+        "bytes": 4720,
+        "id": "book2_track_15",
+        "index": 15,
+        "mood": "overworld",
+        "path": "audio/cmf/book2_track_15.cmf",
+        "sha256": "3d9071c287c6ffd6ecee660d265815f765a9065503e31ac6705bc698d2586000"
+      },
+      {
+        "book": "book2",
+        "bytes": 7347,
+        "id": "book2_track_16",
+        "index": 16,
+        "mood": "combat",
+        "path": "audio/cmf/book2_track_16.cmf",
+        "sha256": "26194797f2e91d91647d0d0b1e625cf938ff50363489bce474db2b51d20d4bfc"
+      },
+      {
+        "book": "book2",
+        "bytes": 2527,
+        "id": "book2_track_17",
+        "index": 17,
+        "mood": "overworld",
+        "path": "audio/cmf/book2_track_17.cmf",
+        "sha256": "6d882e4a60b2a606df1c93bc73dc2a3358f670541d00b894a8cbc9d66a704a95"
+      },
+      {
+        "book": "book2",
+        "bytes": 139,
+        "id": "book2_track_18",
+        "index": 18,
+        "mood": "shop",
+        "path": "audio/cmf/book2_track_18.cmf",
+        "sha256": "cdbbbff177fe4f4d002ca3eca8da99179d7f4c1cec903a6bf4b1f5d0fa623286"
+      },
+      {
+        "book": "book2",
+        "bytes": 8337,
+        "id": "book2_track_19",
+        "index": 19,
+        "mood": "combat",
+        "path": "audio/cmf/book2_track_19.cmf",
+        "sha256": "0f103c22784aa80fc2c037fbea5bdaea1d65cea2e60cd335dd7714c796377918"
+      },
+      {
+        "book": "book2",
+        "bytes": 5156,
+        "id": "book2_track_20",
+        "index": 20,
+        "mood": "overworld",
+        "path": "audio/cmf/book2_track_20.cmf",
+        "sha256": "7fd8f3f48e02204387f4465e7b5f504f995bf7a317ab920dfe3cfb5d2268e533"
+      },
+      {
+        "book": "book3",
+        "bytes": 5357,
+        "id": "book3_track_00",
+        "index": 0,
+        "mood": "title",
+        "path": "audio/cmf/book3_track_00.cmf",
+        "sha256": "c88c2c1621caf4b9b270ea133251552fef65fdde85651f26ec3f7cc5e6b7f27f"
+      },
+      {
+        "book": "book3",
+        "bytes": 6942,
+        "id": "book3_track_01",
+        "index": 1,
+        "mood": "title",
+        "path": "audio/cmf/book3_track_01.cmf",
+        "sha256": "80b26ff243a1e72a45af0615d23b2c466a77fa6ec852d5b6f6fbc70ead9d4974"
+      },
+      {
+        "book": "book3",
+        "bytes": 7728,
+        "id": "book3_track_02",
+        "index": 2,
+        "mood": "town",
+        "path": "audio/cmf/book3_track_02.cmf",
+        "sha256": "41c50e021cc7377e6bb0b9fc52acc4ba4e31c31c86d10b15c59d4991bd1ef132"
+      },
+      {
+        "book": "book3",
+        "bytes": 5636,
+        "id": "book3_track_03",
+        "index": 3,
+        "mood": "overworld",
+        "path": "audio/cmf/book3_track_03.cmf",
+        "sha256": "d9b5d092416eb7bd03a9fb97b3eb5bcdd206897c50dfcc302fbbc5018134bc0d"
+      },
+      {
+        "book": "book3",
+        "bytes": 8738,
+        "id": "book3_track_04",
+        "index": 4,
+        "mood": "overworld",
+        "path": "audio/cmf/book3_track_04.cmf",
+        "sha256": "a99640844bb7e2c9fcf97fa5f9909363aa051cb299b8bc577aba782421411458"
+      },
+      {
+        "book": "book3",
+        "bytes": 2821,
+        "id": "book3_track_05",
+        "index": 5,
+        "mood": "shop",
+        "path": "audio/cmf/book3_track_05.cmf",
+        "sha256": "9d0c37698942df68393a65bb9b5d405ae47664f7f6b6a10eb77a5d2195e14b27"
+      },
+      {
+        "book": "book3",
+        "bytes": 3842,
+        "id": "book3_track_06",
+        "index": 6,
+        "mood": "mine",
+        "path": "audio/cmf/book3_track_06.cmf",
+        "sha256": "c6b195c533bc74b9ffda5d3bd83eecd5824b1aceab1782074f479e49786d0468"
+      },
+      {
+        "book": "book3",
+        "bytes": 1246,
+        "id": "book3_track_07",
+        "index": 7,
+        "mood": "mine",
+        "path": "audio/cmf/book3_track_07.cmf",
+        "sha256": "74dcd7ceed8e92b073269933d709d645e61d0e25608edac36dd2c036890b5795"
+      },
+      {
+        "book": "book3",
+        "bytes": 5373,
+        "id": "book3_track_08",
+        "index": 8,
+        "mood": "combat",
+        "path": "audio/cmf/book3_track_08.cmf",
+        "sha256": "4fed6460fe09a206e16143c9165cf899a70255c23013ca6e7c1dfdb209c7ba63"
+      },
+      {
+        "book": "book3",
+        "bytes": 2648,
+        "id": "book3_track_09",
+        "index": 9,
+        "mood": "shop",
+        "path": "audio/cmf/book3_track_09.cmf",
+        "sha256": "f29b8bfbd54f0c8f1859becef02bcd6b2489efa26597591443839f4a6360cf1f"
+      },
+      {
+        "book": "book3",
+        "bytes": 1188,
+        "id": "book3_track_10",
+        "index": 10,
+        "mood": "shop",
+        "path": "audio/cmf/book3_track_10.cmf",
+        "sha256": "3df55f68cff68ba9d0bacf2dfb3951d5bb0d8691e9988ef4d184391317064925"
+      },
+      {
+        "book": "book3",
+        "bytes": 7347,
+        "id": "book3_track_11",
+        "index": 11,
+        "mood": "combat",
+        "path": "audio/cmf/book3_track_11.cmf",
+        "sha256": "26194797f2e91d91647d0d0b1e625cf938ff50363489bce474db2b51d20d4bfc"
+      },
+      {
+        "book": "book3",
+        "bytes": 5156,
+        "id": "book3_track_12",
+        "index": 12,
+        "mood": "overworld",
+        "path": "audio/cmf/book3_track_12.cmf",
+        "sha256": "7fd8f3f48e02204387f4465e7b5f504f995bf7a317ab920dfe3cfb5d2268e533"
+      },
+      {
+        "book": "book3",
+        "bytes": 10918,
+        "id": "book3_track_13",
+        "index": 13,
+        "mood": "cutscene",
+        "path": "audio/cmf/book3_track_13.cmf",
+        "sha256": "84f6443f9e2cb8e3c5815ace61f048c3f855ccb5b275b9547b04fa65e559fd9c"
+      },
+      {
+        "book": "book3",
+        "bytes": 10661,
+        "id": "book3_track_14",
+        "index": 14,
+        "mood": "mine",
+        "path": "audio/cmf/book3_track_14.cmf",
+        "sha256": "705ef1756553b6e813faf86f22953cf652e5c4446f3eed100989c8957583d7cb"
+      },
+      {
+        "book": "book3",
+        "bytes": 5938,
+        "id": "book3_track_15",
+        "index": 15,
+        "mood": "town",
+        "path": "audio/cmf/book3_track_15.cmf",
+        "sha256": "35307b025ac578d03565a7d7924499631d2d8a9cd26a9834c3111145191ab891"
+      },
+      {
+        "book": "book3",
+        "bytes": 6963,
+        "id": "book3_track_16",
+        "index": 16,
+        "mood": "mine",
+        "path": "audio/cmf/book3_track_16.cmf",
+        "sha256": "6d9e94c417a0588e3467250b006eb2645e99d0217c8da0f84c0855ba890cc1fe"
+      },
+      {
+        "book": "book3",
+        "bytes": 1104,
+        "id": "book3_track_17",
+        "index": 17,
+        "mood": "town",
+        "path": "audio/cmf/book3_track_17.cmf",
+        "sha256": "6565708d61b410cfdc13285412ba99a94a24754cf134f399e2081dfb20df3e55"
+      },
+      {
+        "book": "book3",
+        "bytes": 8740,
+        "id": "book3_track_18",
+        "index": 18,
+        "mood": "combat",
+        "path": "audio/cmf/book3_track_18.cmf",
+        "sha256": "d4386f8257d955e6a42c92465dfec36e0e83537cb8bdd599d82e629e911003aa"
+      },
+      {
+        "book": "book3",
+        "bytes": 4231,
+        "id": "book3_track_19",
+        "index": 19,
+        "mood": "town",
+        "path": "audio/cmf/book3_track_19.cmf",
+        "sha256": "1714e865d54ec593160baaf745ff8531af34794fac77a5ddb33efbbb4789424b"
+      },
+      {
+        "book": "book3",
+        "bytes": 4578,
+        "id": "book3_track_20",
+        "index": 20,
+        "mood": "combat",
+        "path": "audio/cmf/book3_track_20.cmf",
+        "sha256": "0f2b794ddbab8cf19bd820cdc96402c56f1441b8463e0a73b8f2249cd888340c"
+      },
+      {
+        "book": "book3",
+        "bytes": 19938,
+        "id": "book3_track_21",
+        "index": 21,
+        "mood": "cutscene",
+        "path": "audio/cmf/book3_track_21.cmf",
+        "sha256": "200d63963e68db181c69185cfdced7125bef496c809d7aa1724219a14cff9ad4"
+      },
+      {
+        "book": "book3",
+        "bytes": 4720,
+        "id": "book3_track_22",
+        "index": 22,
+        "mood": "overworld",
+        "path": "audio/cmf/book3_track_22.cmf",
+        "sha256": "3d9071c287c6ffd6ecee660d265815f765a9065503e31ac6705bc698d2586000"
+      },
+      {
+        "book": "book3",
+        "bytes": 2606,
+        "id": "book3_track_23",
+        "index": 23,
+        "mood": "cutscene",
+        "path": "audio/cmf/book3_track_23.cmf",
+        "sha256": "1127d3509dc7f5b35066e0896a53bd19ceb7f0e12c29c4883b234315f1eb4d52"
+      }
+    ],
+    "sfx": [
+      {
+        "book": "book2",
+        "durationMs": 74,
+        "id": "book2_sfx_000",
+        "index": 0,
+        "path": "audio/sfx/book2_sfx_000.wav",
+        "sampleRate": 5000,
+        "sha256": "0529d22d9b307fd3a809fcaff9cb60ba65870ebf47d0a2346d037d5bfab4ffb9"
+      },
+      {
+        "book": "book2",
+        "durationMs": 289,
+        "id": "book2_sfx_001",
+        "index": 1,
+        "path": "audio/sfx/book2_sfx_001.wav",
+        "sampleRate": 5000,
+        "sha256": "b8ee9fb6df384695ca5ef7a1eea5018bbfb2a59f16e0c11e115a4e797b6c481c"
+      },
+      {
+        "book": "book2",
+        "durationMs": 200,
+        "id": "book2_sfx_002",
+        "index": 2,
+        "path": "audio/sfx/book2_sfx_002.wav",
+        "sampleRate": 5000,
+        "sha256": "8dc91378abf5c144295f6bd701ef9f707723568d8b448a09fb44285a19af0f1e"
+      },
+      {
+        "book": "book2",
+        "durationMs": 172,
+        "id": "book2_sfx_003",
+        "index": 3,
+        "path": "audio/sfx/book2_sfx_003.wav",
+        "sampleRate": 5000,
+        "sha256": "4a8de9b4da6b63a9e436b4ab3be274821e5f7c0ee9ca1a00c6d1f42cb325cb12"
+      },
+      {
+        "book": "book2",
+        "durationMs": 996,
+        "id": "book2_sfx_004",
+        "index": 4,
+        "path": "audio/sfx/book2_sfx_004.wav",
+        "sampleRate": 8000,
+        "sha256": "fbac21d576235cc2279dbdd75bd3a02861323ff17969c34f0d45282d4bb6d33a"
+      },
+      {
+        "book": "book2",
+        "durationMs": 207,
+        "id": "book2_sfx_005",
+        "index": 5,
+        "path": "audio/sfx/book2_sfx_005.wav",
+        "sampleRate": 5988,
+        "sha256": "ad3c7ca854a2e16db7c327fb3f938f6bd78f50b23fd3a10161a14c8ac8d3b3f5"
+      },
+      {
+        "book": "book2",
+        "durationMs": 690,
+        "id": "book2_sfx_006",
+        "index": 6,
+        "path": "audio/sfx/book2_sfx_006.wav",
+        "sampleRate": 8000,
+        "sha256": "2853bdb38db835488752c707d48ae4db60326ca1536b64aa40622a35cb9e59ea"
+      },
+      {
+        "book": "book2",
+        "durationMs": 861,
+        "id": "book2_sfx_007",
+        "index": 7,
+        "path": "audio/sfx/book2_sfx_007.wav",
+        "sampleRate": 8000,
+        "sha256": "ae669385e9a3d52bec0ba4b7285bab70d04160e9a499560df20bc22417d0ca67"
+      },
+      {
+        "book": "book2",
+        "durationMs": 331,
+        "id": "book2_sfx_008",
+        "index": 8,
+        "path": "audio/sfx/book2_sfx_008.wav",
+        "sampleRate": 8000,
+        "sha256": "093c0aa3ccc546f68d781786cac5fd2a2b2044e17764e833198e8d6cef033f19"
+      },
+      {
+        "book": "book2",
+        "durationMs": 672,
+        "id": "book2_sfx_009",
+        "index": 9,
+        "path": "audio/sfx/book2_sfx_009.wav",
+        "sampleRate": 8000,
+        "sha256": "a1da9d18500d2863192e0e7126adeb02645526324a31a5bbc6712a98a858c395"
+      },
+      {
+        "book": "book2",
+        "durationMs": 865,
+        "id": "book2_sfx_010",
+        "index": 10,
+        "path": "audio/sfx/book2_sfx_010.wav",
+        "sampleRate": 8000,
+        "sha256": "4c7e9ddb640bb96fc64997a51763c99964d9f174fc2fa33551659fd46a9e48fe"
+      },
+      {
+        "book": "book2",
+        "durationMs": 748,
+        "id": "book2_sfx_011",
+        "index": 11,
+        "path": "audio/sfx/book2_sfx_011.wav",
+        "sampleRate": 8000,
+        "sha256": "56f15d818825e4bf114673adc4a36bbb48a383a6cb45dafd6f24b3b4daf7ca87"
+      },
+      {
+        "book": "book2",
+        "durationMs": 336,
+        "id": "book2_sfx_012",
+        "index": 12,
+        "path": "audio/sfx/book2_sfx_012.wav",
+        "sampleRate": 8000,
+        "sha256": "9d4e724b6e84ac4c2bd217a617e37bda926ab5e01556d84de8185526f72d3810"
+      },
+      {
+        "book": "book2",
+        "durationMs": 1054,
+        "id": "book2_sfx_013",
+        "index": 13,
+        "path": "audio/sfx/book2_sfx_013.wav",
+        "sampleRate": 10000,
+        "sha256": "6600be4b3a6571e58bdec37ac23024fd37cf267ba988b5ddd1458c97b6106e8f"
+      },
+      {
+        "book": "book2",
+        "durationMs": 2213,
+        "id": "book2_sfx_014",
+        "index": 14,
+        "path": "audio/sfx/book2_sfx_014.wav",
+        "sampleRate": 6993,
+        "sha256": "366a7d5deb6d91216ddcfd0ff954aebec289e867a7130ed9b3be8b41fd1a5d1e"
+      },
+      {
+        "book": "book2",
+        "durationMs": 4982,
+        "id": "book2_sfx_015",
+        "index": 15,
+        "path": "audio/sfx/book2_sfx_015.wav",
+        "sampleRate": 6993,
+        "sha256": "c44fecfbc66073e827135729bd835371b8714d20fb59c5e666401abf96e945a1"
+      },
+      {
+        "book": "book2",
+        "durationMs": 1955,
+        "id": "book2_sfx_016",
+        "index": 16,
+        "path": "audio/sfx/book2_sfx_016.wav",
+        "sampleRate": 6993,
+        "sha256": "93d35bb7f7815ce3a3078f69c228fc95c32e9b05eab8050605ce29735e7222da"
+      },
+      {
+        "book": "book2",
+        "durationMs": 1843,
+        "id": "book2_sfx_017",
+        "index": 17,
+        "path": "audio/sfx/book2_sfx_017.wav",
+        "sampleRate": 6993,
+        "sha256": "ebb75321508325730d2835c0317eb6c0e914687ae329ab925e7287c6ea327988"
+      },
+      {
+        "book": "book2",
+        "durationMs": 2227,
+        "id": "book2_sfx_018",
+        "index": 18,
+        "path": "audio/sfx/book2_sfx_018.wav",
+        "sampleRate": 6993,
+        "sha256": "48c92a27e0833657ef5c4ab6f9978a73e0b5fa939a8f7c4d47bfdbc89752f7f5"
+      },
+      {
+        "book": "book2",
+        "durationMs": 3410,
+        "id": "book2_sfx_019",
+        "index": 19,
+        "path": "audio/sfx/book2_sfx_019.wav",
+        "sampleRate": 6993,
+        "sha256": "6d3f4a7e2ad0ea272d3df8187fc1f69603ff76a63e25b767e53636fbc7114603"
+      },
+      {
+        "book": "book2",
+        "durationMs": 4906,
+        "id": "book2_sfx_020",
+        "index": 20,
+        "path": "audio/sfx/book2_sfx_020.wav",
+        "sampleRate": 6993,
+        "sha256": "9b20fa64152000ce1984c85c9bd8b02dc5cedbe32a1a454261172014a6c841bf"
+      },
+      {
+        "book": "book2",
+        "durationMs": 4883,
+        "id": "book2_sfx_021",
+        "index": 21,
+        "path": "audio/sfx/book2_sfx_021.wav",
+        "sampleRate": 6993,
+        "sha256": "9d35b6c2de025c824773248437b9e5ba3e5f2abf962553572322907a1a8f3603"
+      },
+      {
+        "book": "book2",
+        "durationMs": 1379,
+        "id": "book2_sfx_022",
+        "index": 22,
+        "path": "audio/sfx/book2_sfx_022.wav",
+        "sampleRate": 6993,
+        "sha256": "26c5bb2f385a1a0bec3a8396a1812ad0d37727ee8566e4a432d8cae1c3430a26"
+      },
+      {
+        "book": "book2",
+        "durationMs": 1383,
+        "id": "book2_sfx_023",
+        "index": 23,
+        "path": "audio/sfx/book2_sfx_023.wav",
+        "sampleRate": 6993,
+        "sha256": "d8a816dab6f5f62d7f7e1257459a6a42c4f8216b7f1a926cfab431d399fa0742"
+      },
+      {
+        "book": "book2",
+        "durationMs": 1592,
+        "id": "book2_sfx_024",
+        "index": 24,
+        "path": "audio/sfx/book2_sfx_024.wav",
+        "sampleRate": 6993,
+        "sha256": "d9a51f818d609881b6d0d7636db4b86bc16c59f5de4cd98f9734f6e66613085e"
+      },
+      {
+        "book": "book2",
+        "durationMs": 2444,
+        "id": "book2_sfx_025",
+        "index": 25,
+        "path": "audio/sfx/book2_sfx_025.wav",
+        "sampleRate": 6993,
+        "sha256": "ec53645afc628ae65a55011c43a923db4194772c26d1f6b57e584841ac996076"
+      },
+      {
+        "book": "book2",
+        "durationMs": 1167,
+        "id": "book2_sfx_026",
+        "index": 26,
+        "path": "audio/sfx/book2_sfx_026.wav",
+        "sampleRate": 6993,
+        "sha256": "5d026692dd89e660afcbf9a7f3f46f99fe1730562e1f0cbc7d26908c161f3293"
+      },
+      {
+        "book": "book2",
+        "durationMs": 4240,
+        "id": "book2_sfx_027",
+        "index": 27,
+        "path": "audio/sfx/book2_sfx_027.wav",
+        "sampleRate": 6993,
+        "sha256": "4b0b636420c6c093416c7df5ea011a1e9c1e448c26312f3955670bc817144cd4"
+      },
+      {
+        "book": "book2",
+        "durationMs": 431,
+        "id": "book2_sfx_028",
+        "index": 28,
+        "path": "audio/sfx/book2_sfx_028.wav",
+        "sampleRate": 14925,
+        "sha256": "87ed9950feac34a34bd45ca8aec44fb535cd32f9273c3b5ad4ec5ebaefe0bb97"
+      },
+      {
+        "book": "book2",
+        "durationMs": 295,
+        "id": "book2_sfx_029",
+        "index": 29,
+        "path": "audio/sfx/book2_sfx_029.wav",
+        "sampleRate": 4000,
+        "sha256": "a924c016348819ec788c226226470507ebd57a88de77a031507b12cc0a5358be"
+      },
+      {
+        "book": "book2",
+        "durationMs": 502,
+        "id": "book2_sfx_030",
+        "index": 30,
+        "path": "audio/sfx/book2_sfx_030.wav",
+        "sampleRate": 14925,
+        "sha256": "336c88f7b70c6bdb6bf4bb92cb89c32053c28fb6a2afed31fd01f72b918eda5b"
+      },
+      {
+        "book": "book2",
+        "durationMs": 383,
+        "id": "book2_sfx_031",
+        "index": 31,
+        "path": "audio/sfx/book2_sfx_031.wav",
+        "sampleRate": 5988,
+        "sha256": "dfe4c2918040d653476057ac01efef20c66331f661575d8fdb9ac291b4f0cc95"
+      },
+      {
+        "book": "book2",
+        "durationMs": 511,
+        "id": "book2_sfx_032",
+        "index": 32,
+        "path": "audio/sfx/book2_sfx_032.wav",
+        "sampleRate": 5988,
+        "sha256": "5c26d028299093abe2f39d141da5bfa81f95f51ff2582c5627258b603dd674dd"
+      },
+      {
+        "book": "book2",
+        "durationMs": 514,
+        "id": "book2_sfx_033",
+        "index": 33,
+        "path": "audio/sfx/book2_sfx_033.wav",
+        "sampleRate": 8000,
+        "sha256": "bf18e76120e780082022b6d5f379b1dd76ef43a37821c539bc746471a1c403fb"
+      },
+      {
+        "book": "book2",
+        "durationMs": 758,
+        "id": "book2_sfx_034",
+        "index": 34,
+        "path": "audio/sfx/book2_sfx_034.wav",
+        "sampleRate": 8000,
+        "sha256": "2cd6289ebb179e532fa9068c3b33be9a2dab5bb436932f0a440140a9ce57b438"
+      },
+      {
+        "book": "book2",
+        "durationMs": 412,
+        "id": "book2_sfx_035",
+        "index": 35,
+        "path": "audio/sfx/book2_sfx_035.wav",
+        "sampleRate": 8000,
+        "sha256": "c2ea1c2bbc7929529dffba9dcaf1de3759415c0d73b3f3c3d113297567b750c3"
+      },
+      {
+        "book": "book2",
+        "durationMs": 486,
+        "id": "book2_sfx_036",
+        "index": 36,
+        "path": "audio/sfx/book2_sfx_036.wav",
+        "sampleRate": 8929,
+        "sha256": "468bde983eaac1637f5f74593aef7ff6770fca352b76ad162b7a83353705947e"
+      },
+      {
+        "book": "book2",
+        "durationMs": 492,
+        "id": "book2_sfx_037",
+        "index": 37,
+        "path": "audio/sfx/book2_sfx_037.wav",
+        "sampleRate": 8000,
+        "sha256": "536378b61def14ba7da9fc73a50895a444344332a4af0eb3e6e87daab2650e41"
+      },
+      {
+        "book": "book2",
+        "durationMs": 676,
+        "id": "book2_sfx_038",
+        "index": 38,
+        "path": "audio/sfx/book2_sfx_038.wav",
+        "sampleRate": 6993,
+        "sha256": "d75fe1851f73e22715e1de3cccb14dea1e3abea7ade2b5e3dd181d0631271a8a"
+      },
+      {
+        "book": "book2",
+        "durationMs": 199,
+        "id": "book2_sfx_039",
+        "index": 39,
+        "path": "audio/sfx/book2_sfx_039.wav",
+        "sampleRate": 8000,
+        "sha256": "3e55e414a1757fc289a5d8da010f973e452e7a8d7a64aaef5645ae74f821d2c1"
+      },
+      {
+        "book": "book2",
+        "durationMs": 1410,
+        "id": "book2_sfx_040",
+        "index": 40,
+        "path": "audio/sfx/book2_sfx_040.wav",
+        "sampleRate": 5988,
+        "sha256": "0f753f3be946ffd7d0b5bf8e34010a5570dc014720ac34648f2803db7af669bc"
+      },
+      {
+        "book": "book2",
+        "durationMs": 687,
+        "id": "book2_sfx_041",
+        "index": 41,
+        "path": "audio/sfx/book2_sfx_041.wav",
+        "sampleRate": 5988,
+        "sha256": "c0688cb25c9cb5828c5bb34431bf55f9d661e06534187d35515f78fd9dede23c"
+      },
+      {
+        "book": "book2",
+        "durationMs": 1042,
+        "id": "book2_sfx_042",
+        "index": 42,
+        "path": "audio/sfx/book2_sfx_042.wav",
+        "sampleRate": 8000,
+        "sha256": "7b658425731f988dcb98673ec64713b3bd5389a55dea4df048a6a0d053aab8a6"
+      },
+      {
+        "book": "book2",
+        "durationMs": 748,
+        "id": "book2_sfx_043",
+        "index": 43,
+        "path": "audio/sfx/book2_sfx_043.wav",
+        "sampleRate": 8000,
+        "sha256": "38f45782f331842d1ea587d0a593cb415b94d444b38d96518d62a7afc87a8ce9"
+      },
+      {
+        "book": "book2",
+        "durationMs": 784,
+        "id": "book2_sfx_044",
+        "index": 44,
+        "path": "audio/sfx/book2_sfx_044.wav",
+        "sampleRate": 8000,
+        "sha256": "006c23043938854df3363de9e8d8c61593a2a4dd45492ae3d7b79ab2f5a4501f"
+      },
+      {
+        "book": "book2",
+        "durationMs": 658,
+        "id": "book2_sfx_045",
+        "index": 45,
+        "path": "audio/sfx/book2_sfx_045.wav",
+        "sampleRate": 8000,
+        "sha256": "5c1e379c4d4fb43d5dda33ea4dea3ffa5a26f534a3faa1d2f038ab5feb3f64e0"
+      },
+      {
+        "book": "book2",
+        "durationMs": 1142,
+        "id": "book2_sfx_046",
+        "index": 46,
+        "path": "audio/sfx/book2_sfx_046.wav",
+        "sampleRate": 8000,
+        "sha256": "d4a7f12ecb9ae0d089b52ced58157a242ba1cab1453139bbc5e88a580afa7547"
+      },
+      {
+        "book": "book2",
+        "durationMs": 1011,
+        "id": "book2_sfx_047",
+        "index": 47,
+        "path": "audio/sfx/book2_sfx_047.wav",
+        "sampleRate": 5988,
+        "sha256": "d4986ef350c479fefd5553701952142790d3d2c3d17c7175ebeb9c2c390ed9fe"
+      },
+      {
+        "book": "book2",
+        "durationMs": 402,
+        "id": "book2_sfx_048",
+        "index": 48,
+        "path": "audio/sfx/book2_sfx_048.wav",
+        "sampleRate": 6993,
+        "sha256": "20bf0b77ea14b664bb39c119415bf35d0efb9aa7584df19fe46a40db519d477e"
+      },
+      {
+        "book": "book2",
+        "durationMs": 1383,
+        "id": "book2_sfx_049",
+        "index": 49,
+        "path": "audio/sfx/book2_sfx_049.wav",
+        "sampleRate": 8000,
+        "sha256": "7c936f354603f8ffd8019f49ff1605b830445d092d66a697bc6f322517b3ba34"
+      },
+      {
+        "book": "book2",
+        "durationMs": 200,
+        "id": "book2_sfx_050",
+        "index": 50,
+        "path": "audio/sfx/book2_sfx_050.wav",
+        "sampleRate": 6993,
+        "sha256": "06a7514edc04af32f48eb3e13d71236144bd3aa2393203b4d503a8dd180192d9"
+      },
+      {
+        "book": "book2",
+        "durationMs": 484,
+        "id": "book2_sfx_051",
+        "index": 51,
+        "path": "audio/sfx/book2_sfx_051.wav",
+        "sampleRate": 6993,
+        "sha256": "14d3330880e36ca2a73627d48050c322a80c84f8b55816b336816f2c8117b2f3"
+      },
+      {
+        "book": "book2",
+        "durationMs": 647,
+        "id": "book2_sfx_052",
+        "index": 52,
+        "path": "audio/sfx/book2_sfx_052.wav",
+        "sampleRate": 10000,
+        "sha256": "e9ee66db831365b31e20d781fe89d0f6bdd61acd8a9a08e6d4efb4b7925a3f04"
+      },
+      {
+        "book": "book2",
+        "durationMs": 932,
+        "id": "book2_sfx_053",
+        "index": 53,
+        "path": "audio/sfx/book2_sfx_053.wav",
+        "sampleRate": 8000,
+        "sha256": "cab633c3de77747210af8f372703497ee58d469d86305b56057390b1ed2f599a"
+      },
+      {
+        "book": "book2",
+        "durationMs": 1257,
+        "id": "book2_sfx_054",
+        "index": 54,
+        "path": "audio/sfx/book2_sfx_054.wav",
+        "sampleRate": 4000,
+        "sha256": "75a9d16ec1ec8a41ac318e15a84f75b7f7970467db259f75202527b361d0df28"
+      },
+      {
+        "book": "book2",
+        "durationMs": 749,
+        "id": "book2_sfx_055",
+        "index": 55,
+        "path": "audio/sfx/book2_sfx_055.wav",
+        "sampleRate": 8000,
+        "sha256": "655fbcc34aac990a20d3fcffd4a3e05e496071ed7e7b0528231b0302ccee0d01"
+      },
+      {
+        "book": "book2",
+        "durationMs": 791,
+        "id": "book2_sfx_056",
+        "index": 56,
+        "path": "audio/sfx/book2_sfx_056.wav",
+        "sampleRate": 8000,
+        "sha256": "581780dfb42b8101a05fbd4db31e3fd3f835325f2fb88b0d1591e492927cc93d"
+      },
+      {
+        "book": "book2",
+        "durationMs": 678,
+        "id": "book2_sfx_057",
+        "index": 57,
+        "path": "audio/sfx/book2_sfx_057.wav",
+        "sampleRate": 10000,
+        "sha256": "b020e10d89907049bad1e9f573003b019ee1ef717d00f45426a5a916ebaaaeb1"
+      },
+      {
+        "book": "book2",
+        "durationMs": 1106,
+        "id": "book2_sfx_058",
+        "index": 58,
+        "path": "audio/sfx/book2_sfx_058.wav",
+        "sampleRate": 8000,
+        "sha256": "c0b17e8643af818ff6c0b368ac802f0b4f3c26c3a2f1c6bbc0da587c73f74a66"
+      },
+      {
+        "book": "book2",
+        "durationMs": 1112,
+        "id": "book2_sfx_059",
+        "index": 59,
+        "path": "audio/sfx/book2_sfx_059.wav",
+        "sampleRate": 6993,
+        "sha256": "3fe1256a86777e891b49aec6e8a7662e5c14314189feb31e98d4beb75761c6fb"
+      },
+      {
+        "book": "book2",
+        "durationMs": 128,
+        "id": "book2_sfx_060",
+        "index": 60,
+        "path": "audio/sfx/book2_sfx_060.wav",
+        "sampleRate": 8000,
+        "sha256": "eb21335640357c95edef1bd3dc05972fc0bd32c622548f3d7f1125ac89cf4042"
+      },
+      {
+        "book": "book2",
+        "durationMs": 275,
+        "id": "book2_sfx_061",
+        "index": 61,
+        "path": "audio/sfx/book2_sfx_061.wav",
+        "sampleRate": 6993,
+        "sha256": "8869beb8011a2132b571c7837ccb68ce036fd5f6e794ec33ece78848d5c6a616"
+      },
+      {
+        "book": "book2",
+        "durationMs": 839,
+        "id": "book2_sfx_062",
+        "index": 62,
+        "path": "audio/sfx/book2_sfx_062.wav",
+        "sampleRate": 11905,
+        "sha256": "9fd0927c9a4db5740460209cd978721c66c30bdfe528a090ca07d08c7d020c0e"
+      },
+      {
+        "book": "book2",
+        "durationMs": 506,
+        "id": "book2_sfx_063",
+        "index": 63,
+        "path": "audio/sfx/book2_sfx_063.wav",
+        "sampleRate": 8000,
+        "sha256": "dc1b4b718933c96e732bc423b3b8110c1c7362f098a80dc9f141364a40c09747"
+      },
+      {
+        "book": "book2",
+        "durationMs": 3231,
+        "id": "book2_sfx_064",
+        "index": 64,
+        "path": "audio/sfx/book2_sfx_064.wav",
+        "sampleRate": 8000,
+        "sha256": "5760e6680390aee2e81007e2d05a184f15b0245fb8d1ab74927e40df182cfd3e"
+      },
+      {
+        "book": "book2",
+        "durationMs": 476,
+        "id": "book2_sfx_065",
+        "index": 65,
+        "path": "audio/sfx/book2_sfx_065.wav",
+        "sampleRate": 10000,
+        "sha256": "3d5bd79dc9f6a66011c928defe56678fc1a7f476c40443f5df8504d1e0dcc9e9"
+      },
+      {
+        "book": "book2",
+        "durationMs": 604,
+        "id": "book2_sfx_066",
+        "index": 66,
+        "path": "audio/sfx/book2_sfx_066.wav",
+        "sampleRate": 8000,
+        "sha256": "7666c7ea4b91dc63a139662a2f237538b95078ea756bb962a9a18a12549614ab"
+      },
+      {
+        "book": "book2",
+        "durationMs": 3911,
+        "id": "book2_sfx_067",
+        "index": 67,
+        "path": "audio/sfx/book2_sfx_067.wav",
+        "sampleRate": 8000,
+        "sha256": "6aadc87345242e951e95ac1314935baee78cbb59fe474df921d0fb7ddbc29322"
+      },
+      {
+        "book": "book2",
+        "durationMs": 1687,
+        "id": "book2_sfx_068",
+        "index": 68,
+        "path": "audio/sfx/book2_sfx_068.wav",
+        "sampleRate": 8000,
+        "sha256": "0654df64790fd8ae4d45dadd9d4c38d9774cddc362dfadd5aee928ffc74bed5e"
+      },
+      {
+        "book": "book2",
+        "durationMs": 2828,
+        "id": "book2_sfx_069",
+        "index": 69,
+        "path": "audio/sfx/book2_sfx_069.wav",
+        "sampleRate": 6993,
+        "sha256": "7219263e214696a44ce6235f32b37129a5811e4931c2f2b6fea433e6e623e975"
+      },
+      {
+        "book": "book2",
+        "durationMs": 3128,
+        "id": "book2_sfx_070",
+        "index": 70,
+        "path": "audio/sfx/book2_sfx_070.wav",
+        "sampleRate": 6993,
+        "sha256": "3cf876c35d1f4a93052c527fc2f0ceb628ceed7f085407d325a8713b7cdac7f7"
+      },
+      {
+        "book": "book2",
+        "durationMs": 3851,
+        "id": "book2_sfx_071",
+        "index": 71,
+        "path": "audio/sfx/book2_sfx_071.wav",
+        "sampleRate": 6993,
+        "sha256": "69e1ee5638eb4f5f953b4c428e0b92c4a43b6768ec081f6b077579d838c55f06"
+      },
+      {
+        "book": "book2",
+        "durationMs": 2827,
+        "id": "book2_sfx_072",
+        "index": 72,
+        "path": "audio/sfx/book2_sfx_072.wav",
+        "sampleRate": 6993,
+        "sha256": "8ccfa8b65a7126b866d85356d5d8b9c207c7252f2aed008982472e2d60b06d9f"
+      },
+      {
+        "book": "book2",
+        "durationMs": 3471,
+        "id": "book2_sfx_073",
+        "index": 73,
+        "path": "audio/sfx/book2_sfx_073.wav",
+        "sampleRate": 8929,
+        "sha256": "e4c72092939e1416339eea33444bc40eecaa2b2fa19b4ab6f86b20fa247d58ee"
+      },
+      {
+        "book": "book2",
+        "durationMs": 295,
+        "id": "book2_sfx_074",
+        "index": 74,
+        "path": "audio/sfx/book2_sfx_074.wav",
+        "sampleRate": 4000,
+        "sha256": "a924c016348819ec788c226226470507ebd57a88de77a031507b12cc0a5358be"
+      },
+      {
+        "book": "book2",
+        "durationMs": 295,
+        "id": "book2_sfx_075",
+        "index": 75,
+        "path": "audio/sfx/book2_sfx_075.wav",
+        "sampleRate": 4000,
+        "sha256": "a924c016348819ec788c226226470507ebd57a88de77a031507b12cc0a5358be"
+      },
+      {
+        "book": "book2",
+        "durationMs": 295,
+        "id": "book2_sfx_076",
+        "index": 76,
+        "path": "audio/sfx/book2_sfx_076.wav",
+        "sampleRate": 4000,
+        "sha256": "a924c016348819ec788c226226470507ebd57a88de77a031507b12cc0a5358be"
+      },
+      {
+        "book": "book2",
+        "durationMs": 295,
+        "id": "book2_sfx_077",
+        "index": 77,
+        "path": "audio/sfx/book2_sfx_077.wav",
+        "sampleRate": 4000,
+        "sha256": "a924c016348819ec788c226226470507ebd57a88de77a031507b12cc0a5358be"
+      },
+      {
+        "book": "book2",
+        "durationMs": 295,
+        "id": "book2_sfx_078",
+        "index": 78,
+        "path": "audio/sfx/book2_sfx_078.wav",
+        "sampleRate": 4000,
+        "sha256": "a924c016348819ec788c226226470507ebd57a88de77a031507b12cc0a5358be"
+      },
+      {
+        "book": "book2",
+        "durationMs": 295,
+        "id": "book2_sfx_079",
+        "index": 79,
+        "path": "audio/sfx/book2_sfx_079.wav",
+        "sampleRate": 4000,
+        "sha256": "a924c016348819ec788c226226470507ebd57a88de77a031507b12cc0a5358be"
+      },
+      {
+        "book": "book3",
+        "durationMs": 194,
+        "id": "book3_sfx_000",
+        "index": 0,
+        "path": "audio/sfx/book3_sfx_000.wav",
+        "sampleRate": 12987,
+        "sha256": "6386da98b3502fab5b8f229cfcdcd851d7933ceb1ad3689db04f265dab2ac343"
+      },
+      {
+        "book": "book3",
+        "durationMs": 348,
+        "id": "book3_sfx_001",
+        "index": 1,
+        "path": "audio/sfx/book3_sfx_001.wav",
+        "sampleRate": 10000,
+        "sha256": "c5f0cbb5469dedcae4a9032efcc439e2c1d2215319cde62dc014f40ec9b00f2f"
+      },
+      {
+        "book": "book3",
+        "durationMs": 205,
+        "id": "book3_sfx_002",
+        "index": 2,
+        "path": "audio/sfx/book3_sfx_002.wav",
+        "sampleRate": 12987,
+        "sha256": "97c92bed7f0d984f7f7cde0a5d0818f73a6de6769fd9a5c8f3692c191b20b950"
+      },
+      {
+        "book": "book3",
+        "durationMs": 105,
+        "id": "book3_sfx_003",
+        "index": 3,
+        "path": "audio/sfx/book3_sfx_003.wav",
+        "sampleRate": 18182,
+        "sha256": "f42d46752ba9a1fd69e0a7248756d4a802f9eebeee714c8cc23bb4c7909a0fdb"
+      },
+      {
+        "book": "book3",
+        "durationMs": 987,
+        "id": "book3_sfx_004",
+        "index": 4,
+        "path": "audio/sfx/book3_sfx_004.wav",
+        "sampleRate": 12987,
+        "sha256": "dd6375458a75fe712c7acf1de1b5c8b4726015b4ed270e04a4c44d52368231bf"
+      },
+      {
+        "book": "book3",
+        "durationMs": 431,
+        "id": "book3_sfx_005",
+        "index": 5,
+        "path": "audio/sfx/book3_sfx_005.wav",
+        "sampleRate": 14925,
+        "sha256": "87ed9950feac34a34bd45ca8aec44fb535cd32f9273c3b5ad4ec5ebaefe0bb97"
+      },
+      {
+        "book": "book3",
+        "durationMs": 474,
+        "id": "book3_sfx_006",
+        "index": 6,
+        "path": "audio/sfx/book3_sfx_006.wav",
+        "sampleRate": 14085,
+        "sha256": "3326b5fde73c1fbcff2e14d83fe3ff584c3d6db4db05d1af68ed4d8b566626e1"
+      },
+      {
+        "book": "book3",
+        "durationMs": 178,
+        "id": "book3_sfx_007",
+        "index": 7,
+        "path": "audio/sfx/book3_sfx_007.wav",
+        "sampleRate": 12987,
+        "sha256": "f63403852f1dbbfde76155dbc73dd47e227946b5ae4d12869ebeee012b5412f7"
+      },
+      {
+        "book": "book3",
+        "durationMs": 153,
+        "id": "book3_sfx_008",
+        "index": 8,
+        "path": "audio/sfx/book3_sfx_008.wav",
+        "sampleRate": 11111,
+        "sha256": "c87f38bea0497d93e4099c12ca62abe6d5b4a0a87d5cb49312f147c69908a06b"
+      },
+      {
+        "book": "book3",
+        "durationMs": 502,
+        "id": "book3_sfx_009",
+        "index": 9,
+        "path": "audio/sfx/book3_sfx_009.wav",
+        "sampleRate": 14925,
+        "sha256": "e0a17d9bd453540bc51f5209ebb4a3bed9edafce39f1cda9ceebb0c2533268f0"
+      },
+      {
+        "book": "book3",
+        "durationMs": 687,
+        "id": "book3_sfx_010",
+        "index": 10,
+        "path": "audio/sfx/book3_sfx_010.wav",
+        "sampleRate": 13158,
+        "sha256": "fc36acc31dc1b8485c8bf7e1acfff30fbcda9d7371f14c33c55101e2bdbe3ed2"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1198,
+        "id": "book3_sfx_011",
+        "index": 11,
+        "path": "audio/sfx/book3_sfx_011.wav",
+        "sampleRate": 22222,
+        "sha256": "909526d7de9e10b04675a6589efb3ecf8ca3a9d33307f0f694cf18c44c5f4e8b"
+      },
+      {
+        "book": "book3",
+        "durationMs": 146,
+        "id": "book3_sfx_012",
+        "index": 12,
+        "path": "audio/sfx/book3_sfx_012.wav",
+        "sampleRate": 12987,
+        "sha256": "803a0b8e3856d5da7bab0c061b627ae73a40d935c71858e890bf0bba46ab9994"
+      },
+      {
+        "book": "book3",
+        "durationMs": 156,
+        "id": "book3_sfx_013",
+        "index": 13,
+        "path": "audio/sfx/book3_sfx_013.wav",
+        "sampleRate": 12987,
+        "sha256": "7c119c5fa3cb2b9712b2ce5c9a2cdea1f72e0013b86ae8a071467e3b2d08b788"
+      },
+      {
+        "book": "book3",
+        "durationMs": 161,
+        "id": "book3_sfx_014",
+        "index": 14,
+        "path": "audio/sfx/book3_sfx_014.wav",
+        "sampleRate": 12987,
+        "sha256": "c2a05521a77c55e634f0c128c16e1efc2bd303c1c065b8b25fd391f1217f5ce1"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1871,
+        "id": "book3_sfx_015",
+        "index": 15,
+        "path": "audio/sfx/book3_sfx_015.wav",
+        "sampleRate": 12987,
+        "sha256": "31ad77fe4265e62950a07aea7ac631b69b3b35960229f2da3d7824fc5aef7869"
+      },
+      {
+        "book": "book3",
+        "durationMs": 75,
+        "id": "book3_sfx_016",
+        "index": 16,
+        "path": "audio/sfx/book3_sfx_016.wav",
+        "sampleRate": 12987,
+        "sha256": "d491adcfc2473a7dcf675093659d79d1c8cd33237d0a97eadaa0f6be488ec2a7"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2256,
+        "id": "book3_sfx_017",
+        "index": 17,
+        "path": "audio/sfx/book3_sfx_017.wav",
+        "sampleRate": 12987,
+        "sha256": "c6f996c313940afe79832e8b24ebb325d488dc6ff637ef01d4f70e58fda9b261"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2160,
+        "id": "book3_sfx_018",
+        "index": 18,
+        "path": "audio/sfx/book3_sfx_018.wav",
+        "sampleRate": 12987,
+        "sha256": "db58109a741f5da5e262d2a54a89712ecde5f699c465f3ea3e030e08ad4df6d4"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2580,
+        "id": "book3_sfx_019",
+        "index": 19,
+        "path": "audio/sfx/book3_sfx_019.wav",
+        "sampleRate": 12987,
+        "sha256": "d01d6df7aa39530f56e1d7c4fb1c5633c20109d212c0cc37553b2c06668d7940"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2905,
+        "id": "book3_sfx_020",
+        "index": 20,
+        "path": "audio/sfx/book3_sfx_020.wav",
+        "sampleRate": 12987,
+        "sha256": "d9f31475d06eec50c01c6edb9d742295ba1db5ca9c4c86457b058ced4a05bcf1"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2210,
+        "id": "book3_sfx_021",
+        "index": 21,
+        "path": "audio/sfx/book3_sfx_021.wav",
+        "sampleRate": 12987,
+        "sha256": "0a4c473f4b387b13ab3e938ceca8c3f3f78256561d525fd33d269c9b26bb6ff0"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1653,
+        "id": "book3_sfx_022",
+        "index": 22,
+        "path": "audio/sfx/book3_sfx_022.wav",
+        "sampleRate": 12987,
+        "sha256": "0d0b438b052c987d3597fbb681dc0d743c33a59bd3eb976cefd146731b98506f"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1844,
+        "id": "book3_sfx_023",
+        "index": 23,
+        "path": "audio/sfx/book3_sfx_023.wav",
+        "sampleRate": 12987,
+        "sha256": "304535a1c45091d34edc9ba3474a4031794e9c57c698d2e0a78531d5345abe87"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2518,
+        "id": "book3_sfx_024",
+        "index": 24,
+        "path": "audio/sfx/book3_sfx_024.wav",
+        "sampleRate": 12987,
+        "sha256": "7029cf26de13201cfddaa99bb21d017bd1f3d53ac0c0208610df766554eef324"
+      },
+      {
+        "book": "book3",
+        "durationMs": 409,
+        "id": "book3_sfx_025",
+        "index": 25,
+        "path": "audio/sfx/book3_sfx_025.wav",
+        "sampleRate": 12987,
+        "sha256": "2c3f6b8737896949b04f58b987e9e02f70e7a2124c61c48274946e04c572df43"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1504,
+        "id": "book3_sfx_026",
+        "index": 26,
+        "path": "audio/sfx/book3_sfx_026.wav",
+        "sampleRate": 16129,
+        "sha256": "4a6553567d67b8adfa903aa3192949d5336c7a99137e66936f1952a3f83d64fe"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2442,
+        "id": "book3_sfx_027",
+        "index": 27,
+        "path": "audio/sfx/book3_sfx_027.wav",
+        "sampleRate": 12987,
+        "sha256": "0017f3b73795c1fe97958e5d7c5dbce25caef0ecbfdf03e389156ea36463f9d7"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2315,
+        "id": "book3_sfx_028",
+        "index": 28,
+        "path": "audio/sfx/book3_sfx_028.wav",
+        "sampleRate": 12987,
+        "sha256": "2b73e623a0b7aceb987447851aa2a7d65edeb8853927c3fc804e7f881b17c0a1"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2458,
+        "id": "book3_sfx_029",
+        "index": 29,
+        "path": "audio/sfx/book3_sfx_029.wav",
+        "sampleRate": 12987,
+        "sha256": "d5b4840e8326747ad617afc3b9cd9f6e6de38a5c0872c0bbd7685b998a9bcea1"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2719,
+        "id": "book3_sfx_030",
+        "index": 30,
+        "path": "audio/sfx/book3_sfx_030.wav",
+        "sampleRate": 12987,
+        "sha256": "59f6ca972fc5b7ee12bc0c1ef829078c3b0d0b60b6d9ca45d8708563c31d64d9"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2589,
+        "id": "book3_sfx_031",
+        "index": 31,
+        "path": "audio/sfx/book3_sfx_031.wav",
+        "sampleRate": 12987,
+        "sha256": "25ff987af7c9812f2f4190cab78ac8049f8b26f68a5a2b98b9620526412aeb9c"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3054,
+        "id": "book3_sfx_032",
+        "index": 32,
+        "path": "audio/sfx/book3_sfx_032.wav",
+        "sampleRate": 12987,
+        "sha256": "e5216097b5b5795636cf0661239f1bf23a6cfb90b1b5a433e15c8641d2ae6d2f"
+      },
+      {
+        "book": "book3",
+        "durationMs": 276,
+        "id": "book3_sfx_033",
+        "index": 33,
+        "path": "audio/sfx/book3_sfx_033.wav",
+        "sampleRate": 13158,
+        "sha256": "343c631564efef763e06d3b1634054b07d4d5e39f1ab3315bc4b467a7921d516"
+      },
+      {
+        "book": "book3",
+        "durationMs": 157,
+        "id": "book3_sfx_034",
+        "index": 34,
+        "path": "audio/sfx/book3_sfx_034.wav",
+        "sampleRate": 13158,
+        "sha256": "2edb1745ef21b7732adffebf53cae46d4c0dd2cefb3e7eb1b9c1798206f87175"
+      },
+      {
+        "book": "book3",
+        "durationMs": 809,
+        "id": "book3_sfx_035",
+        "index": 35,
+        "path": "audio/sfx/book3_sfx_035.wav",
+        "sampleRate": 16129,
+        "sha256": "2df3f788db53abd688d89fab6ce7a8933719b9bf981d229aaefffbcde07e6e5b"
+      },
+      {
+        "book": "book3",
+        "durationMs": 280,
+        "id": "book3_sfx_036",
+        "index": 36,
+        "path": "audio/sfx/book3_sfx_036.wav",
+        "sampleRate": 12987,
+        "sha256": "2609757b27ca2851f8165ee996dbbe8aaae918bf0e7f61d80a8d28750fee9e83"
+      },
+      {
+        "book": "book3",
+        "durationMs": 499,
+        "id": "book3_sfx_037",
+        "index": 37,
+        "path": "audio/sfx/book3_sfx_037.wav",
+        "sampleRate": 11111,
+        "sha256": "d435bca36014b1c49d291a3cb8b1a1dc621b3dc4b0289c89e87bac4e02e23130"
+      },
+      {
+        "book": "book3",
+        "durationMs": 243,
+        "id": "book3_sfx_038",
+        "index": 38,
+        "path": "audio/sfx/book3_sfx_038.wav",
+        "sampleRate": 12987,
+        "sha256": "504a501db8fc6096253d9cf10323f09f0f0bdd713e7cb2f72ea82f75604da93a"
+      },
+      {
+        "book": "book3",
+        "durationMs": 183,
+        "id": "book3_sfx_039",
+        "index": 39,
+        "path": "audio/sfx/book3_sfx_039.wav",
+        "sampleRate": 12987,
+        "sha256": "be4837d9c38a49c53f498fc69b1af5bc0f0633500d9da1167f9204b28a63e692"
+      },
+      {
+        "book": "book3",
+        "durationMs": 301,
+        "id": "book3_sfx_040",
+        "index": 40,
+        "path": "audio/sfx/book3_sfx_040.wav",
+        "sampleRate": 15152,
+        "sha256": "bf070e0177dcaf531f3d1202525c0907b09d5c2a39a01ce158968fc77c36ee34"
+      },
+      {
+        "book": "book3",
+        "durationMs": 698,
+        "id": "book3_sfx_041",
+        "index": 41,
+        "path": "audio/sfx/book3_sfx_041.wav",
+        "sampleRate": 17241,
+        "sha256": "d2a080dc790893ddd9d3034aaffaa2b7d07f692559ff76b349c8885c74592d98"
+      },
+      {
+        "book": "book3",
+        "durationMs": 817,
+        "id": "book3_sfx_042",
+        "index": 42,
+        "path": "audio/sfx/book3_sfx_042.wav",
+        "sampleRate": 12987,
+        "sha256": "2641eadb04798c3973310d7f6badd74535d6ebfbdf76996fdec61efd882ea56b"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1284,
+        "id": "book3_sfx_043",
+        "index": 43,
+        "path": "audio/sfx/book3_sfx_043.wav",
+        "sampleRate": 12987,
+        "sha256": "c89403ae0c408d9e3d50aa8e489677539859cc9dd2f66e61bc0bd36eb6ce6daa"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1757,
+        "id": "book3_sfx_044",
+        "index": 44,
+        "path": "audio/sfx/book3_sfx_044.wav",
+        "sampleRate": 20000,
+        "sha256": "4117a1a28caf4ff62f16e93b7f1d375f3960ecc24d19b162e87d25423c9ed7f9"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1758,
+        "id": "book3_sfx_045",
+        "index": 45,
+        "path": "audio/sfx/book3_sfx_045.wav",
+        "sampleRate": 13158,
+        "sha256": "42e49b9e7b39769021d93f36fdb5bebefce31e72bb939cdc5027777400f7c901"
+      },
+      {
+        "book": "book3",
+        "durationMs": 276,
+        "id": "book3_sfx_046",
+        "index": 46,
+        "path": "audio/sfx/book3_sfx_046.wav",
+        "sampleRate": 12987,
+        "sha256": "20f1c9929bb4712512a08a6994aa2f61b2a6e02332188b4aad4404dff61196a0"
+      },
+      {
+        "book": "book3",
+        "durationMs": 997,
+        "id": "book3_sfx_047",
+        "index": 47,
+        "path": "audio/sfx/book3_sfx_047.wav",
+        "sampleRate": 12987,
+        "sha256": "450e7e9cfff08b165b446a970457ad8689ec3c2663cdbf35368a1fb88b6ea5dc"
+      },
+      {
+        "book": "book3",
+        "durationMs": 178,
+        "id": "book3_sfx_048",
+        "index": 48,
+        "path": "audio/sfx/book3_sfx_048.wav",
+        "sampleRate": 13158,
+        "sha256": "c1c963618c7601798dc923a94d25baa580135f21441e10f34de2dfc49c4142d0"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3824,
+        "id": "book3_sfx_049",
+        "index": 49,
+        "path": "audio/sfx/book3_sfx_049.wav",
+        "sampleRate": 12987,
+        "sha256": "ab3e5f1d7247c8251605e2b5ea5a675f398e8ef89acc55c7e7ef8194c590479e"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2170,
+        "id": "book3_sfx_050",
+        "index": 50,
+        "path": "audio/sfx/book3_sfx_050.wav",
+        "sampleRate": 12987,
+        "sha256": "5c230a7b80b29507dfa6102b39cd9e55b1d78b42edf71f3f36747b7de7d5c5f0"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2645,
+        "id": "book3_sfx_051",
+        "index": 51,
+        "path": "audio/sfx/book3_sfx_051.wav",
+        "sampleRate": 12987,
+        "sha256": "1b4bb6736d6a92b76f4df124d4716589aa964173e13baf3c11870389be4e957a"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2956,
+        "id": "book3_sfx_052",
+        "index": 52,
+        "path": "audio/sfx/book3_sfx_052.wav",
+        "sampleRate": 12987,
+        "sha256": "eaaa2a84005cb111fa653fd15c4b5e2aaf49ba6125ea443d01251009bd3b19e4"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2524,
+        "id": "book3_sfx_053",
+        "index": 53,
+        "path": "audio/sfx/book3_sfx_053.wav",
+        "sampleRate": 12987,
+        "sha256": "bd427bdcd6602cf923ee41031e2c9bf53d661c3e5286bb5abc59e7ecc1d76e4a"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2394,
+        "id": "book3_sfx_054",
+        "index": 54,
+        "path": "audio/sfx/book3_sfx_054.wav",
+        "sampleRate": 12987,
+        "sha256": "dce2c891e0c981b21dc9d4f5b33eec7f1b4ab4f50574770212d5ca7d2cc6e129"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3732,
+        "id": "book3_sfx_055",
+        "index": 55,
+        "path": "audio/sfx/book3_sfx_055.wav",
+        "sampleRate": 12987,
+        "sha256": "5e9e1626d9ba897703615ad4944320cd4f5f42084c1ac1a6ad1df5738bf582e2"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3940,
+        "id": "book3_sfx_056",
+        "index": 56,
+        "path": "audio/sfx/book3_sfx_056.wav",
+        "sampleRate": 12987,
+        "sha256": "dc27ea91d80a3a202d0c50d15ea74e55a9f837020f2545c7829a17429f09ebc5"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2521,
+        "id": "book3_sfx_057",
+        "index": 57,
+        "path": "audio/sfx/book3_sfx_057.wav",
+        "sampleRate": 12987,
+        "sha256": "2755f7ad6ff232da7ee6f3023dd24b83209022fb2672aa01a8c34ef75961b1c3"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2080,
+        "id": "book3_sfx_058",
+        "index": 58,
+        "path": "audio/sfx/book3_sfx_058.wav",
+        "sampleRate": 12987,
+        "sha256": "09271daf5002802a6d54a35f1134e796f69bfc7bcf9bdef15a166f9bf9ab3d57"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2795,
+        "id": "book3_sfx_059",
+        "index": 59,
+        "path": "audio/sfx/book3_sfx_059.wav",
+        "sampleRate": 12987,
+        "sha256": "6cdecd7e6ba83b9a33db374c76e3d37d7a1e76035096d4bc429490c59af223c9"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3054,
+        "id": "book3_sfx_060",
+        "index": 60,
+        "path": "audio/sfx/book3_sfx_060.wav",
+        "sampleRate": 12987,
+        "sha256": "a124619460b28055a696e2828bd6e139e2e8bcf41fbd7203e2b1c41621ddf5e8"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1112,
+        "id": "book3_sfx_061",
+        "index": 61,
+        "path": "audio/sfx/book3_sfx_061.wav",
+        "sampleRate": 12987,
+        "sha256": "d309d9febd1600a5483921d0223d34a0dc2aebe364aaa43d4dc1d50ed3b50c1d"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3318,
+        "id": "book3_sfx_062",
+        "index": 62,
+        "path": "audio/sfx/book3_sfx_062.wav",
+        "sampleRate": 12987,
+        "sha256": "8c70c53864418270e81bf5e27dcc81de94fb18ff4fec49b1c31f86b92e491b00"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2524,
+        "id": "book3_sfx_063",
+        "index": 63,
+        "path": "audio/sfx/book3_sfx_063.wav",
+        "sampleRate": 12987,
+        "sha256": "3f585ea8701dfeb541a1d85a396311dc45dc25140367d6d68a7af011b835b2b5"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2145,
+        "id": "book3_sfx_064",
+        "index": 64,
+        "path": "audio/sfx/book3_sfx_064.wav",
+        "sampleRate": 12987,
+        "sha256": "a1700989398bbece86a1622fecb612d0f9d81020382805c33481e47745717311"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2173,
+        "id": "book3_sfx_065",
+        "index": 65,
+        "path": "audio/sfx/book3_sfx_065.wav",
+        "sampleRate": 12987,
+        "sha256": "9a1a92e4da330eeecd9256bb5909ba7c52705668c50081e7eb87ade732101c62"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2726,
+        "id": "book3_sfx_066",
+        "index": 66,
+        "path": "audio/sfx/book3_sfx_066.wav",
+        "sampleRate": 12987,
+        "sha256": "34fe0e0e6dc580ed9ca4425be15c23f684ce837bd0a1c19d0efb9f05f1fb3b4b"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2820,
+        "id": "book3_sfx_067",
+        "index": 67,
+        "path": "audio/sfx/book3_sfx_067.wav",
+        "sampleRate": 12987,
+        "sha256": "30c6af45f4aec4487f0f3a304cf11bea5a851013c7ccf0e4bc7d5ccc269801e1"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2814,
+        "id": "book3_sfx_068",
+        "index": 68,
+        "path": "audio/sfx/book3_sfx_068.wav",
+        "sampleRate": 12987,
+        "sha256": "ada11b5dcbdf763f345a96a1bb2fed944707f5db85a079865f1c78d060e5d7c1"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3757,
+        "id": "book3_sfx_069",
+        "index": 69,
+        "path": "audio/sfx/book3_sfx_069.wav",
+        "sampleRate": 12987,
+        "sha256": "7dc55bb31ec2db142fcd44524860148d19de29945046cde4d3b28463d4702a32"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2284,
+        "id": "book3_sfx_070",
+        "index": 70,
+        "path": "audio/sfx/book3_sfx_070.wav",
+        "sampleRate": 12987,
+        "sha256": "d68e60df01d82ddc5babcdb08748312798c4d6471cb27c502ee6609fa8a35fb1"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2633,
+        "id": "book3_sfx_071",
+        "index": 71,
+        "path": "audio/sfx/book3_sfx_071.wav",
+        "sampleRate": 12987,
+        "sha256": "f084f002a2d08c7ad6593303e36470a844e2dfb01e34cd28967581bea3acc0c0"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1470,
+        "id": "book3_sfx_072",
+        "index": 72,
+        "path": "audio/sfx/book3_sfx_072.wav",
+        "sampleRate": 12987,
+        "sha256": "3b732374bd7559e4c76e886868f933c07669d237c3be3a1d9cfef58fc3cd3ece"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2654,
+        "id": "book3_sfx_073",
+        "index": 73,
+        "path": "audio/sfx/book3_sfx_073.wav",
+        "sampleRate": 12987,
+        "sha256": "ae2eacbf677b77e1e51ceb0fc4758448470380ff4f7ab77b65b68e9568b09287"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1785,
+        "id": "book3_sfx_074",
+        "index": 74,
+        "path": "audio/sfx/book3_sfx_074.wav",
+        "sampleRate": 12987,
+        "sha256": "2b7bc69888bcd0ae522bde9f152ac61631449965796c122c15acd39a5e8dc2af"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1295,
+        "id": "book3_sfx_075",
+        "index": 75,
+        "path": "audio/sfx/book3_sfx_075.wav",
+        "sampleRate": 11111,
+        "sha256": "46f066d1ff993a80d4cf78a0dfee204b62d592a34358c61be2708b237f7ea357"
+      },
+      {
+        "book": "book3",
+        "durationMs": 459,
+        "id": "book3_sfx_076",
+        "index": 76,
+        "path": "audio/sfx/book3_sfx_076.wav",
+        "sampleRate": 12987,
+        "sha256": "4a4f59a243b15a08116b218b096e4e6a81f4ad670d1e73f777623f173bc8e895"
+      },
+      {
+        "book": "book3",
+        "durationMs": 982,
+        "id": "book3_sfx_077",
+        "index": 77,
+        "path": "audio/sfx/book3_sfx_077.wav",
+        "sampleRate": 12987,
+        "sha256": "227762638a9d83c3bc7309bf80edd3782a7ce4fc20a8506f942294db4cb00c66"
+      },
+      {
+        "book": "book3",
+        "durationMs": 458,
+        "id": "book3_sfx_078",
+        "index": 78,
+        "path": "audio/sfx/book3_sfx_078.wav",
+        "sampleRate": 11111,
+        "sha256": "f4d66b7cb57cca24ccacfa8439ee57698d0d0ca7a77197b39d25bcc3f970d32c"
+      },
+      {
+        "book": "book3",
+        "durationMs": 472,
+        "id": "book3_sfx_079",
+        "index": 79,
+        "path": "audio/sfx/book3_sfx_079.wav",
+        "sampleRate": 13158,
+        "sha256": "d21d9586933ad6bfaea6ae1d8035cf0038c8c4eb12dd31bd977c221faa70edc5"
+      },
+      {
+        "book": "book3",
+        "durationMs": 398,
+        "id": "book3_sfx_080",
+        "index": 80,
+        "path": "audio/sfx/book3_sfx_080.wav",
+        "sampleRate": 12987,
+        "sha256": "35489da6810e3df4ee2bb6b584f51cdaaf544532eaac5b91e3f3bdbd4b1f0a21"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1227,
+        "id": "book3_sfx_081",
+        "index": 81,
+        "path": "audio/sfx/book3_sfx_081.wav",
+        "sampleRate": 12987,
+        "sha256": "9605d1aa6513418495ebf0e689ac87aa3befd035ad0a97ae3451d7a8cf5cffc0"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3799,
+        "id": "book3_sfx_082",
+        "index": 82,
+        "path": "audio/sfx/book3_sfx_082.wav",
+        "sampleRate": 12987,
+        "sha256": "6d8010e7e2e7cde983274f667b1cf8da65023aa5953e6bff7c6863e6e03df791"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2233,
+        "id": "book3_sfx_083",
+        "index": 83,
+        "path": "audio/sfx/book3_sfx_083.wav",
+        "sampleRate": 19231,
+        "sha256": "0a593e56f46c0066fd484c51a4c1ec5030ebb5d80b877ccc62a52f68d861198f"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1201,
+        "id": "book3_sfx_084",
+        "index": 84,
+        "path": "audio/sfx/book3_sfx_084.wav",
+        "sampleRate": 12987,
+        "sha256": "5368db50a37d132885556587f87bc80fb84ec03414b1c9e07dd3ad9f43a59175"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1559,
+        "id": "book3_sfx_085",
+        "index": 85,
+        "path": "audio/sfx/book3_sfx_085.wav",
+        "sampleRate": 11111,
+        "sha256": "ad85adff4e88f276392cf64761fe7537eacb440a4495aeff08d43524188ab379"
+      },
+      {
+        "book": "book3",
+        "durationMs": 638,
+        "id": "book3_sfx_086",
+        "index": 86,
+        "path": "audio/sfx/book3_sfx_086.wav",
+        "sampleRate": 12987,
+        "sha256": "ee7a99ebc2bfb5cd09a3ff1dc3f9254c363309041009f5bb080557e7ebdbc1d6"
+      },
+      {
+        "book": "book3",
+        "durationMs": 685,
+        "id": "book3_sfx_087",
+        "index": 87,
+        "path": "audio/sfx/book3_sfx_087.wav",
+        "sampleRate": 22222,
+        "sha256": "c09a22312b5ada3ecd6ba6fe7cb45deafa4331aa10b2444e2d55967bb9d027fc"
+      },
+      {
+        "book": "book3",
+        "durationMs": 654,
+        "id": "book3_sfx_088",
+        "index": 88,
+        "path": "audio/sfx/book3_sfx_088.wav",
+        "sampleRate": 22222,
+        "sha256": "39aba6261e9ee4a45d14fa9493e103135238771a1d22249ab4f6bd034b4af397"
+      },
+      {
+        "book": "book3",
+        "durationMs": 420,
+        "id": "book3_sfx_089",
+        "index": 89,
+        "path": "audio/sfx/book3_sfx_089.wav",
+        "sampleRate": 12987,
+        "sha256": "6bbb2752a6894df382750a36d9c37cd54f6b7854220c2003b223b65b42658f1d"
+      },
+      {
+        "book": "book3",
+        "durationMs": 641,
+        "id": "book3_sfx_090",
+        "index": 90,
+        "path": "audio/sfx/book3_sfx_090.wav",
+        "sampleRate": 22222,
+        "sha256": "3574d6f330b6f6f107d303ada7312ec24641ef0d8b5ae14ceb1c3e34aac918c2"
+      },
+      {
+        "book": "book3",
+        "durationMs": 760,
+        "id": "book3_sfx_091",
+        "index": 91,
+        "path": "audio/sfx/book3_sfx_091.wav",
+        "sampleRate": 12987,
+        "sha256": "a270f5b769e524e85e67490e4d79573247c00d52a0f6c0bcc74a033675f2ece0"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1472,
+        "id": "book3_sfx_092",
+        "index": 92,
+        "path": "audio/sfx/book3_sfx_092.wav",
+        "sampleRate": 12987,
+        "sha256": "36752c6298763c44e06ee2c2fa3a099a48a7c7ab6c0ff33ccf6138ab99dfc187"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2139,
+        "id": "book3_sfx_093",
+        "index": 93,
+        "path": "audio/sfx/book3_sfx_093.wav",
+        "sampleRate": 22222,
+        "sha256": "a895a4ba2ae0252a1fb6e361e66aa1f19f1a7ab86f9a0827b5040ee6e40c6128"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1664,
+        "id": "book3_sfx_094",
+        "index": 94,
+        "path": "audio/sfx/book3_sfx_094.wav",
+        "sampleRate": 13158,
+        "sha256": "2a46655fd9d420f9485415f2748f786a5bbb96be5ac7b51ff1c0a1d669fbd6be"
+      },
+      {
+        "book": "book3",
+        "durationMs": 313,
+        "id": "book3_sfx_095",
+        "index": 95,
+        "path": "audio/sfx/book3_sfx_095.wav",
+        "sampleRate": 11111,
+        "sha256": "acfb309b954f238833f3379e09301c5d21776d8e086d2e46be44e7d6503c3ddd"
+      },
+      {
+        "book": "book3",
+        "durationMs": 540,
+        "id": "book3_sfx_096",
+        "index": 96,
+        "path": "audio/sfx/book3_sfx_096.wav",
+        "sampleRate": 22222,
+        "sha256": "dd2c23404268c4ef8442e2eea571557152b284226a71b5935a1817caaeb8f040"
+      },
+      {
+        "book": "book3",
+        "durationMs": 175,
+        "id": "book3_sfx_097",
+        "index": 97,
+        "path": "audio/sfx/book3_sfx_097.wav",
+        "sampleRate": 22222,
+        "sha256": "e97375b5b80ee10f173998dc6c5e47bac0e0ace72f579ba809d4e61d935a0ff4"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1666,
+        "id": "book3_sfx_098",
+        "index": 98,
+        "path": "audio/sfx/book3_sfx_098.wav",
+        "sampleRate": 12987,
+        "sha256": "f7c2e54b31c075b39df5881b81626f63aa9ea94e24787ce61a8e00ac25464468"
+      },
+      {
+        "book": "book3",
+        "durationMs": 998,
+        "id": "book3_sfx_099",
+        "index": 99,
+        "path": "audio/sfx/book3_sfx_099.wav",
+        "sampleRate": 22222,
+        "sha256": "5c6dcf06f9df6908b7e9db3479afba1e4af8b73b8ad0ee0da596b387aaea7afe"
+      },
+      {
+        "book": "book3",
+        "durationMs": 878,
+        "id": "book3_sfx_100",
+        "index": 100,
+        "path": "audio/sfx/book3_sfx_100.wav",
+        "sampleRate": 22222,
+        "sha256": "003afe13f621a85e5da87cd9add0b4e9ff0e94db5d4b1d492565ec4e2cf8fa9f"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1754,
+        "id": "book3_sfx_101",
+        "index": 101,
+        "path": "audio/sfx/book3_sfx_101.wav",
+        "sampleRate": 12987,
+        "sha256": "498b42640dedc76172da809fdf2f6a6da720376d17c1d3a7fd138268e52a28da"
+      },
+      {
+        "book": "book3",
+        "durationMs": 510,
+        "id": "book3_sfx_102",
+        "index": 102,
+        "path": "audio/sfx/book3_sfx_102.wav",
+        "sampleRate": 13158,
+        "sha256": "ad79744a8d92917cff5d03e4844f643463ca14596069b6ad83e9db2b3bd6a6d7"
+      },
+      {
+        "book": "book3",
+        "durationMs": 569,
+        "id": "book3_sfx_103",
+        "index": 103,
+        "path": "audio/sfx/book3_sfx_103.wav",
+        "sampleRate": 14085,
+        "sha256": "3affcbe8e69836d2bfaeb43350792ff3d538e36c6fbd396aedc280a81006d407"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1078,
+        "id": "book3_sfx_104",
+        "index": 104,
+        "path": "audio/sfx/book3_sfx_104.wav",
+        "sampleRate": 22222,
+        "sha256": "2da9d19c7d7c113f3191ec2c132bbe329ca58938e8955a5cf5881ebd5cc655c6"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2826,
+        "id": "book3_sfx_105",
+        "index": 105,
+        "path": "audio/sfx/book3_sfx_105.wav",
+        "sampleRate": 13158,
+        "sha256": "ac16e4c3ef5c0bfd130b09e5fa60ddb96c679dde5df7cfa456737039e11c8387"
+      },
+      {
+        "book": "book3",
+        "durationMs": 678,
+        "id": "book3_sfx_106",
+        "index": 106,
+        "path": "audio/sfx/book3_sfx_106.wav",
+        "sampleRate": 13158,
+        "sha256": "353d06d0e17652e79d23d946685af2685b2b0f7eaa3f81f13ece919170265394"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3845,
+        "id": "book3_sfx_107",
+        "index": 107,
+        "path": "audio/sfx/book3_sfx_107.wav",
+        "sampleRate": 12987,
+        "sha256": "101701c666cdce13884e17f367d732f1f24cf6b61fed61cba184e16855b4ba6f"
+      },
+      {
+        "book": "book3",
+        "durationMs": 430,
+        "id": "book3_sfx_108",
+        "index": 108,
+        "path": "audio/sfx/book3_sfx_108.wav",
+        "sampleRate": 13158,
+        "sha256": "9bb8fbeff710ef684a669aa2c7be6708c7ec6196726fecd23d97d0509c86de98"
+      },
+      {
+        "book": "book3",
+        "durationMs": 388,
+        "id": "book3_sfx_109",
+        "index": 109,
+        "path": "audio/sfx/book3_sfx_109.wav",
+        "sampleRate": 11111,
+        "sha256": "0c76774fba06ca769c971c46f3c1c88baee312f528d4256d1bb52a44ee7573fa"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1686,
+        "id": "book3_sfx_110",
+        "index": 110,
+        "path": "audio/sfx/book3_sfx_110.wav",
+        "sampleRate": 13158,
+        "sha256": "73706e92895de1154880da679f433caf0246a6bf0131e1ba7b558240f796693c"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1196,
+        "id": "book3_sfx_111",
+        "index": 111,
+        "path": "audio/sfx/book3_sfx_111.wav",
+        "sampleRate": 9009,
+        "sha256": "4fe6eb98453a65ecdcecb4aed4e8635bbce8f821dda8ce10562984e0735d5b8d"
+      },
+      {
+        "book": "book3",
+        "durationMs": 758,
+        "id": "book3_sfx_112",
+        "index": 112,
+        "path": "audio/sfx/book3_sfx_112.wav",
+        "sampleRate": 13158,
+        "sha256": "f39164fd71f4fd4bddd578abf530b12ddc7207dc5ca5085048b52ad48d5e6bed"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1019,
+        "id": "book3_sfx_113",
+        "index": 113,
+        "path": "audio/sfx/book3_sfx_113.wav",
+        "sampleRate": 14085,
+        "sha256": "83fbe7c3025e0b0b1b93731b96e85a829fc95ef760d95d1746db74dcbe3e0537"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1144,
+        "id": "book3_sfx_114",
+        "index": 114,
+        "path": "audio/sfx/book3_sfx_114.wav",
+        "sampleRate": 22222,
+        "sha256": "395191d4acb448934962642b086221c91fc5bc7c7cab2640f50bdd6a3b54c2fb"
+      },
+      {
+        "book": "book3",
+        "durationMs": 860,
+        "id": "book3_sfx_115",
+        "index": 115,
+        "path": "audio/sfx/book3_sfx_115.wav",
+        "sampleRate": 15152,
+        "sha256": "3178043a82ec0594cc08b2aa86fa901060359a593d813676e80179cb6cbdf6c6"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3845,
+        "id": "book3_sfx_116",
+        "index": 116,
+        "path": "audio/sfx/book3_sfx_116.wav",
+        "sampleRate": 12987,
+        "sha256": "f24cf9fdc998b29a17965f9ce301242f5feb0056a560eed03cbf43e9f8782d89"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3840,
+        "id": "book3_sfx_117",
+        "index": 117,
+        "path": "audio/sfx/book3_sfx_117.wav",
+        "sampleRate": 12987,
+        "sha256": "26ee055de6792ba7774369521d99ceca42e19444ce4d282f4c227d5e885ee4a2"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2543,
+        "id": "book3_sfx_118",
+        "index": 118,
+        "path": "audio/sfx/book3_sfx_118.wav",
+        "sampleRate": 12987,
+        "sha256": "7bf44f6d136f68cb7a0c4a883012540df1219023424432a929bf0ab37f172140"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2108,
+        "id": "book3_sfx_119",
+        "index": 119,
+        "path": "audio/sfx/book3_sfx_119.wav",
+        "sampleRate": 12987,
+        "sha256": "fb5a74134861fbde571abe03d063e497f317e78f0a2eaaea1376537604d32513"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2392,
+        "id": "book3_sfx_120",
+        "index": 120,
+        "path": "audio/sfx/book3_sfx_120.wav",
+        "sampleRate": 12987,
+        "sha256": "d465bbc13676a926e01942216a19f0143ca8b84bff05c059546a4cb08c8cd916"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3394,
+        "id": "book3_sfx_121",
+        "index": 121,
+        "path": "audio/sfx/book3_sfx_121.wav",
+        "sampleRate": 12987,
+        "sha256": "6c8781b5ca7456576126a5b16a58e7dcad448bb6b78043b45a2a539bf5e6ecc1"
+      },
+      {
+        "book": "book3",
+        "durationMs": 287,
+        "id": "book3_sfx_122",
+        "index": 122,
+        "path": "audio/sfx/book3_sfx_122.wav",
+        "sampleRate": 12987,
+        "sha256": "4cce786feb28104cbf62efcc886276caff7a5aaf9eab913a9b165d5bf60faa48"
+      },
+      {
+        "book": "book3",
+        "durationMs": 2571,
+        "id": "book3_sfx_123",
+        "index": 123,
+        "path": "audio/sfx/book3_sfx_123.wav",
+        "sampleRate": 11111,
+        "sha256": "e94dbb48bfc3e8d4ce3f06f15d37211358b93c5dffae26d852b7a487fc55fdf8"
+      },
+      {
+        "book": "book3",
+        "durationMs": 305,
+        "id": "book3_sfx_124",
+        "index": 124,
+        "path": "audio/sfx/book3_sfx_124.wav",
+        "sampleRate": 12987,
+        "sha256": "5ce032b28cb5c11c25be57f9d323bfd70f0d73051a6ff513b521b3bf7af236ee"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3230,
+        "id": "book3_sfx_125",
+        "index": 125,
+        "path": "audio/sfx/book3_sfx_125.wav",
+        "sampleRate": 13158,
+        "sha256": "d5841ceb23118532859f53bcb501ec3029d2ba6505fb5bb46b520f74902e2e3d"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1110,
+        "id": "book3_sfx_126",
+        "index": 126,
+        "path": "audio/sfx/book3_sfx_126.wav",
+        "sampleRate": 12987,
+        "sha256": "a536a12076396a446128296504dfdaaad4f23471ac5a8c58799b36b8300d56fa"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1042,
+        "id": "book3_sfx_127",
+        "index": 127,
+        "path": "audio/sfx/book3_sfx_127.wav",
+        "sampleRate": 11111,
+        "sha256": "84f8f5b33512f40a5a1ca37d4d6293944c641125b819bc9660ea3cb209173dec"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1843,
+        "id": "book3_sfx_128",
+        "index": 128,
+        "path": "audio/sfx/book3_sfx_128.wav",
+        "sampleRate": 11111,
+        "sha256": "b9fe2a1949810dc2ec9c639a442d22c5329453558f2381347a88041776368d58"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3061,
+        "id": "book3_sfx_129",
+        "index": 129,
+        "path": "audio/sfx/book3_sfx_129.wav",
+        "sampleRate": 12987,
+        "sha256": "95d91fb05a2770450487d9ea47a2c91cd3ea47b83127184d2ccddfb27d35de5e"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3815,
+        "id": "book3_sfx_130",
+        "index": 130,
+        "path": "audio/sfx/book3_sfx_130.wav",
+        "sampleRate": 12987,
+        "sha256": "cfc6257225c7ac3537d2d247617f93db20a5e77dd54865a7b959312b057220bb"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1794,
+        "id": "book3_sfx_131",
+        "index": 131,
+        "path": "audio/sfx/book3_sfx_131.wav",
+        "sampleRate": 12987,
+        "sha256": "be8c66b3bb7dcdd905d1a971ee78ede9c648b8c9ec5d2dd13d8505a722c18272"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3786,
+        "id": "book3_sfx_132",
+        "index": 132,
+        "path": "audio/sfx/book3_sfx_132.wav",
+        "sampleRate": 12987,
+        "sha256": "4aabc22f0249ffa2e5947ab3db165efc01474feb81c23cc39cbd9fe9f16d9974"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3677,
+        "id": "book3_sfx_133",
+        "index": 133,
+        "path": "audio/sfx/book3_sfx_133.wav",
+        "sampleRate": 12987,
+        "sha256": "4d662dbbef40cff8fa208dad195294352f4e2991934ac8691ee04d47b4b830f7"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1815,
+        "id": "book3_sfx_134",
+        "index": 134,
+        "path": "audio/sfx/book3_sfx_134.wav",
+        "sampleRate": 12987,
+        "sha256": "ed4259664e2e2acc3e7b4dbe2eb23e92f0a76fdd871835eaf8091382033b33fa"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3069,
+        "id": "book3_sfx_135",
+        "index": 135,
+        "path": "audio/sfx/book3_sfx_135.wav",
+        "sampleRate": 12987,
+        "sha256": "63e50b9710c4a20348651d0ab3fae3442b6718c437b9c42e07716589a0b2e070"
+      },
+      {
+        "book": "book3",
+        "durationMs": 1963,
+        "id": "book3_sfx_136",
+        "index": 136,
+        "path": "audio/sfx/book3_sfx_136.wav",
+        "sampleRate": 12987,
+        "sha256": "cc97a4f505db4b8f66f2ba034ba46cadf4b98cf83a9ee737349f85e537c7c525"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3503,
+        "id": "book3_sfx_137",
+        "index": 137,
+        "path": "audio/sfx/book3_sfx_137.wav",
+        "sampleRate": 13158,
+        "sha256": "9f04f3b5f218269066ea60c9acd2ae67282336a5fd73d49debf5ae03f2dcc7cb"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3233,
+        "id": "book3_sfx_138",
+        "index": 138,
+        "path": "audio/sfx/book3_sfx_138.wav",
+        "sampleRate": 13158,
+        "sha256": "f08909236d84a915d29a4ee4a1c32cb60cc20ed2a2ef92de9c84f173f51a7f2d"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3764,
+        "id": "book3_sfx_139",
+        "index": 139,
+        "path": "audio/sfx/book3_sfx_139.wav",
+        "sampleRate": 13158,
+        "sha256": "8abfbdc88020d8ed6eaf6c0c1d7841bdad0540d8565f0050592ff5a081638410"
+      },
+      {
+        "book": "book3",
+        "durationMs": 3754,
+        "id": "book3_sfx_140",
+        "index": 140,
+        "path": "audio/sfx/book3_sfx_140.wav",
+        "sampleRate": 13158,
+        "sha256": "472174f512c366b713ddb3fe46210f0754c5ac53a47450e52c35036a233754e2"
+      }
+    ]
+  },
+  "books": {
+    "book1": {
+      "atlases": {
+        "custom_vga": {
+          "framesPath": "book1/vga/custom-vga.frames.json",
+          "imagePath": "book1/vga/custom-vga.png"
+        },
+        "file00": {
+          "framesPath": "book1/atlases/file00.frames.json",
+          "imagePath": "book1/atlases/file00.png"
+        },
+        "file01": {
+          "framesPath": "book1/atlases/file01.frames.json",
+          "imagePath": "book1/atlases/file01.png"
+        },
+        "file02": {
+          "framesPath": "book1/atlases/file02.frames.json",
+          "imagePath": "book1/atlases/file02.png"
+        },
+        "file03": {
+          "framesPath": "book1/atlases/file03.frames.json",
+          "imagePath": "book1/atlases/file03.png"
+        },
+        "file04": {
+          "framesPath": "book1/atlases/file04.frames.json",
+          "imagePath": "book1/atlases/file04.png"
+        },
+        "file05": {
+          "framesPath": "book1/atlases/file05.frames.json",
+          "imagePath": "book1/atlases/file05.png"
+        },
+        "file06": {
+          "framesPath": "book1/atlases/file06.frames.json",
+          "imagePath": "book1/atlases/file06.png"
+        },
+        "terrain_vga": {
+          "framesPath": "book1/vga/terrain-vga.frames.json",
+          "imagePath": "book1/vga/terrain-vga.png"
+        }
+      },
+      "dataPaths": {
+        "chests": "book1/chests.json",
+        "items": "book1/items.json",
+        "lookTable": "book1/look-table.json",
+        "monsters": "book1/monsters.json",
+        "portals": "book1/portals.json",
+        "saveTemplate": "book1/save-template.json",
+        "vendors": "book1/vendors.json"
+      },
+      "maps": [
+        {
+          "height": 256,
+          "id": "book1:world",
+          "label": "Overworld of Yendor",
+          "layer": "world",
+          "lighting": "outdoor",
+          "path": "book1/maps/world.json",
+          "width": 256
+        },
+        {
+          "height": 256,
+          "id": "book1:town",
+          "label": "Towns of Yendor",
+          "layer": "town",
+          "lighting": "town",
+          "path": "book1/maps/town.json",
+          "width": 256
+        },
+        {
+          "height": 256,
+          "id": "book1:mine",
+          "label": "Mines & Sanctums of Yendor",
+          "layer": "mine",
+          "lighting": "mine",
+          "path": "book1/maps/mine.json",
+          "width": 256
+        }
+      ],
+      "palettesPath": "book1/palettes.json",
+      "title": "Yendorian Tales: Book I"
+    },
+    "book2": {
+      "atlases": {
+        "cat1_walls": {
+          "framesPath": "book2/atlases/cat1_walls.frames.json",
+          "imagePath": "book2/atlases/cat1_walls.png"
+        },
+        "cat2_monsters_narrow": {
+          "framesPath": "book2/atlases/cat2_monsters_narrow.frames.json",
+          "imagePath": "book2/atlases/cat2_monsters_narrow.png"
+        },
+        "cat3_monsters_wide": {
+          "framesPath": "book2/atlases/cat3_monsters_wide.frames.json",
+          "imagePath": "book2/atlases/cat3_monsters_wide.png"
+        },
+        "cat4_floors": {
+          "framesPath": "book2/atlases/cat4_floors.frames.json",
+          "imagePath": "book2/atlases/cat4_floors.png"
+        },
+        "cat5_ceilings": {
+          "framesPath": "book2/atlases/cat5_ceilings.frames.json",
+          "imagePath": "book2/atlases/cat5_ceilings.png"
+        },
+        "cat6_paperdolls": {
+          "framesPath": "book2/atlases/cat6_paperdolls.frames.json",
+          "imagePath": "book2/atlases/cat6_paperdolls.png"
+        },
+        "cat7_portraits": {
+          "framesPath": "book2/atlases/cat7_portraits.frames.json",
+          "imagePath": "book2/atlases/cat7_portraits.png"
+        },
+        "cat8_icons": {
+          "framesPath": "book2/atlases/cat8_icons.frames.json",
+          "imagePath": "book2/atlases/cat8_icons.png"
+        },
+        "cat9_glyphs": {
+          "framesPath": "book2/atlases/cat9_glyphs.frames.json",
+          "imagePath": "book2/atlases/cat9_glyphs.png"
+        }
+      },
+      "dataPaths": {
+        "chests": "book2/data/chests.json",
+        "convos": "book2/data/convos.json",
+        "encounters": "book2/data/encounters.json",
+        "enemies": "book2/data/enemies.json",
+        "items": "book2/data/items.json",
+        "npcs": "book2/data/npcs.json",
+        "roster": "book2/data/roster.json",
+        "screens": "book2/screens/screens.json",
+        "spells": "book2/data/spells.json",
+        "worldTables": "book2/data/world-tables.json"
+      },
+      "maps": [
+        {
+          "height": 144,
+          "id": "book2:world",
+          "label": "Lost Isles of Yendor (120 Blocks)",
+          "lighting": "outdoor",
+          "path": "book2/maps/world.json",
+          "width": 800
+        }
+      ],
+      "palettesPath": "book2/palettes.json",
+      "title": "Yendorian Tales: Book I — Chapter 2"
+    },
+    "book3": {
+      "atlases": {
+        "cat1_walls": {
+          "framesPath": "book3/atlases/cat1_walls.frames.json",
+          "imagePath": "book3/atlases/cat1_walls.png"
+        },
+        "cat2_monsters_narrow": {
+          "framesPath": "book3/atlases/cat2_monsters_narrow.frames.json",
+          "imagePath": "book3/atlases/cat2_monsters_narrow.png"
+        },
+        "cat3_monsters_wide": {
+          "framesPath": "book3/atlases/cat3_monsters_wide.frames.json",
+          "imagePath": "book3/atlases/cat3_monsters_wide.png"
+        },
+        "cat4_floors": {
+          "framesPath": "book3/atlases/cat4_floors.frames.json",
+          "imagePath": "book3/atlases/cat4_floors.png"
+        },
+        "cat5_ceilings": {
+          "framesPath": "book3/atlases/cat5_ceilings.frames.json",
+          "imagePath": "book3/atlases/cat5_ceilings.png"
+        },
+        "cat6_paperdolls": {
+          "framesPath": "book3/atlases/cat6_paperdolls.frames.json",
+          "imagePath": "book3/atlases/cat6_paperdolls.png"
+        },
+        "cat7_portraits": {
+          "framesPath": "book3/atlases/cat7_portraits.frames.json",
+          "imagePath": "book3/atlases/cat7_portraits.png"
+        },
+        "cat8_icons": {
+          "framesPath": "book3/atlases/cat8_icons.frames.json",
+          "imagePath": "book3/atlases/cat8_icons.png"
+        },
+        "cat9_glyphs": {
+          "framesPath": "book3/atlases/cat9_glyphs.frames.json",
+          "imagePath": "book3/atlases/cat9_glyphs.png"
+        }
+      },
+      "dataPaths": {
+        "chests": "book3/data/chests.json",
+        "convos": "book3/data/convos.json",
+        "encounters": "book3/data/encounters.json",
+        "enemies": "book3/data/enemies.json",
+        "items": "book3/data/items.json",
+        "logo": "book3/screens/logo.png",
+        "npcs": "book3/data/npcs.json",
+        "roster": "book3/data/roster.json",
+        "screens": "book3/screens/screens.json",
+        "spells": "book3/data/spells.json",
+        "worldTables": "book3/data/world-tables.json"
+      },
+      "maps": [
+        {
+          "height": 168,
+          "id": "book3:world",
+          "label": "Realm of Thaine (140 Blocks)",
+          "lighting": "outdoor",
+          "path": "book3/maps/world.json",
+          "width": 800
+        }
+      ],
+      "palettesPath": "book3/palettes.json",
+      "title": "Yendorian Tales: The Tyrants of Thaine"
+    }
+  },
+  "files": {
+    "audio/cmf/book2_track_00.cmf": {
+      "bytes": 5357,
+      "path": "audio/cmf/book2_track_00.cmf",
+      "sha256": "c88c2c1621caf4b9b270ea133251552fef65fdde85651f26ec3f7cc5e6b7f27f"
+    },
+    "audio/cmf/book2_track_01.cmf": {
+      "bytes": 2821,
+      "path": "audio/cmf/book2_track_01.cmf",
+      "sha256": "9d0c37698942df68393a65bb9b5d405ae47664f7f6b6a10eb77a5d2195e14b27"
+    },
+    "audio/cmf/book2_track_02.cmf": {
+      "bytes": 1399,
+      "path": "audio/cmf/book2_track_02.cmf",
+      "sha256": "af50feb3faa866670e4072e523200210c5762e4f594004dd23c76ea5b7990cba"
+    },
+    "audio/cmf/book2_track_03.cmf": {
+      "bytes": 7728,
+      "path": "audio/cmf/book2_track_03.cmf",
+      "sha256": "41c50e021cc7377e6bb0b9fc52acc4ba4e31c31c86d10b15c59d4991bd1ef132"
+    },
+    "audio/cmf/book2_track_04.cmf": {
+      "bytes": 3842,
+      "path": "audio/cmf/book2_track_04.cmf",
+      "sha256": "c6b195c533bc74b9ffda5d3bd83eecd5824b1aceab1782074f479e49786d0468"
+    },
+    "audio/cmf/book2_track_05.cmf": {
+      "bytes": 4231,
+      "path": "audio/cmf/book2_track_05.cmf",
+      "sha256": "1714e865d54ec593160baaf745ff8531af34794fac77a5ddb33efbbb4789424b"
+    },
+    "audio/cmf/book2_track_06.cmf": {
+      "bytes": 8740,
+      "path": "audio/cmf/book2_track_06.cmf",
+      "sha256": "d4386f8257d955e6a42c92465dfec36e0e83537cb8bdd599d82e629e911003aa"
+    },
+    "audio/cmf/book2_track_07.cmf": {
+      "bytes": 715,
+      "path": "audio/cmf/book2_track_07.cmf",
+      "sha256": "ab3c11959506f64b7a5f712b6a8805f0b7ed32af637249b6f31a5a2e439219d4"
+    },
+    "audio/cmf/book2_track_08.cmf": {
+      "bytes": 12174,
+      "path": "audio/cmf/book2_track_08.cmf",
+      "sha256": "ee253576dcf037696127f7e58b4030afe16d62a01d5302737d96793a5e4597fc"
+    },
+    "audio/cmf/book2_track_09.cmf": {
+      "bytes": 5019,
+      "path": "audio/cmf/book2_track_09.cmf",
+      "sha256": "bf3289493e6bbb242967dfa837c84951983bd5ecfad5ba50ad6972418392580c"
+    },
+    "audio/cmf/book2_track_10.cmf": {
+      "bytes": 6370,
+      "path": "audio/cmf/book2_track_10.cmf",
+      "sha256": "24e03a1d3e30e1b7bf13a592653f33a807f76e28713596a04f2593811cf6bb3f"
+    },
+    "audio/cmf/book2_track_11.cmf": {
+      "bytes": 1316,
+      "path": "audio/cmf/book2_track_11.cmf",
+      "sha256": "67deb47c6750e02435377c24190c90f50530fa6f5dc75fb553fbb4db60acd7e4"
+    },
+    "audio/cmf/book2_track_12.cmf": {
+      "bytes": 6683,
+      "path": "audio/cmf/book2_track_12.cmf",
+      "sha256": "d419e216714ac1b516b7d1ee3dd95ade793c2f97190490388dde65303a190f95"
+    },
+    "audio/cmf/book2_track_13.cmf": {
+      "bytes": 8186,
+      "path": "audio/cmf/book2_track_13.cmf",
+      "sha256": "8c344bab0df51dc13be1a178b9394ac82dbc3d02034746039a39fddc4281db71"
+    },
+    "audio/cmf/book2_track_14.cmf": {
+      "bytes": 6957,
+      "path": "audio/cmf/book2_track_14.cmf",
+      "sha256": "54b522fd2cdfb41f717cd4d4cd39dda5db0afb77616f465a048269d90f9a2719"
+    },
+    "audio/cmf/book2_track_15.cmf": {
+      "bytes": 4720,
+      "path": "audio/cmf/book2_track_15.cmf",
+      "sha256": "3d9071c287c6ffd6ecee660d265815f765a9065503e31ac6705bc698d2586000"
+    },
+    "audio/cmf/book2_track_16.cmf": {
+      "bytes": 7347,
+      "path": "audio/cmf/book2_track_16.cmf",
+      "sha256": "26194797f2e91d91647d0d0b1e625cf938ff50363489bce474db2b51d20d4bfc"
+    },
+    "audio/cmf/book2_track_17.cmf": {
+      "bytes": 2527,
+      "path": "audio/cmf/book2_track_17.cmf",
+      "sha256": "6d882e4a60b2a606df1c93bc73dc2a3358f670541d00b894a8cbc9d66a704a95"
+    },
+    "audio/cmf/book2_track_18.cmf": {
+      "bytes": 139,
+      "path": "audio/cmf/book2_track_18.cmf",
+      "sha256": "cdbbbff177fe4f4d002ca3eca8da99179d7f4c1cec903a6bf4b1f5d0fa623286"
+    },
+    "audio/cmf/book2_track_19.cmf": {
+      "bytes": 8337,
+      "path": "audio/cmf/book2_track_19.cmf",
+      "sha256": "0f103c22784aa80fc2c037fbea5bdaea1d65cea2e60cd335dd7714c796377918"
+    },
+    "audio/cmf/book2_track_20.cmf": {
+      "bytes": 5156,
+      "path": "audio/cmf/book2_track_20.cmf",
+      "sha256": "7fd8f3f48e02204387f4465e7b5f504f995bf7a317ab920dfe3cfb5d2268e533"
+    },
+    "audio/cmf/book3_track_00.cmf": {
+      "bytes": 5357,
+      "path": "audio/cmf/book3_track_00.cmf",
+      "sha256": "c88c2c1621caf4b9b270ea133251552fef65fdde85651f26ec3f7cc5e6b7f27f"
+    },
+    "audio/cmf/book3_track_01.cmf": {
+      "bytes": 6942,
+      "path": "audio/cmf/book3_track_01.cmf",
+      "sha256": "80b26ff243a1e72a45af0615d23b2c466a77fa6ec852d5b6f6fbc70ead9d4974"
+    },
+    "audio/cmf/book3_track_02.cmf": {
+      "bytes": 7728,
+      "path": "audio/cmf/book3_track_02.cmf",
+      "sha256": "41c50e021cc7377e6bb0b9fc52acc4ba4e31c31c86d10b15c59d4991bd1ef132"
+    },
+    "audio/cmf/book3_track_03.cmf": {
+      "bytes": 5636,
+      "path": "audio/cmf/book3_track_03.cmf",
+      "sha256": "d9b5d092416eb7bd03a9fb97b3eb5bcdd206897c50dfcc302fbbc5018134bc0d"
+    },
+    "audio/cmf/book3_track_04.cmf": {
+      "bytes": 8738,
+      "path": "audio/cmf/book3_track_04.cmf",
+      "sha256": "a99640844bb7e2c9fcf97fa5f9909363aa051cb299b8bc577aba782421411458"
+    },
+    "audio/cmf/book3_track_05.cmf": {
+      "bytes": 2821,
+      "path": "audio/cmf/book3_track_05.cmf",
+      "sha256": "9d0c37698942df68393a65bb9b5d405ae47664f7f6b6a10eb77a5d2195e14b27"
+    },
+    "audio/cmf/book3_track_06.cmf": {
+      "bytes": 3842,
+      "path": "audio/cmf/book3_track_06.cmf",
+      "sha256": "c6b195c533bc74b9ffda5d3bd83eecd5824b1aceab1782074f479e49786d0468"
+    },
+    "audio/cmf/book3_track_07.cmf": {
+      "bytes": 1246,
+      "path": "audio/cmf/book3_track_07.cmf",
+      "sha256": "74dcd7ceed8e92b073269933d709d645e61d0e25608edac36dd2c036890b5795"
+    },
+    "audio/cmf/book3_track_08.cmf": {
+      "bytes": 5373,
+      "path": "audio/cmf/book3_track_08.cmf",
+      "sha256": "4fed6460fe09a206e16143c9165cf899a70255c23013ca6e7c1dfdb209c7ba63"
+    },
+    "audio/cmf/book3_track_09.cmf": {
+      "bytes": 2648,
+      "path": "audio/cmf/book3_track_09.cmf",
+      "sha256": "f29b8bfbd54f0c8f1859becef02bcd6b2489efa26597591443839f4a6360cf1f"
+    },
+    "audio/cmf/book3_track_10.cmf": {
+      "bytes": 1188,
+      "path": "audio/cmf/book3_track_10.cmf",
+      "sha256": "3df55f68cff68ba9d0bacf2dfb3951d5bb0d8691e9988ef4d184391317064925"
+    },
+    "audio/cmf/book3_track_11.cmf": {
+      "bytes": 7347,
+      "path": "audio/cmf/book3_track_11.cmf",
+      "sha256": "26194797f2e91d91647d0d0b1e625cf938ff50363489bce474db2b51d20d4bfc"
+    },
+    "audio/cmf/book3_track_12.cmf": {
+      "bytes": 5156,
+      "path": "audio/cmf/book3_track_12.cmf",
+      "sha256": "7fd8f3f48e02204387f4465e7b5f504f995bf7a317ab920dfe3cfb5d2268e533"
+    },
+    "audio/cmf/book3_track_13.cmf": {
+      "bytes": 10918,
+      "path": "audio/cmf/book3_track_13.cmf",
+      "sha256": "84f6443f9e2cb8e3c5815ace61f048c3f855ccb5b275b9547b04fa65e559fd9c"
+    },
+    "audio/cmf/book3_track_14.cmf": {
+      "bytes": 10661,
+      "path": "audio/cmf/book3_track_14.cmf",
+      "sha256": "705ef1756553b6e813faf86f22953cf652e5c4446f3eed100989c8957583d7cb"
+    },
+    "audio/cmf/book3_track_15.cmf": {
+      "bytes": 5938,
+      "path": "audio/cmf/book3_track_15.cmf",
+      "sha256": "35307b025ac578d03565a7d7924499631d2d8a9cd26a9834c3111145191ab891"
+    },
+    "audio/cmf/book3_track_16.cmf": {
+      "bytes": 6963,
+      "path": "audio/cmf/book3_track_16.cmf",
+      "sha256": "6d9e94c417a0588e3467250b006eb2645e99d0217c8da0f84c0855ba890cc1fe"
+    },
+    "audio/cmf/book3_track_17.cmf": {
+      "bytes": 1104,
+      "path": "audio/cmf/book3_track_17.cmf",
+      "sha256": "6565708d61b410cfdc13285412ba99a94a24754cf134f399e2081dfb20df3e55"
+    },
+    "audio/cmf/book3_track_18.cmf": {
+      "bytes": 8740,
+      "path": "audio/cmf/book3_track_18.cmf",
+      "sha256": "d4386f8257d955e6a42c92465dfec36e0e83537cb8bdd599d82e629e911003aa"
+    },
+    "audio/cmf/book3_track_19.cmf": {
+      "bytes": 4231,
+      "path": "audio/cmf/book3_track_19.cmf",
+      "sha256": "1714e865d54ec593160baaf745ff8531af34794fac77a5ddb33efbbb4789424b"
+    },
+    "audio/cmf/book3_track_20.cmf": {
+      "bytes": 4578,
+      "path": "audio/cmf/book3_track_20.cmf",
+      "sha256": "0f2b794ddbab8cf19bd820cdc96402c56f1441b8463e0a73b8f2249cd888340c"
+    },
+    "audio/cmf/book3_track_21.cmf": {
+      "bytes": 19938,
+      "path": "audio/cmf/book3_track_21.cmf",
+      "sha256": "200d63963e68db181c69185cfdced7125bef496c809d7aa1724219a14cff9ad4"
+    },
+    "audio/cmf/book3_track_22.cmf": {
+      "bytes": 4720,
+      "path": "audio/cmf/book3_track_22.cmf",
+      "sha256": "3d9071c287c6ffd6ecee660d265815f765a9065503e31ac6705bc698d2586000"
+    },
+    "audio/cmf/book3_track_23.cmf": {
+      "bytes": 2606,
+      "path": "audio/cmf/book3_track_23.cmf",
+      "sha256": "1127d3509dc7f5b35066e0896a53bd19ceb7f0e12c29c4883b234315f1eb4d52"
+    },
+    "audio/sfx/book2_sfx_000.wav": {
+      "bytes": 415,
+      "path": "audio/sfx/book2_sfx_000.wav",
+      "sha256": "0529d22d9b307fd3a809fcaff9cb60ba65870ebf47d0a2346d037d5bfab4ffb9"
+    },
+    "audio/sfx/book2_sfx_001.wav": {
+      "bytes": 1490,
+      "path": "audio/sfx/book2_sfx_001.wav",
+      "sha256": "b8ee9fb6df384695ca5ef7a1eea5018bbfb2a59f16e0c11e115a4e797b6c481c"
+    },
+    "audio/sfx/book2_sfx_002.wav": {
+      "bytes": 1042,
+      "path": "audio/sfx/book2_sfx_002.wav",
+      "sha256": "8dc91378abf5c144295f6bd701ef9f707723568d8b448a09fb44285a19af0f1e"
+    },
+    "audio/sfx/book2_sfx_003.wav": {
+      "bytes": 904,
+      "path": "audio/sfx/book2_sfx_003.wav",
+      "sha256": "4a8de9b4da6b63a9e436b4ab3be274821e5f7c0ee9ca1a00c6d1f42cb325cb12"
+    },
+    "audio/sfx/book2_sfx_004.wav": {
+      "bytes": 8011,
+      "path": "audio/sfx/book2_sfx_004.wav",
+      "sha256": "fbac21d576235cc2279dbdd75bd3a02861323ff17969c34f0d45282d4bb6d33a"
+    },
+    "audio/sfx/book2_sfx_005.wav": {
+      "bytes": 1281,
+      "path": "audio/sfx/book2_sfx_005.wav",
+      "sha256": "ad3c7ca854a2e16db7c327fb3f938f6bd78f50b23fd3a10161a14c8ac8d3b3f5"
+    },
+    "audio/sfx/book2_sfx_006.wav": {
+      "bytes": 5567,
+      "path": "audio/sfx/book2_sfx_006.wav",
+      "sha256": "2853bdb38db835488752c707d48ae4db60326ca1536b64aa40622a35cb9e59ea"
+    },
+    "audio/sfx/book2_sfx_007.wav": {
+      "bytes": 6935,
+      "path": "audio/sfx/book2_sfx_007.wav",
+      "sha256": "ae669385e9a3d52bec0ba4b7285bab70d04160e9a499560df20bc22417d0ca67"
+    },
+    "audio/sfx/book2_sfx_008.wav": {
+      "bytes": 2692,
+      "path": "audio/sfx/book2_sfx_008.wav",
+      "sha256": "093c0aa3ccc546f68d781786cac5fd2a2b2044e17764e833198e8d6cef033f19"
+    },
+    "audio/sfx/book2_sfx_009.wav": {
+      "bytes": 5419,
+      "path": "audio/sfx/book2_sfx_009.wav",
+      "sha256": "a1da9d18500d2863192e0e7126adeb02645526324a31a5bbc6712a98a858c395"
+    },
+    "audio/sfx/book2_sfx_010.wav": {
+      "bytes": 6967,
+      "path": "audio/sfx/book2_sfx_010.wav",
+      "sha256": "4c7e9ddb640bb96fc64997a51763c99964d9f174fc2fa33551659fd46a9e48fe"
+    },
+    "audio/sfx/book2_sfx_011.wav": {
+      "bytes": 6029,
+      "path": "audio/sfx/book2_sfx_011.wav",
+      "sha256": "56f15d818825e4bf114673adc4a36bbb48a383a6cb45dafd6f24b3b4daf7ca87"
+    },
+    "audio/sfx/book2_sfx_012.wav": {
+      "bytes": 2735,
+      "path": "audio/sfx/book2_sfx_012.wav",
+      "sha256": "9d4e724b6e84ac4c2bd217a617e37bda926ab5e01556d84de8185526f72d3810"
+    },
+    "audio/sfx/book2_sfx_013.wav": {
+      "bytes": 10585,
+      "path": "audio/sfx/book2_sfx_013.wav",
+      "sha256": "6600be4b3a6571e58bdec37ac23024fd37cf267ba988b5ddd1458c97b6106e8f"
+    },
+    "audio/sfx/book2_sfx_014.wav": {
+      "bytes": 15519,
+      "path": "audio/sfx/book2_sfx_014.wav",
+      "sha256": "366a7d5deb6d91216ddcfd0ff954aebec289e867a7130ed9b3be8b41fd1a5d1e"
+    },
+    "audio/sfx/book2_sfx_015.wav": {
+      "bytes": 34881,
+      "path": "audio/sfx/book2_sfx_015.wav",
+      "sha256": "c44fecfbc66073e827135729bd835371b8714d20fb59c5e666401abf96e945a1"
+    },
+    "audio/sfx/book2_sfx_016.wav": {
+      "bytes": 13715,
+      "path": "audio/sfx/book2_sfx_016.wav",
+      "sha256": "93d35bb7f7815ce3a3078f69c228fc95c32e9b05eab8050605ce29735e7222da"
+    },
+    "audio/sfx/book2_sfx_017.wav": {
+      "bytes": 12931,
+      "path": "audio/sfx/book2_sfx_017.wav",
+      "sha256": "ebb75321508325730d2835c0317eb6c0e914687ae329ab925e7287c6ea327988"
+    },
+    "audio/sfx/book2_sfx_018.wav": {
+      "bytes": 15619,
+      "path": "audio/sfx/book2_sfx_018.wav",
+      "sha256": "48c92a27e0833657ef5c4ab6f9978a73e0b5fa939a8f7c4d47bfdbc89752f7f5"
+    },
+    "audio/sfx/book2_sfx_019.wav": {
+      "bytes": 23891,
+      "path": "audio/sfx/book2_sfx_019.wav",
+      "sha256": "6d3f4a7e2ad0ea272d3df8187fc1f69603ff76a63e25b767e53636fbc7114603"
+    },
+    "audio/sfx/book2_sfx_020.wav": {
+      "bytes": 34355,
+      "path": "audio/sfx/book2_sfx_020.wav",
+      "sha256": "9b20fa64152000ce1984c85c9bd8b02dc5cedbe32a1a454261172014a6c841bf"
+    },
+    "audio/sfx/book2_sfx_021.wav": {
+      "bytes": 34188,
+      "path": "audio/sfx/book2_sfx_021.wav",
+      "sha256": "9d35b6c2de025c824773248437b9e5ba3e5f2abf962553572322907a1a8f3603"
+    },
+    "audio/sfx/book2_sfx_022.wav": {
+      "bytes": 9685,
+      "path": "audio/sfx/book2_sfx_022.wav",
+      "sha256": "26c5bb2f385a1a0bec3a8396a1812ad0d37727ee8566e4a432d8cae1c3430a26"
+    },
+    "audio/sfx/book2_sfx_023.wav": {
+      "bytes": 9715,
+      "path": "audio/sfx/book2_sfx_023.wav",
+      "sha256": "d8a816dab6f5f62d7f7e1257459a6a42c4f8216b7f1a926cfab431d399fa0742"
+    },
+    "audio/sfx/book2_sfx_024.wav": {
+      "bytes": 11179,
+      "path": "audio/sfx/book2_sfx_024.wav",
+      "sha256": "d9a51f818d609881b6d0d7636db4b86bc16c59f5de4cd98f9734f6e66613085e"
+    },
+    "audio/sfx/book2_sfx_025.wav": {
+      "bytes": 17134,
+      "path": "audio/sfx/book2_sfx_025.wav",
+      "sha256": "ec53645afc628ae65a55011c43a923db4194772c26d1f6b57e584841ac996076"
+    },
+    "audio/sfx/book2_sfx_026.wav": {
+      "bytes": 8202,
+      "path": "audio/sfx/book2_sfx_026.wav",
+      "sha256": "5d026692dd89e660afcbf9a7f3f46f99fe1730562e1f0cbc7d26908c161f3293"
+    },
+    "audio/sfx/book2_sfx_027.wav": {
+      "bytes": 29693,
+      "path": "audio/sfx/book2_sfx_027.wav",
+      "sha256": "4b0b636420c6c093416c7df5ea011a1e9c1e448c26312f3955670bc817144cd4"
+    },
+    "audio/sfx/book2_sfx_028.wav": {
+      "bytes": 6476,
+      "path": "audio/sfx/book2_sfx_028.wav",
+      "sha256": "87ed9950feac34a34bd45ca8aec44fb535cd32f9273c3b5ad4ec5ebaefe0bb97"
+    },
+    "audio/sfx/book2_sfx_029.wav": {
+      "bytes": 1225,
+      "path": "audio/sfx/book2_sfx_029.wav",
+      "sha256": "a924c016348819ec788c226226470507ebd57a88de77a031507b12cc0a5358be"
+    },
+    "audio/sfx/book2_sfx_030.wav": {
+      "bytes": 7543,
+      "path": "audio/sfx/book2_sfx_030.wav",
+      "sha256": "336c88f7b70c6bdb6bf4bb92cb89c32053c28fb6a2afed31fd01f72b918eda5b"
+    },
+    "audio/sfx/book2_sfx_031.wav": {
+      "bytes": 2338,
+      "path": "audio/sfx/book2_sfx_031.wav",
+      "sha256": "dfe4c2918040d653476057ac01efef20c66331f661575d8fdb9ac291b4f0cc95"
+    },
+    "audio/sfx/book2_sfx_032.wav": {
+      "bytes": 3105,
+      "path": "audio/sfx/book2_sfx_032.wav",
+      "sha256": "5c26d028299093abe2f39d141da5bfa81f95f51ff2582c5627258b603dd674dd"
+    },
+    "audio/sfx/book2_sfx_033.wav": {
+      "bytes": 4153,
+      "path": "audio/sfx/book2_sfx_033.wav",
+      "sha256": "bf18e76120e780082022b6d5f379b1dd76ef43a37821c539bc746471a1c403fb"
+    },
+    "audio/sfx/book2_sfx_034.wav": {
+      "bytes": 6111,
+      "path": "audio/sfx/book2_sfx_034.wav",
+      "sha256": "2cd6289ebb179e532fa9068c3b33be9a2dab5bb436932f0a440140a9ce57b438"
+    },
+    "audio/sfx/book2_sfx_035.wav": {
+      "bytes": 3341,
+      "path": "audio/sfx/book2_sfx_035.wav",
+      "sha256": "c2ea1c2bbc7929529dffba9dcaf1de3759415c0d73b3f3c3d113297567b750c3"
+    },
+    "audio/sfx/book2_sfx_036.wav": {
+      "bytes": 4386,
+      "path": "audio/sfx/book2_sfx_036.wav",
+      "sha256": "468bde983eaac1637f5f74593aef7ff6770fca352b76ad162b7a83353705947e"
+    },
+    "audio/sfx/book2_sfx_037.wav": {
+      "bytes": 3979,
+      "path": "audio/sfx/book2_sfx_037.wav",
+      "sha256": "536378b61def14ba7da9fc73a50895a444344332a4af0eb3e6e87daab2650e41"
+    },
+    "audio/sfx/book2_sfx_038.wav": {
+      "bytes": 4769,
+      "path": "audio/sfx/book2_sfx_038.wav",
+      "sha256": "d75fe1851f73e22715e1de3cccb14dea1e3abea7ade2b5e3dd181d0631271a8a"
+    },
+    "audio/sfx/book2_sfx_039.wav": {
+      "bytes": 1634,
+      "path": "audio/sfx/book2_sfx_039.wav",
+      "sha256": "3e55e414a1757fc289a5d8da010f973e452e7a8d7a64aaef5645ae74f821d2c1"
+    },
+    "audio/sfx/book2_sfx_040.wav": {
+      "bytes": 8489,
+      "path": "audio/sfx/book2_sfx_040.wav",
+      "sha256": "0f753f3be946ffd7d0b5bf8e34010a5570dc014720ac34648f2803db7af669bc"
+    },
+    "audio/sfx/book2_sfx_041.wav": {
+      "bytes": 4160,
+      "path": "audio/sfx/book2_sfx_041.wav",
+      "sha256": "c0688cb25c9cb5828c5bb34431bf55f9d661e06534187d35515f78fd9dede23c"
+    },
+    "audio/sfx/book2_sfx_042.wav": {
+      "bytes": 8381,
+      "path": "audio/sfx/book2_sfx_042.wav",
+      "sha256": "7b658425731f988dcb98673ec64713b3bd5389a55dea4df048a6a0d053aab8a6"
+    },
+    "audio/sfx/book2_sfx_043.wav": {
+      "bytes": 6029,
+      "path": "audio/sfx/book2_sfx_043.wav",
+      "sha256": "38f45782f331842d1ea587d0a593cb415b94d444b38d96518d62a7afc87a8ce9"
+    },
+    "audio/sfx/book2_sfx_044.wav": {
+      "bytes": 6314,
+      "path": "audio/sfx/book2_sfx_044.wav",
+      "sha256": "006c23043938854df3363de9e8d8c61593a2a4dd45492ae3d7b79ab2f5a4501f"
+    },
+    "audio/sfx/book2_sfx_045.wav": {
+      "bytes": 5306,
+      "path": "audio/sfx/book2_sfx_045.wav",
+      "sha256": "5c1e379c4d4fb43d5dda33ea4dea3ffa5a26f534a3faa1d2f038ab5feb3f64e0"
+    },
+    "audio/sfx/book2_sfx_046.wav": {
+      "bytes": 9183,
+      "path": "audio/sfx/book2_sfx_046.wav",
+      "sha256": "d4a7f12ecb9ae0d089b52ced58157a242ba1cab1453139bbc5e88a580afa7547"
+    },
+    "audio/sfx/book2_sfx_047.wav": {
+      "bytes": 6095,
+      "path": "audio/sfx/book2_sfx_047.wav",
+      "sha256": "d4986ef350c479fefd5553701952142790d3d2c3d17c7175ebeb9c2c390ed9fe"
+    },
+    "audio/sfx/book2_sfx_048.wav": {
+      "bytes": 2858,
+      "path": "audio/sfx/book2_sfx_048.wav",
+      "sha256": "20bf0b77ea14b664bb39c119415bf35d0efb9aa7584df19fe46a40db519d477e"
+    },
+    "audio/sfx/book2_sfx_049.wav": {
+      "bytes": 11107,
+      "path": "audio/sfx/book2_sfx_049.wav",
+      "sha256": "7c936f354603f8ffd8019f49ff1605b830445d092d66a697bc6f322517b3ba34"
+    },
+    "audio/sfx/book2_sfx_050.wav": {
+      "bytes": 1443,
+      "path": "audio/sfx/book2_sfx_050.wav",
+      "sha256": "06a7514edc04af32f48eb3e13d71236144bd3aa2393203b4d503a8dd180192d9"
+    },
+    "audio/sfx/book2_sfx_051.wav": {
+      "bytes": 3427,
+      "path": "audio/sfx/book2_sfx_051.wav",
+      "sha256": "14d3330880e36ca2a73627d48050c322a80c84f8b55816b336816f2c8117b2f3"
+    },
+    "audio/sfx/book2_sfx_052.wav": {
+      "bytes": 6513,
+      "path": "audio/sfx/book2_sfx_052.wav",
+      "sha256": "e9ee66db831365b31e20d781fe89d0f6bdd61acd8a9a08e6d4efb4b7925a3f04"
+    },
+    "audio/sfx/book2_sfx_053.wav": {
+      "bytes": 7496,
+      "path": "audio/sfx/book2_sfx_053.wav",
+      "sha256": "cab633c3de77747210af8f372703497ee58d469d86305b56057390b1ed2f599a"
+    },
+    "audio/sfx/book2_sfx_054.wav": {
+      "bytes": 5073,
+      "path": "audio/sfx/book2_sfx_054.wav",
+      "sha256": "75a9d16ec1ec8a41ac318e15a84f75b7f7970467db259f75202527b361d0df28"
+    },
+    "audio/sfx/book2_sfx_055.wav": {
+      "bytes": 6039,
+      "path": "audio/sfx/book2_sfx_055.wav",
+      "sha256": "655fbcc34aac990a20d3fcffd4a3e05e496071ed7e7b0528231b0302ccee0d01"
+    },
+    "audio/sfx/book2_sfx_056.wav": {
+      "bytes": 6369,
+      "path": "audio/sfx/book2_sfx_056.wav",
+      "sha256": "581780dfb42b8101a05fbd4db31e3fd3f835325f2fb88b0d1591e492927cc93d"
+    },
+    "audio/sfx/book2_sfx_057.wav": {
+      "bytes": 6827,
+      "path": "audio/sfx/book2_sfx_057.wav",
+      "sha256": "b020e10d89907049bad1e9f573003b019ee1ef717d00f45426a5a916ebaaaeb1"
+    },
+    "audio/sfx/book2_sfx_058.wav": {
+      "bytes": 8893,
+      "path": "audio/sfx/book2_sfx_058.wav",
+      "sha256": "c0b17e8643af818ff6c0b368ac802f0b4f3c26c3a2f1c6bbc0da587c73f74a66"
+    },
+    "audio/sfx/book2_sfx_059.wav": {
+      "bytes": 7819,
+      "path": "audio/sfx/book2_sfx_059.wav",
+      "sha256": "3fe1256a86777e891b49aec6e8a7662e5c14314189feb31e98d4beb75761c6fb"
+    },
+    "audio/sfx/book2_sfx_060.wav": {
+      "bytes": 1067,
+      "path": "audio/sfx/book2_sfx_060.wav",
+      "sha256": "eb21335640357c95edef1bd3dc05972fc0bd32c622548f3d7f1125ac89cf4042"
+    },
+    "audio/sfx/book2_sfx_061.wav": {
+      "bytes": 1964,
+      "path": "audio/sfx/book2_sfx_061.wav",
+      "sha256": "8869beb8011a2132b571c7837ccb68ce036fd5f6e794ec33ece78848d5c6a616"
+    },
+    "audio/sfx/book2_sfx_062.wav": {
+      "bytes": 10027,
+      "path": "audio/sfx/book2_sfx_062.wav",
+      "sha256": "9fd0927c9a4db5740460209cd978721c66c30bdfe528a090ca07d08c7d020c0e"
+    },
+    "audio/sfx/book2_sfx_063.wav": {
+      "bytes": 4089,
+      "path": "audio/sfx/book2_sfx_063.wav",
+      "sha256": "dc1b4b718933c96e732bc423b3b8110c1c7362f098a80dc9f141364a40c09747"
+    },
+    "audio/sfx/book2_sfx_064.wav": {
+      "bytes": 25891,
+      "path": "audio/sfx/book2_sfx_064.wav",
+      "sha256": "5760e6680390aee2e81007e2d05a184f15b0245fb8d1ab74927e40df182cfd3e"
+    },
+    "audio/sfx/book2_sfx_065.wav": {
+      "bytes": 4804,
+      "path": "audio/sfx/book2_sfx_065.wav",
+      "sha256": "3d5bd79dc9f6a66011c928defe56678fc1a7f476c40443f5df8504d1e0dcc9e9"
+    },
+    "audio/sfx/book2_sfx_066.wav": {
+      "bytes": 4873,
+      "path": "audio/sfx/book2_sfx_066.wav",
+      "sha256": "7666c7ea4b91dc63a139662a2f237538b95078ea756bb962a9a18a12549614ab"
+    },
+    "audio/sfx/book2_sfx_067.wav": {
+      "bytes": 31333,
+      "path": "audio/sfx/book2_sfx_067.wav",
+      "sha256": "6aadc87345242e951e95ac1314935baee78cbb59fe474df921d0fb7ddbc29322"
+    },
+    "audio/sfx/book2_sfx_068.wav": {
+      "bytes": 13539,
+      "path": "audio/sfx/book2_sfx_068.wav",
+      "sha256": "0654df64790fd8ae4d45dadd9d4c38d9774cddc362dfadd5aee928ffc74bed5e"
+    },
+    "audio/sfx/book2_sfx_069.wav": {
+      "bytes": 19819,
+      "path": "audio/sfx/book2_sfx_069.wav",
+      "sha256": "7219263e214696a44ce6235f32b37129a5811e4931c2f2b6fea433e6e623e975"
+    },
+    "audio/sfx/book2_sfx_070.wav": {
+      "bytes": 21921,
+      "path": "audio/sfx/book2_sfx_070.wav",
+      "sha256": "3cf876c35d1f4a93052c527fc2f0ceb628ceed7f085407d325a8713b7cdac7f7"
+    },
+    "audio/sfx/book2_sfx_071.wav": {
+      "bytes": 26972,
+      "path": "audio/sfx/book2_sfx_071.wav",
+      "sha256": "69e1ee5638eb4f5f953b4c428e0b92c4a43b6768ec081f6b077579d838c55f06"
+    },
+    "audio/sfx/book2_sfx_072.wav": {
+      "bytes": 19813,
+      "path": "audio/sfx/book2_sfx_072.wav",
+      "sha256": "8ccfa8b65a7126b866d85356d5d8b9c207c7252f2aed008982472e2d60b06d9f"
+    },
+    "audio/sfx/book2_sfx_073.wav": {
+      "bytes": 31039,
+      "path": "audio/sfx/book2_sfx_073.wav",
+      "sha256": "e4c72092939e1416339eea33444bc40eecaa2b2fa19b4ab6f86b20fa247d58ee"
+    },
+    "audio/sfx/book2_sfx_074.wav": {
+      "bytes": 1225,
+      "path": "audio/sfx/book2_sfx_074.wav",
+      "sha256": "a924c016348819ec788c226226470507ebd57a88de77a031507b12cc0a5358be"
+    },
+    "audio/sfx/book2_sfx_075.wav": {
+      "bytes": 1225,
+      "path": "audio/sfx/book2_sfx_075.wav",
+      "sha256": "a924c016348819ec788c226226470507ebd57a88de77a031507b12cc0a5358be"
+    },
+    "audio/sfx/book2_sfx_076.wav": {
+      "bytes": 1225,
+      "path": "audio/sfx/book2_sfx_076.wav",
+      "sha256": "a924c016348819ec788c226226470507ebd57a88de77a031507b12cc0a5358be"
+    },
+    "audio/sfx/book2_sfx_077.wav": {
+      "bytes": 1225,
+      "path": "audio/sfx/book2_sfx_077.wav",
+      "sha256": "a924c016348819ec788c226226470507ebd57a88de77a031507b12cc0a5358be"
+    },
+    "audio/sfx/book2_sfx_078.wav": {
+      "bytes": 1225,
+      "path": "audio/sfx/book2_sfx_078.wav",
+      "sha256": "a924c016348819ec788c226226470507ebd57a88de77a031507b12cc0a5358be"
+    },
+    "audio/sfx/book2_sfx_079.wav": {
+      "bytes": 1225,
+      "path": "audio/sfx/book2_sfx_079.wav",
+      "sha256": "a924c016348819ec788c226226470507ebd57a88de77a031507b12cc0a5358be"
+    },
+    "audio/sfx/book3_sfx_000.wav": {
+      "bytes": 2562,
+      "path": "audio/sfx/book3_sfx_000.wav",
+      "sha256": "6386da98b3502fab5b8f229cfcdcd851d7933ceb1ad3689db04f265dab2ac343"
+    },
+    "audio/sfx/book3_sfx_001.wav": {
+      "bytes": 3521,
+      "path": "audio/sfx/book3_sfx_001.wav",
+      "sha256": "c5f0cbb5469dedcae4a9032efcc439e2c1d2215319cde62dc014f40ec9b00f2f"
+    },
+    "audio/sfx/book3_sfx_002.wav": {
+      "bytes": 2709,
+      "path": "audio/sfx/book3_sfx_002.wav",
+      "sha256": "97c92bed7f0d984f7f7cde0a5d0818f73a6de6769fd9a5c8f3692c191b20b950"
+    },
+    "audio/sfx/book3_sfx_003.wav": {
+      "bytes": 1961,
+      "path": "audio/sfx/book3_sfx_003.wav",
+      "sha256": "f42d46752ba9a1fd69e0a7248756d4a802f9eebeee714c8cc23bb4c7909a0fdb"
+    },
+    "audio/sfx/book3_sfx_004.wav": {
+      "bytes": 12863,
+      "path": "audio/sfx/book3_sfx_004.wav",
+      "sha256": "dd6375458a75fe712c7acf1de1b5c8b4726015b4ed270e04a4c44d52368231bf"
+    },
+    "audio/sfx/book3_sfx_005.wav": {
+      "bytes": 6476,
+      "path": "audio/sfx/book3_sfx_005.wav",
+      "sha256": "87ed9950feac34a34bd45ca8aec44fb535cd32f9273c3b5ad4ec5ebaefe0bb97"
+    },
+    "audio/sfx/book3_sfx_006.wav": {
+      "bytes": 6724,
+      "path": "audio/sfx/book3_sfx_006.wav",
+      "sha256": "3326b5fde73c1fbcff2e14d83fe3ff584c3d6db4db05d1af68ed4d8b566626e1"
+    },
+    "audio/sfx/book3_sfx_007.wav": {
+      "bytes": 2355,
+      "path": "audio/sfx/book3_sfx_007.wav",
+      "sha256": "f63403852f1dbbfde76155dbc73dd47e227946b5ae4d12869ebeee012b5412f7"
+    },
+    "audio/sfx/book3_sfx_008.wav": {
+      "bytes": 1739,
+      "path": "audio/sfx/book3_sfx_008.wav",
+      "sha256": "c87f38bea0497d93e4099c12ca62abe6d5b4a0a87d5cb49312f147c69908a06b"
+    },
+    "audio/sfx/book3_sfx_009.wav": {
+      "bytes": 7543,
+      "path": "audio/sfx/book3_sfx_009.wav",
+      "sha256": "e0a17d9bd453540bc51f5209ebb4a3bed9edafce39f1cda9ceebb0c2533268f0"
+    },
+    "audio/sfx/book3_sfx_010.wav": {
+      "bytes": 9078,
+      "path": "audio/sfx/book3_sfx_010.wav",
+      "sha256": "fc36acc31dc1b8485c8bf7e1acfff30fbcda9d7371f14c33c55101e2bdbe3ed2"
+    },
+    "audio/sfx/book3_sfx_011.wav": {
+      "bytes": 26658,
+      "path": "audio/sfx/book3_sfx_011.wav",
+      "sha256": "909526d7de9e10b04675a6589efb3ecf8ca3a9d33307f0f694cf18c44c5f4e8b"
+    },
+    "audio/sfx/book3_sfx_012.wav": {
+      "bytes": 1946,
+      "path": "audio/sfx/book3_sfx_012.wav",
+      "sha256": "803a0b8e3856d5da7bab0c061b627ae73a40d935c71858e890bf0bba46ab9994"
+    },
+    "audio/sfx/book3_sfx_013.wav": {
+      "bytes": 2071,
+      "path": "audio/sfx/book3_sfx_013.wav",
+      "sha256": "7c119c5fa3cb2b9712b2ce5c9a2cdea1f72e0013b86ae8a071467e3b2d08b788"
+    },
+    "audio/sfx/book3_sfx_014.wav": {
+      "bytes": 2129,
+      "path": "audio/sfx/book3_sfx_014.wav",
+      "sha256": "c2a05521a77c55e634f0c128c16e1efc2bd303c1c065b8b25fd391f1217f5ce1"
+    },
+    "audio/sfx/book3_sfx_015.wav": {
+      "bytes": 24338,
+      "path": "audio/sfx/book3_sfx_015.wav",
+      "sha256": "31ad77fe4265e62950a07aea7ac631b69b3b35960229f2da3d7824fc5aef7869"
+    },
+    "audio/sfx/book3_sfx_016.wav": {
+      "bytes": 1013,
+      "path": "audio/sfx/book3_sfx_016.wav",
+      "sha256": "d491adcfc2473a7dcf675093659d79d1c8cd33237d0a97eadaa0f6be488ec2a7"
+    },
+    "audio/sfx/book3_sfx_017.wav": {
+      "bytes": 29346,
+      "path": "audio/sfx/book3_sfx_017.wav",
+      "sha256": "c6f996c313940afe79832e8b24ebb325d488dc6ff637ef01d4f70e58fda9b261"
+    },
+    "audio/sfx/book3_sfx_018.wav": {
+      "bytes": 28099,
+      "path": "audio/sfx/book3_sfx_018.wav",
+      "sha256": "db58109a741f5da5e262d2a54a89712ecde5f699c465f3ea3e030e08ad4df6d4"
+    },
+    "audio/sfx/book3_sfx_019.wav": {
+      "bytes": 33550,
+      "path": "audio/sfx/book3_sfx_019.wav",
+      "sha256": "d01d6df7aa39530f56e1d7c4fb1c5633c20109d212c0cc37553b2c06668d7940"
+    },
+    "audio/sfx/book3_sfx_020.wav": {
+      "bytes": 37769,
+      "path": "audio/sfx/book3_sfx_020.wav",
+      "sha256": "d9f31475d06eec50c01c6edb9d742295ba1db5ca9c4c86457b058ced4a05bcf1"
+    },
+    "audio/sfx/book3_sfx_021.wav": {
+      "bytes": 28746,
+      "path": "audio/sfx/book3_sfx_021.wav",
+      "sha256": "0a4c473f4b387b13ab3e938ceca8c3f3f78256561d525fd33d269c9b26bb6ff0"
+    },
+    "audio/sfx/book3_sfx_022.wav": {
+      "bytes": 21515,
+      "path": "audio/sfx/book3_sfx_022.wav",
+      "sha256": "0d0b438b052c987d3597fbb681dc0d743c33a59bd3eb976cefd146731b98506f"
+    },
+    "audio/sfx/book3_sfx_023.wav": {
+      "bytes": 23996,
+      "path": "audio/sfx/book3_sfx_023.wav",
+      "sha256": "304535a1c45091d34edc9ba3474a4031794e9c57c698d2e0a78531d5345abe87"
+    },
+    "audio/sfx/book3_sfx_024.wav": {
+      "bytes": 32750,
+      "path": "audio/sfx/book3_sfx_024.wav",
+      "sha256": "7029cf26de13201cfddaa99bb21d017bd1f3d53ac0c0208610df766554eef324"
+    },
+    "audio/sfx/book3_sfx_025.wav": {
+      "bytes": 5351,
+      "path": "audio/sfx/book3_sfx_025.wav",
+      "sha256": "2c3f6b8737896949b04f58b987e9e02f70e7a2124c61c48274946e04c572df43"
+    },
+    "audio/sfx/book3_sfx_026.wav": {
+      "bytes": 24298,
+      "path": "audio/sfx/book3_sfx_026.wav",
+      "sha256": "4a6553567d67b8adfa903aa3192949d5336c7a99137e66936f1952a3f83d64fe"
+    },
+    "audio/sfx/book3_sfx_027.wav": {
+      "bytes": 31758,
+      "path": "audio/sfx/book3_sfx_027.wav",
+      "sha256": "0017f3b73795c1fe97958e5d7c5dbce25caef0ecbfdf03e389156ea36463f9d7"
+    },
+    "audio/sfx/book3_sfx_028.wav": {
+      "bytes": 30108,
+      "path": "audio/sfx/book3_sfx_028.wav",
+      "sha256": "2b73e623a0b7aceb987447851aa2a7d65edeb8853927c3fc804e7f881b17c0a1"
+    },
+    "audio/sfx/book3_sfx_029.wav": {
+      "bytes": 31962,
+      "path": "audio/sfx/book3_sfx_029.wav",
+      "sha256": "d5b4840e8326747ad617afc3b9cd9f6e6de38a5c0872c0bbd7685b998a9bcea1"
+    },
+    "audio/sfx/book3_sfx_030.wav": {
+      "bytes": 35351,
+      "path": "audio/sfx/book3_sfx_030.wav",
+      "sha256": "59f6ca972fc5b7ee12bc0c1ef829078c3b0d0b60b6d9ca45d8708563c31d64d9"
+    },
+    "audio/sfx/book3_sfx_031.wav": {
+      "bytes": 33671,
+      "path": "audio/sfx/book3_sfx_031.wav",
+      "sha256": "25ff987af7c9812f2f4190cab78ac8049f8b26f68a5a2b98b9620526412aeb9c"
+    },
+    "audio/sfx/book3_sfx_032.wav": {
+      "bytes": 39708,
+      "path": "audio/sfx/book3_sfx_032.wav",
+      "sha256": "e5216097b5b5795636cf0661239f1bf23a6cfb90b1b5a433e15c8641d2ae6d2f"
+    },
+    "audio/sfx/book3_sfx_033.wav": {
+      "bytes": 3681,
+      "path": "audio/sfx/book3_sfx_033.wav",
+      "sha256": "343c631564efef763e06d3b1634054b07d4d5e39f1ab3315bc4b467a7921d516"
+    },
+    "audio/sfx/book3_sfx_034.wav": {
+      "bytes": 2109,
+      "path": "audio/sfx/book3_sfx_034.wav",
+      "sha256": "2edb1745ef21b7732adffebf53cae46d4c0dd2cefb3e7eb1b9c1798206f87175"
+    },
+    "audio/sfx/book3_sfx_035.wav": {
+      "bytes": 13087,
+      "path": "audio/sfx/book3_sfx_035.wav",
+      "sha256": "2df3f788db53abd688d89fab6ce7a8933719b9bf981d229aaefffbcde07e6e5b"
+    },
+    "audio/sfx/book3_sfx_036.wav": {
+      "bytes": 3679,
+      "path": "audio/sfx/book3_sfx_036.wav",
+      "sha256": "2609757b27ca2851f8165ee996dbbe8aaae918bf0e7f61d80a8d28750fee9e83"
+    },
+    "audio/sfx/book3_sfx_037.wav": {
+      "bytes": 5584,
+      "path": "audio/sfx/book3_sfx_037.wav",
+      "sha256": "d435bca36014b1c49d291a3cb8b1a1dc621b3dc4b0289c89e87bac4e02e23130"
+    },
+    "audio/sfx/book3_sfx_038.wav": {
+      "bytes": 3201,
+      "path": "audio/sfx/book3_sfx_038.wav",
+      "sha256": "504a501db8fc6096253d9cf10323f09f0f0bdd713e7cb2f72ea82f75604da93a"
+    },
+    "audio/sfx/book3_sfx_039.wav": {
+      "bytes": 2419,
+      "path": "audio/sfx/book3_sfx_039.wav",
+      "sha256": "be4837d9c38a49c53f498fc69b1af5bc0f0633500d9da1167f9204b28a63e692"
+    },
+    "audio/sfx/book3_sfx_040.wav": {
+      "bytes": 4604,
+      "path": "audio/sfx/book3_sfx_040.wav",
+      "sha256": "bf070e0177dcaf531f3d1202525c0907b09d5c2a39a01ce158968fc77c36ee34"
+    },
+    "audio/sfx/book3_sfx_041.wav": {
+      "bytes": 12070,
+      "path": "audio/sfx/book3_sfx_041.wav",
+      "sha256": "d2a080dc790893ddd9d3034aaffaa2b7d07f692559ff76b349c8885c74592d98"
+    },
+    "audio/sfx/book3_sfx_042.wav": {
+      "bytes": 10655,
+      "path": "audio/sfx/book3_sfx_042.wav",
+      "sha256": "2641eadb04798c3973310d7f6badd74535d6ebfbdf76996fdec61efd882ea56b"
+    },
+    "audio/sfx/book3_sfx_043.wav": {
+      "bytes": 16717,
+      "path": "audio/sfx/book3_sfx_043.wav",
+      "sha256": "c89403ae0c408d9e3d50aa8e489677539859cc9dd2f66e61bc0bd36eb6ce6daa"
+    },
+    "audio/sfx/book3_sfx_044.wav": {
+      "bytes": 35179,
+      "path": "audio/sfx/book3_sfx_044.wav",
+      "sha256": "4117a1a28caf4ff62f16e93b7f1d375f3960ecc24d19b162e87d25423c9ed7f9"
+    },
+    "audio/sfx/book3_sfx_045.wav": {
+      "bytes": 23180,
+      "path": "audio/sfx/book3_sfx_045.wav",
+      "sha256": "42e49b9e7b39769021d93f36fdb5bebefce31e72bb939cdc5027777400f7c901"
+    },
+    "audio/sfx/book3_sfx_046.wav": {
+      "bytes": 3623,
+      "path": "audio/sfx/book3_sfx_046.wav",
+      "sha256": "20f1c9929bb4712512a08a6994aa2f61b2a6e02332188b4aad4404dff61196a0"
+    },
+    "audio/sfx/book3_sfx_047.wav": {
+      "bytes": 12989,
+      "path": "audio/sfx/book3_sfx_047.wav",
+      "sha256": "450e7e9cfff08b165b446a970457ad8689ec3c2663cdbf35368a1fb88b6ea5dc"
+    },
+    "audio/sfx/book3_sfx_048.wav": {
+      "bytes": 2387,
+      "path": "audio/sfx/book3_sfx_048.wav",
+      "sha256": "c1c963618c7601798dc923a94d25baa580135f21441e10f34de2dfc49c4142d0"
+    },
+    "audio/sfx/book3_sfx_049.wav": {
+      "bytes": 49705,
+      "path": "audio/sfx/book3_sfx_049.wav",
+      "sha256": "ab3e5f1d7247c8251605e2b5ea5a675f398e8ef89acc55c7e7ef8194c590479e"
+    },
+    "audio/sfx/book3_sfx_050.wav": {
+      "bytes": 28226,
+      "path": "audio/sfx/book3_sfx_050.wav",
+      "sha256": "5c230a7b80b29507dfa6102b39cd9e55b1d78b42edf71f3f36747b7de7d5c5f0"
+    },
+    "audio/sfx/book3_sfx_051.wav": {
+      "bytes": 34395,
+      "path": "audio/sfx/book3_sfx_051.wav",
+      "sha256": "1b4bb6736d6a92b76f4df124d4716589aa964173e13baf3c11870389be4e957a"
+    },
+    "audio/sfx/book3_sfx_052.wav": {
+      "bytes": 38436,
+      "path": "audio/sfx/book3_sfx_052.wav",
+      "sha256": "eaaa2a84005cb111fa653fd15c4b5e2aaf49ba6125ea443d01251009bd3b19e4"
+    },
+    "audio/sfx/book3_sfx_053.wav": {
+      "bytes": 32823,
+      "path": "audio/sfx/book3_sfx_053.wav",
+      "sha256": "bd427bdcd6602cf923ee41031e2c9bf53d661c3e5286bb5abc59e7ecc1d76e4a"
+    },
+    "audio/sfx/book3_sfx_054.wav": {
+      "bytes": 31134,
+      "path": "audio/sfx/book3_sfx_054.wav",
+      "sha256": "dce2c891e0c981b21dc9d4f5b33eec7f1b4ab4f50574770212d5ca7d2cc6e129"
+    },
+    "audio/sfx/book3_sfx_055.wav": {
+      "bytes": 48515,
+      "path": "audio/sfx/book3_sfx_055.wav",
+      "sha256": "5e9e1626d9ba897703615ad4944320cd4f5f42084c1ac1a6ad1df5738bf582e2"
+    },
+    "audio/sfx/book3_sfx_056.wav": {
+      "bytes": 51216,
+      "path": "audio/sfx/book3_sfx_056.wav",
+      "sha256": "dc27ea91d80a3a202d0c50d15ea74e55a9f837020f2545c7829a17429f09ebc5"
+    },
+    "audio/sfx/book3_sfx_057.wav": {
+      "bytes": 32781,
+      "path": "audio/sfx/book3_sfx_057.wav",
+      "sha256": "2755f7ad6ff232da7ee6f3023dd24b83209022fb2672aa01a8c34ef75961b1c3"
+    },
+    "audio/sfx/book3_sfx_058.wav": {
+      "bytes": 27055,
+      "path": "audio/sfx/book3_sfx_058.wav",
+      "sha256": "09271daf5002802a6d54a35f1134e796f69bfc7bcf9bdef15a166f9bf9ab3d57"
+    },
+    "audio/sfx/book3_sfx_059.wav": {
+      "bytes": 36338,
+      "path": "audio/sfx/book3_sfx_059.wav",
+      "sha256": "6cdecd7e6ba83b9a33db374c76e3d37d7a1e76035096d4bc429490c59af223c9"
+    },
+    "audio/sfx/book3_sfx_060.wav": {
+      "bytes": 39701,
+      "path": "audio/sfx/book3_sfx_060.wav",
+      "sha256": "a124619460b28055a696e2828bd6e139e2e8bcf41fbd7203e2b1c41621ddf5e8"
+    },
+    "audio/sfx/book3_sfx_061.wav": {
+      "bytes": 14489,
+      "path": "audio/sfx/book3_sfx_061.wav",
+      "sha256": "d309d9febd1600a5483921d0223d34a0dc2aebe364aaa43d4dc1d50ed3b50c1d"
+    },
+    "audio/sfx/book3_sfx_062.wav": {
+      "bytes": 43131,
+      "path": "audio/sfx/book3_sfx_062.wav",
+      "sha256": "8c70c53864418270e81bf5e27dcc81de94fb18ff4fec49b1c31f86b92e491b00"
+    },
+    "audio/sfx/book3_sfx_063.wav": {
+      "bytes": 32823,
+      "path": "audio/sfx/book3_sfx_063.wav",
+      "sha256": "3f585ea8701dfeb541a1d85a396311dc45dc25140367d6d68a7af011b835b2b5"
+    },
+    "audio/sfx/book3_sfx_064.wav": {
+      "bytes": 27903,
+      "path": "audio/sfx/book3_sfx_064.wav",
+      "sha256": "a1700989398bbece86a1622fecb612d0f9d81020382805c33481e47745717311"
+    },
+    "audio/sfx/book3_sfx_065.wav": {
+      "bytes": 28271,
+      "path": "audio/sfx/book3_sfx_065.wav",
+      "sha256": "9a1a92e4da330eeecd9256bb5909ba7c52705668c50081e7eb87ade732101c62"
+    },
+    "audio/sfx/book3_sfx_066.wav": {
+      "bytes": 35443,
+      "path": "audio/sfx/book3_sfx_066.wav",
+      "sha256": "34fe0e0e6dc580ed9ca4425be15c23f684ce837bd0a1c19d0efb9f05f1fb3b4b"
+    },
+    "audio/sfx/book3_sfx_067.wav": {
+      "bytes": 36672,
+      "path": "audio/sfx/book3_sfx_067.wav",
+      "sha256": "30c6af45f4aec4487f0f3a304cf11bea5a851013c7ccf0e4bc7d5ccc269801e1"
+    },
+    "audio/sfx/book3_sfx_068.wav": {
+      "bytes": 36591,
+      "path": "audio/sfx/book3_sfx_068.wav",
+      "sha256": "ada11b5dcbdf763f345a96a1bb2fed944707f5db85a079865f1c78d060e5d7c1"
+    },
+    "audio/sfx/book3_sfx_069.wav": {
+      "bytes": 48839,
+      "path": "audio/sfx/book3_sfx_069.wav",
+      "sha256": "7dc55bb31ec2db142fcd44524860148d19de29945046cde4d3b28463d4702a32"
+    },
+    "audio/sfx/book3_sfx_070.wav": {
+      "bytes": 29708,
+      "path": "audio/sfx/book3_sfx_070.wav",
+      "sha256": "d68e60df01d82ddc5babcdb08748312798c4d6471cb27c502ee6609fa8a35fb1"
+    },
+    "audio/sfx/book3_sfx_071.wav": {
+      "bytes": 34237,
+      "path": "audio/sfx/book3_sfx_071.wav",
+      "sha256": "f084f002a2d08c7ad6593303e36470a844e2dfb01e34cd28967581bea3acc0c0"
+    },
+    "audio/sfx/book3_sfx_072.wav": {
+      "bytes": 19131,
+      "path": "audio/sfx/book3_sfx_072.wav",
+      "sha256": "3b732374bd7559e4c76e886868f933c07669d237c3be3a1d9cfef58fc3cd3ece"
+    },
+    "audio/sfx/book3_sfx_073.wav": {
+      "bytes": 34507,
+      "path": "audio/sfx/book3_sfx_073.wav",
+      "sha256": "ae2eacbf677b77e1e51ceb0fc4758448470380ff4f7ab77b65b68e9568b09287"
+    },
+    "audio/sfx/book3_sfx_074.wav": {
+      "bytes": 23229,
+      "path": "audio/sfx/book3_sfx_074.wav",
+      "sha256": "2b7bc69888bcd0ae522bde9f152ac61631449965796c122c15acd39a5e8dc2af"
+    },
+    "audio/sfx/book3_sfx_075.wav": {
+      "bytes": 14437,
+      "path": "audio/sfx/book3_sfx_075.wav",
+      "sha256": "46f066d1ff993a80d4cf78a0dfee204b62d592a34358c61be2708b237f7ea357"
+    },
+    "audio/sfx/book3_sfx_076.wav": {
+      "bytes": 6010,
+      "path": "audio/sfx/book3_sfx_076.wav",
+      "sha256": "4a4f59a243b15a08116b218b096e4e6a81f4ad670d1e73f777623f173bc8e895"
+    },
+    "audio/sfx/book3_sfx_077.wav": {
+      "bytes": 12801,
+      "path": "audio/sfx/book3_sfx_077.wav",
+      "sha256": "227762638a9d83c3bc7309bf80edd3782a7ce4fc20a8506f942294db4cb00c66"
+    },
+    "audio/sfx/book3_sfx_078.wav": {
+      "bytes": 5130,
+      "path": "audio/sfx/book3_sfx_078.wav",
+      "sha256": "f4d66b7cb57cca24ccacfa8439ee57698d0d0ca7a77197b39d25bcc3f970d32c"
+    },
+    "audio/sfx/book3_sfx_079.wav": {
+      "bytes": 6248,
+      "path": "audio/sfx/book3_sfx_079.wav",
+      "sha256": "d21d9586933ad6bfaea6ae1d8035cf0038c8c4eb12dd31bd977c221faa70edc5"
+    },
+    "audio/sfx/book3_sfx_080.wav": {
+      "bytes": 5215,
+      "path": "audio/sfx/book3_sfx_080.wav",
+      "sha256": "35489da6810e3df4ee2bb6b584f51cdaaf544532eaac5b91e3f3bdbd4b1f0a21"
+    },
+    "audio/sfx/book3_sfx_081.wav": {
+      "bytes": 15979,
+      "path": "audio/sfx/book3_sfx_081.wav",
+      "sha256": "9605d1aa6513418495ebf0e689ac87aa3befd035ad0a97ae3451d7a8cf5cffc0"
+    },
+    "audio/sfx/book3_sfx_082.wav": {
+      "bytes": 49379,
+      "path": "audio/sfx/book3_sfx_082.wav",
+      "sha256": "6d8010e7e2e7cde983274f667b1cf8da65023aa5953e6bff7c6863e6e03df791"
+    },
+    "audio/sfx/book3_sfx_083.wav": {
+      "bytes": 42980,
+      "path": "audio/sfx/book3_sfx_083.wav",
+      "sha256": "0a593e56f46c0066fd484c51a4c1ec5030ebb5d80b877ccc62a52f68d861198f"
+    },
+    "audio/sfx/book3_sfx_084.wav": {
+      "bytes": 15637,
+      "path": "audio/sfx/book3_sfx_084.wav",
+      "sha256": "5368db50a37d132885556587f87bc80fb84ec03414b1c9e07dd3ad9f43a59175"
+    },
+    "audio/sfx/book3_sfx_085.wav": {
+      "bytes": 17370,
+      "path": "audio/sfx/book3_sfx_085.wav",
+      "sha256": "ad85adff4e88f276392cf64761fe7537eacb440a4495aeff08d43524188ab379"
+    },
+    "audio/sfx/book3_sfx_086.wav": {
+      "bytes": 8327,
+      "path": "audio/sfx/book3_sfx_086.wav",
+      "sha256": "ee7a99ebc2bfb5cd09a3ff1dc3f9254c363309041009f5bb080557e7ebdbc1d6"
+    },
+    "audio/sfx/book3_sfx_087.wav": {
+      "bytes": 15261,
+      "path": "audio/sfx/book3_sfx_087.wav",
+      "sha256": "c09a22312b5ada3ecd6ba6fe7cb45deafa4331aa10b2444e2d55967bb9d027fc"
+    },
+    "audio/sfx/book3_sfx_088.wav": {
+      "bytes": 14571,
+      "path": "audio/sfx/book3_sfx_088.wav",
+      "sha256": "39aba6261e9ee4a45d14fa9493e103135238771a1d22249ab4f6bd034b4af397"
+    },
+    "audio/sfx/book3_sfx_089.wav": {
+      "bytes": 5501,
+      "path": "audio/sfx/book3_sfx_089.wav",
+      "sha256": "6bbb2752a6894df382750a36d9c37cd54f6b7854220c2003b223b65b42658f1d"
+    },
+    "audio/sfx/book3_sfx_090.wav": {
+      "bytes": 14279,
+      "path": "audio/sfx/book3_sfx_090.wav",
+      "sha256": "3574d6f330b6f6f107d303ada7312ec24641ef0d8b5ae14ceb1c3e34aac918c2"
+    },
+    "audio/sfx/book3_sfx_091.wav": {
+      "bytes": 9910,
+      "path": "audio/sfx/book3_sfx_091.wav",
+      "sha256": "a270f5b769e524e85e67490e4d79573247c00d52a0f6c0bcc74a033675f2ece0"
+    },
+    "audio/sfx/book3_sfx_092.wav": {
+      "bytes": 19155,
+      "path": "audio/sfx/book3_sfx_092.wav",
+      "sha256": "36752c6298763c44e06ee2c2fa3a099a48a7c7ab6c0ff33ccf6138ab99dfc187"
+    },
+    "audio/sfx/book3_sfx_093.wav": {
+      "bytes": 47569,
+      "path": "audio/sfx/book3_sfx_093.wav",
+      "sha256": "a895a4ba2ae0252a1fb6e361e66aa1f19f1a7ab86f9a0827b5040ee6e40c6128"
+    },
+    "audio/sfx/book3_sfx_094.wav": {
+      "bytes": 21936,
+      "path": "audio/sfx/book3_sfx_094.wav",
+      "sha256": "2a46655fd9d420f9485415f2748f786a5bbb96be5ac7b51ff1c0a1d669fbd6be"
+    },
+    "audio/sfx/book3_sfx_095.wav": {
+      "bytes": 3520,
+      "path": "audio/sfx/book3_sfx_095.wav",
+      "sha256": "acfb309b954f238833f3379e09301c5d21776d8e086d2e46be44e7d6503c3ddd"
+    },
+    "audio/sfx/book3_sfx_096.wav": {
+      "bytes": 12050,
+      "path": "audio/sfx/book3_sfx_096.wav",
+      "sha256": "dd2c23404268c4ef8442e2eea571557152b284226a71b5935a1817caaeb8f040"
+    },
+    "audio/sfx/book3_sfx_097.wav": {
+      "bytes": 3931,
+      "path": "audio/sfx/book3_sfx_097.wav",
+      "sha256": "e97375b5b80ee10f173998dc6c5e47bac0e0ace72f579ba809d4e61d935a0ff4"
+    },
+    "audio/sfx/book3_sfx_098.wav": {
+      "bytes": 21678,
+      "path": "audio/sfx/book3_sfx_098.wav",
+      "sha256": "f7c2e54b31c075b39df5881b81626f63aa9ea94e24787ce61a8e00ac25464468"
+    },
+    "audio/sfx/book3_sfx_099.wav": {
+      "bytes": 22219,
+      "path": "audio/sfx/book3_sfx_099.wav",
+      "sha256": "5c6dcf06f9df6908b7e9db3479afba1e4af8b73b8ad0ee0da596b387aaea7afe"
+    },
+    "audio/sfx/book3_sfx_100.wav": {
+      "bytes": 19555,
+      "path": "audio/sfx/book3_sfx_100.wav",
+      "sha256": "003afe13f621a85e5da87cd9add0b4e9ff0e94db5d4b1d492565ec4e2cf8fa9f"
+    },
+    "audio/sfx/book3_sfx_101.wav": {
+      "bytes": 22817,
+      "path": "audio/sfx/book3_sfx_101.wav",
+      "sha256": "498b42640dedc76172da809fdf2f6a6da720376d17c1d3a7fd138268e52a28da"
+    },
+    "audio/sfx/book3_sfx_102.wav": {
+      "bytes": 6759,
+      "path": "audio/sfx/book3_sfx_102.wav",
+      "sha256": "ad79744a8d92917cff5d03e4844f643463ca14596069b6ad83e9db2b3bd6a6d7"
+    },
+    "audio/sfx/book3_sfx_103.wav": {
+      "bytes": 8056,
+      "path": "audio/sfx/book3_sfx_103.wav",
+      "sha256": "3affcbe8e69836d2bfaeb43350792ff3d538e36c6fbd396aedc280a81006d407"
+    },
+    "audio/sfx/book3_sfx_104.wav": {
+      "bytes": 23999,
+      "path": "audio/sfx/book3_sfx_104.wav",
+      "sha256": "2da9d19c7d7c113f3191ec2c132bbe329ca58938e8955a5cf5881ebd5cc655c6"
+    },
+    "audio/sfx/book3_sfx_105.wav": {
+      "bytes": 37226,
+      "path": "audio/sfx/book3_sfx_105.wav",
+      "sha256": "ac16e4c3ef5c0bfd130b09e5fa60ddb96c679dde5df7cfa456737039e11c8387"
+    },
+    "audio/sfx/book3_sfx_106.wav": {
+      "bytes": 8966,
+      "path": "audio/sfx/book3_sfx_106.wav",
+      "sha256": "353d06d0e17652e79d23d946685af2685b2b0f7eaa3f81f13ece919170265394"
+    },
+    "audio/sfx/book3_sfx_107.wav": {
+      "bytes": 49974,
+      "path": "audio/sfx/book3_sfx_107.wav",
+      "sha256": "101701c666cdce13884e17f367d732f1f24cf6b61fed61cba184e16855b4ba6f"
+    },
+    "audio/sfx/book3_sfx_108.wav": {
+      "bytes": 5704,
+      "path": "audio/sfx/book3_sfx_108.wav",
+      "sha256": "9bb8fbeff710ef684a669aa2c7be6708c7ec6196726fecd23d97d0509c86de98"
+    },
+    "audio/sfx/book3_sfx_109.wav": {
+      "bytes": 4360,
+      "path": "audio/sfx/book3_sfx_109.wav",
+      "sha256": "0c76774fba06ca769c971c46f3c1c88baee312f528d4256d1bb52a44ee7573fa"
+    },
+    "audio/sfx/book3_sfx_110.wav": {
+      "bytes": 22233,
+      "path": "audio/sfx/book3_sfx_110.wav",
+      "sha256": "73706e92895de1154880da679f433caf0246a6bf0131e1ba7b558240f796693c"
+    },
+    "audio/sfx/book3_sfx_111.wav": {
+      "bytes": 10815,
+      "path": "audio/sfx/book3_sfx_111.wav",
+      "sha256": "4fe6eb98453a65ecdcecb4aed4e8635bbce8f821dda8ce10562984e0735d5b8d"
+    },
+    "audio/sfx/book3_sfx_112.wav": {
+      "bytes": 10017,
+      "path": "audio/sfx/book3_sfx_112.wav",
+      "sha256": "f39164fd71f4fd4bddd578abf530b12ddc7207dc5ca5085048b52ad48d5e6bed"
+    },
+    "audio/sfx/book3_sfx_113.wav": {
+      "bytes": 14395,
+      "path": "audio/sfx/book3_sfx_113.wav",
+      "sha256": "83fbe7c3025e0b0b1b93731b96e85a829fc95ef760d95d1746db74dcbe3e0537"
+    },
+    "audio/sfx/book3_sfx_114.wav": {
+      "bytes": 25459,
+      "path": "audio/sfx/book3_sfx_114.wav",
+      "sha256": "395191d4acb448934962642b086221c91fc5bc7c7cab2640f50bdd6a3b54c2fb"
+    },
+    "audio/sfx/book3_sfx_115.wav": {
+      "bytes": 13074,
+      "path": "audio/sfx/book3_sfx_115.wav",
+      "sha256": "3178043a82ec0594cc08b2aa86fa901060359a593d813676e80179cb6cbdf6c6"
+    },
+    "audio/sfx/book3_sfx_116.wav": {
+      "bytes": 49977,
+      "path": "audio/sfx/book3_sfx_116.wav",
+      "sha256": "f24cf9fdc998b29a17965f9ce301242f5feb0056a560eed03cbf43e9f8782d89"
+    },
+    "audio/sfx/book3_sfx_117.wav": {
+      "bytes": 49919,
+      "path": "audio/sfx/book3_sfx_117.wav",
+      "sha256": "26ee055de6792ba7774369521d99ceca42e19444ce4d282f4c227d5e885ee4a2"
+    },
+    "audio/sfx/book3_sfx_118.wav": {
+      "bytes": 33073,
+      "path": "audio/sfx/book3_sfx_118.wav",
+      "sha256": "7bf44f6d136f68cb7a0c4a883012540df1219023424432a929bf0ab37f172140"
+    },
+    "audio/sfx/book3_sfx_119.wav": {
+      "bytes": 27427,
+      "path": "audio/sfx/book3_sfx_119.wav",
+      "sha256": "fb5a74134861fbde571abe03d063e497f317e78f0a2eaaea1376537604d32513"
+    },
+    "audio/sfx/book3_sfx_120.wav": {
+      "bytes": 31106,
+      "path": "audio/sfx/book3_sfx_120.wav",
+      "sha256": "d465bbc13676a926e01942216a19f0143ca8b84bff05c059546a4cb08c8cd916"
+    },
+    "audio/sfx/book3_sfx_121.wav": {
+      "bytes": 44118,
+      "path": "audio/sfx/book3_sfx_121.wav",
+      "sha256": "6c8781b5ca7456576126a5b16a58e7dcad448bb6b78043b45a2a539bf5e6ecc1"
+    },
+    "audio/sfx/book3_sfx_122.wav": {
+      "bytes": 3775,
+      "path": "audio/sfx/book3_sfx_122.wav",
+      "sha256": "4cce786feb28104cbf62efcc886276caff7a5aaf9eab913a9b165d5bf60faa48"
+    },
+    "audio/sfx/book3_sfx_123.wav": {
+      "bytes": 28610,
+      "path": "audio/sfx/book3_sfx_123.wav",
+      "sha256": "e94dbb48bfc3e8d4ce3f06f15d37211358b93c5dffae26d852b7a487fc55fdf8"
+    },
+    "audio/sfx/book3_sfx_124.wav": {
+      "bytes": 4009,
+      "path": "audio/sfx/book3_sfx_124.wav",
+      "sha256": "5ce032b28cb5c11c25be57f9d323bfd70f0d73051a6ff513b521b3bf7af236ee"
+    },
+    "audio/sfx/book3_sfx_125.wav": {
+      "bytes": 42546,
+      "path": "audio/sfx/book3_sfx_125.wav",
+      "sha256": "d5841ceb23118532859f53bcb501ec3029d2ba6505fb5bb46b520f74902e2e3d"
+    },
+    "audio/sfx/book3_sfx_126.wav": {
+      "bytes": 14461,
+      "path": "audio/sfx/book3_sfx_126.wav",
+      "sha256": "a536a12076396a446128296504dfdaaad4f23471ac5a8c58799b36b8300d56fa"
+    },
+    "audio/sfx/book3_sfx_127.wav": {
+      "bytes": 11626,
+      "path": "audio/sfx/book3_sfx_127.wav",
+      "sha256": "84f8f5b33512f40a5a1ca37d4d6293944c641125b819bc9660ea3cb209173dec"
+    },
+    "audio/sfx/book3_sfx_128.wav": {
+      "bytes": 20523,
+      "path": "audio/sfx/book3_sfx_128.wav",
+      "sha256": "b9fe2a1949810dc2ec9c639a442d22c5329453558f2381347a88041776368d58"
+    },
+    "audio/sfx/book3_sfx_129.wav": {
+      "bytes": 39803,
+      "path": "audio/sfx/book3_sfx_129.wav",
+      "sha256": "95d91fb05a2770450487d9ea47a2c91cd3ea47b83127184d2ccddfb27d35de5e"
+    },
+    "audio/sfx/book3_sfx_130.wav": {
+      "bytes": 49583,
+      "path": "audio/sfx/book3_sfx_130.wav",
+      "sha256": "cfc6257225c7ac3537d2d247617f93db20a5e77dd54865a7b959312b057220bb"
+    },
+    "audio/sfx/book3_sfx_131.wav": {
+      "bytes": 23348,
+      "path": "audio/sfx/book3_sfx_131.wav",
+      "sha256": "be8c66b3bb7dcdd905d1a971ee78ede9c648b8c9ec5d2dd13d8505a722c18272"
+    },
+    "audio/sfx/book3_sfx_132.wav": {
+      "bytes": 49211,
+      "path": "audio/sfx/book3_sfx_132.wav",
+      "sha256": "4aabc22f0249ffa2e5947ab3db165efc01474feb81c23cc39cbd9fe9f16d9974"
+    },
+    "audio/sfx/book3_sfx_133.wav": {
+      "bytes": 47794,
+      "path": "audio/sfx/book3_sfx_133.wav",
+      "sha256": "4d662dbbef40cff8fa208dad195294352f4e2991934ac8691ee04d47b4b830f7"
+    },
+    "audio/sfx/book3_sfx_134.wav": {
+      "bytes": 23618,
+      "path": "audio/sfx/book3_sfx_134.wav",
+      "sha256": "ed4259664e2e2acc3e7b4dbe2eb23e92f0a76fdd871835eaf8091382033b33fa"
+    },
+    "audio/sfx/book3_sfx_135.wav": {
+      "bytes": 39898,
+      "path": "audio/sfx/book3_sfx_135.wav",
+      "sha256": "63e50b9710c4a20348651d0ab3fae3442b6718c437b9c42e07716589a0b2e070"
+    },
+    "audio/sfx/book3_sfx_136.wav": {
+      "bytes": 25539,
+      "path": "audio/sfx/book3_sfx_136.wav",
+      "sha256": "cc97a4f505db4b8f66f2ba034ba46cadf4b98cf83a9ee737349f85e537c7c525"
+    },
+    "audio/sfx/book3_sfx_137.wav": {
+      "bytes": 46134,
+      "path": "audio/sfx/book3_sfx_137.wav",
+      "sha256": "9f04f3b5f218269066ea60c9acd2ae67282336a5fd73d49debf5ae03f2dcc7cb"
+    },
+    "audio/sfx/book3_sfx_138.wav": {
+      "bytes": 42587,
+      "path": "audio/sfx/book3_sfx_138.wav",
+      "sha256": "f08909236d84a915d29a4ee4a1c32cb60cc20ed2a2ef92de9c84f173f51a7f2d"
+    },
+    "audio/sfx/book3_sfx_139.wav": {
+      "bytes": 49574,
+      "path": "audio/sfx/book3_sfx_139.wav",
+      "sha256": "8abfbdc88020d8ed6eaf6c0c1d7841bdad0540d8565f0050592ff5a081638410"
+    },
+    "audio/sfx/book3_sfx_140.wav": {
+      "bytes": 49437,
+      "path": "audio/sfx/book3_sfx_140.wav",
+      "sha256": "472174f512c366b713ddb3fe46210f0754c5ac53a47450e52c35036a233754e2"
+    },
+    "book1/atlases/file00.frames.json": {
+      "bytes": 243437,
+      "count": 1520,
+      "path": "book1/atlases/file00.frames.json",
+      "sha256": "83b8465828de8c4a9bd78856fb86d171eef6f72661f463b2d6ac1119f230de30"
+    },
+    "book1/atlases/file00.png": {
+      "bytes": 570758,
+      "height": 1536,
+      "path": "book1/atlases/file00.png",
+      "sha256": "08ee6c14c4cf08dfa7c73b1e0fdcb033167d5b84e110c365baba9a83f8688a08",
+      "width": 1024
+    },
+    "book1/atlases/file01.frames.json": {
+      "bytes": 234892,
+      "count": 1440,
+      "path": "book1/atlases/file01.frames.json",
+      "sha256": "fe000e1b31f2d468b087885afc914cdbf6f91d3a0c132f7dce13ce63822fa103"
+    },
+    "book1/atlases/file01.png": {
+      "bytes": 415994,
+      "height": 1440,
+      "path": "book1/atlases/file01.png",
+      "sha256": "93885b7a5dc10b5c874f3362be85239f80916528db5396110139049931ee4ae9",
+      "width": 1024
+    },
+    "book1/atlases/file02.frames.json": {
+      "bytes": 136303,
+      "count": 1040,
+      "path": "book1/atlases/file02.frames.json",
+      "sha256": "f85b5893bddaf55ad141e5e6be59ec33a806683e6b356b01c565ddc1e54032f0"
+    },
+    "book1/atlases/file02.png": {
+      "bytes": 522911,
+      "height": 1056,
+      "path": "book1/atlases/file02.png",
+      "sha256": "35d4330a4ab4ac6d22c6c65338b810beada7e11f3ad55fe80ab7045530cc9da1",
+      "width": 1024
+    },
+    "book1/atlases/file03.frames.json": {
+      "bytes": 125644,
+      "count": 960,
+      "path": "book1/atlases/file03.frames.json",
+      "sha256": "16944d5ad71224360dcfce90bd41df2e1426784bf0405027d341286d932900c5"
+    },
+    "book1/atlases/file03.png": {
+      "bytes": 309398,
+      "height": 960,
+      "path": "book1/atlases/file03.png",
+      "sha256": "a5ed1ab13d780cafd8a0f28df23c54b28d1459725192fec796e29c5419ba4764",
+      "width": 1024
+    },
+    "book1/atlases/file04.frames.json": {
+      "bytes": 195567,
+      "count": 1200,
+      "path": "book1/atlases/file04.frames.json",
+      "sha256": "b9d733837519641f8de07bd9cb7d0656c4e800836d18fe6080c0710b2619c3f2"
+    },
+    "book1/atlases/file04.png": {
+      "bytes": 383065,
+      "height": 1216,
+      "path": "book1/atlases/file04.png",
+      "sha256": "359da9713d378f17edd78d52b2d310b2949a2cfaceacb63c28af586874db2309",
+      "width": 1024
+    },
+    "book1/atlases/file05.frames.json": {
+      "bytes": 94200,
+      "count": 720,
+      "path": "book1/atlases/file05.frames.json",
+      "sha256": "1d6eac627272d6271120371e1ad2c46e8630a31631f7391d3603bb0bdaf2fe92"
+    },
+    "book1/atlases/file05.png": {
+      "bytes": 239540,
+      "height": 736,
+      "path": "book1/atlases/file05.png",
+      "sha256": "ad04885a5cfca11cb304efc9062f9801b090fe1487cab91e11cb85fdb79838ab",
+      "width": 1024
+    },
+    "book1/atlases/file06.frames.json": {
+      "bytes": 234892,
+      "count": 1440,
+      "path": "book1/atlases/file06.frames.json",
+      "sha256": "799d6fa1db96b098c3133705381064c2e797d2a1b5b408ef90e23a3c99b80797"
+    },
+    "book1/atlases/file06.png": {
+      "bytes": 423329,
+      "height": 1440,
+      "path": "book1/atlases/file06.png",
+      "sha256": "624624a06a8926ba3663364dea57cfa3e3122ab67efc2081c4d366bf55abfcf8",
+      "width": 1024
+    },
+    "book1/chests.json": {
+      "bytes": 42480,
+      "count": 97,
+      "path": "book1/chests.json",
+      "sha256": "a6203d81c92729636c634577dec845618ef643de29239987ffd69b6eb2dbe98b"
+    },
+    "book1/items.json": {
+      "bytes": 125146,
+      "count": 352,
+      "path": "book1/items.json",
+      "sha256": "d427abab7ae029b49c35cb7ee32780edeb975076b3aef88ae6fc3a6e731834b2"
+    },
+    "book1/look-table.json": {
+      "bytes": 39941,
+      "count": 308,
+      "path": "book1/look-table.json",
+      "sha256": "b2871171b46896f3e44a58c35239a0d4d2a5915c78d348faba43829fe2e36d9f"
+    },
+    "book1/maps/mine.bin": {
+      "bytes": 393216,
+      "path": "book1/maps/mine.bin",
+      "sha256": "f29f9a3469e24e2833f997f891ecf073b4adfda4d2455265e7fbb915cfd9e23a"
+    },
+    "book1/maps/mine.json": {
+      "bytes": 372381,
+      "path": "book1/maps/mine.json",
+      "sha256": "f17611429d5c3cceab8c6ffc5fb58e7bf2a1ef8143bc5142712275f3dab5d09d"
+    },
+    "book1/maps/town.bin": {
+      "bytes": 393216,
+      "path": "book1/maps/town.bin",
+      "sha256": "8caf2b89d994d0ca506291d177815d41f1804bf3dbaf66fdf31ca479fe7dd1ec"
+    },
+    "book1/maps/town.json": {
+      "bytes": 104537,
+      "path": "book1/maps/town.json",
+      "sha256": "28f79e7f4619f712a3144df11efd04258083c9630e158bf2e3f149792840202d"
+    },
+    "book1/maps/world.bin": {
+      "bytes": 393216,
+      "path": "book1/maps/world.bin",
+      "sha256": "b71572589bd99a8b75a2a6046971d8682092c9f77e6e38ce3bde487a85b4891b"
+    },
+    "book1/maps/world.json": {
+      "bytes": 22007,
+      "path": "book1/maps/world.json",
+      "sha256": "892749af65a4fe91dce1e7f1edb7b78b3a3eb6259c1c1e090ead02bb7a2ff98b"
+    },
+    "book1/monsters.json": {
+      "bytes": 4966,
+      "count": 59,
+      "path": "book1/monsters.json",
+      "sha256": "807d4b9d5c767a330dc1c8f9f7abddd7fc1588613acea18b6fa884aceb4a8565"
+    },
+    "book1/palettes.json": {
+      "bytes": 175876,
+      "path": "book1/palettes.json",
+      "sha256": "ee427982bf9e2f8dcd449ff36dbd20d9061ebcc0ab7fd1b2bed7a8bfdfb07644"
+    },
+    "book1/portals.json": {
+      "bytes": 67438,
+      "count": 165,
+      "path": "book1/portals.json",
+      "sha256": "172f0597b0974f730a489290242a35e1347df0cee625df8a063ad1ad5c5e49d8"
+    },
+    "book1/save-template.json": {
+      "bytes": 60730,
+      "path": "book1/save-template.json",
+      "sha256": "5a5309a369d4e73d92be4e2eaef49403ea69e2403f18698ffef206ec0a963a42"
+    },
+    "book1/vendors.json": {
+      "bytes": 8858,
+      "count": 24,
+      "path": "book1/vendors.json",
+      "sha256": "3e022bccda735795ac1235d5d0ab8a71b23ebc7c180f34ddcd1ee2346b285a96"
+    },
+    "book1/vga/custom-vga.frames.json": {
+      "bytes": 4691,
+      "count": 31,
+      "path": "book1/vga/custom-vga.frames.json",
+      "sha256": "89f34ea745253db310c7e2ea7712e4fc7729fcb010d16bc3b689aba0967570b2"
+    },
+    "book1/vga/custom-vga.png": {
+      "bytes": 119645,
+      "height": 256,
+      "path": "book1/vga/custom-vga.png",
+      "sha256": "e77f4c482fef59422b6b22510e4f51885294830ceb2f1db676833e715aa5d1f1",
+      "width": 512
+    },
+    "book1/vga/terrain-vga.frames.json": {
+      "bytes": 1192,
+      "count": 8,
+      "path": "book1/vga/terrain-vga.frames.json",
+      "sha256": "4322231d9e1690ad3fe9b3a9db47f4792cd69bbc46162154d8ee9d48bfba7f3c"
+    },
+    "book1/vga/terrain-vga.png": {
+      "bytes": 45976,
+      "height": 64,
+      "path": "book1/vga/terrain-vga.png",
+      "sha256": "9724c0bf4a17faf4af891442fe9d279bcc9cdd5ca61c5a45732b01d06f7d50fb",
+      "width": 512
+    },
+    "book2/atlases/cat1_walls.frames.json": {
+      "bytes": 16606,
+      "count": 101,
+      "path": "book2/atlases/cat1_walls.frames.json",
+      "sha256": "ca273f0301a2a89147a7a62540b017195598d81c779415fafade116ec73df14c"
+    },
+    "book2/atlases/cat1_walls.png": {
+      "bytes": 1295189,
+      "height": 630,
+      "path": "book2/atlases/cat1_walls.png",
+      "sha256": "a3ff673024b9eae7ddc91a6e1b5afa8d344a5711fd412a3f2fd3d8fbc03e1ec8",
+      "width": 3990
+    },
+    "book2/atlases/cat2_monsters_narrow.frames.json": {
+      "bytes": 35902,
+      "count": 215,
+      "path": "book2/atlases/cat2_monsters_narrow.frames.json",
+      "sha256": "90e767ad17cc297d20a2e1a7cc601a6f80bd4d6ab947e4dce73a7c1e68cb797a"
+    },
+    "book2/atlases/cat2_monsters_narrow.png": {
+      "bytes": 1681083,
+      "height": 1240,
+      "path": "book2/atlases/cat2_monsters_narrow.png",
+      "sha256": "1c097333e6eeb0c52fce99ddce93d9000b5c3c3bb480fe682b4ad57b42cd47da",
+      "width": 4060
+    },
+    "book2/atlases/cat3_monsters_wide.frames.json": {
+      "bytes": 27070,
+      "count": 162,
+      "path": "book2/atlases/cat3_monsters_wide.frames.json",
+      "sha256": "40c9088bd07da536380884924fad70807b644d3a8b503bfb768f4d105883c213"
+    },
+    "book2/atlases/cat3_monsters_wide.png": {
+      "bytes": 1253320,
+      "height": 880,
+      "path": "book2/atlases/cat3_monsters_wide.png",
+      "sha256": "01adb12b1095c21029861e616f7030f50bc342740e176b50e1c2ac411618c262",
+      "width": 3990
+    },
+    "book2/atlases/cat4_floors.frames.json": {
+      "bytes": 2470,
+      "count": 18,
+      "path": "book2/atlases/cat4_floors.frames.json",
+      "sha256": "2854201764fd5fdbf8816ee40601d7b2078e294680ccf5b4d6eed83b0603e913"
+    },
+    "book2/atlases/cat4_floors.png": {
+      "bytes": 339976,
+      "height": 74,
+      "path": "book2/atlases/cat4_floors.png",
+      "sha256": "5e2c1a8338c1d68fd673da705dbd5d9049cda1fb31db4ed5414c6b0cdc7e0bf0",
+      "width": 4032
+    },
+    "book2/atlases/cat5_ceilings.frames.json": {
+      "bytes": 1708,
+      "count": 12,
+      "path": "book2/atlases/cat5_ceilings.frames.json",
+      "sha256": "dde62ca9a37e87b9a6728576ac2c6ccc0cca1ed1374c8f8da3f2618ba3d9f312"
+    },
+    "book2/atlases/cat5_ceilings.png": {
+      "bytes": 162778,
+      "height": 62,
+      "path": "book2/atlases/cat5_ceilings.png",
+      "sha256": "11e47a30af57e4ab209fb01742f0237bf6d4d67651cde99d00001e9aeb01de20",
+      "width": 2688
+    },
+    "book2/atlases/cat6_paperdolls.frames.json": {
+      "bytes": 9229,
+      "count": 55,
+      "path": "book2/atlases/cat6_paperdolls.frames.json",
+      "sha256": "702e3a975a4a6fa84ef753e0986aa6ae585fbe49d6cc5ca2c9b856b0821936d0"
+    },
+    "book2/atlases/cat6_paperdolls.png": {
+      "bytes": 247523,
+      "height": 136,
+      "path": "book2/atlases/cat6_paperdolls.png",
+      "sha256": "947e1113fb695c968e0e5f7edbc10fec4078149fcd97d91f59034a27f62266b7",
+      "width": 3080
+    },
+    "book2/atlases/cat7_portraits.frames.json": {
+      "bytes": 44448,
+      "count": 270,
+      "path": "book2/atlases/cat7_portraits.frames.json",
+      "sha256": "f27e8ddf2c883bef29bb218377a49f2258100df311a47f214431551d8936822b"
+    },
+    "book2/atlases/cat7_portraits.png": {
+      "bytes": 237000,
+      "height": 96,
+      "path": "book2/atlases/cat7_portraits.png",
+      "sha256": "b3d17890e1eb3b6ec5c0702eec5172c0581936b1aa68f8c57856fed6c7daa04f",
+      "width": 4096
+    },
+    "book2/atlases/cat8_icons.frames.json": {
+      "bytes": 81831,
+      "count": 510,
+      "path": "book2/atlases/cat8_icons.frames.json",
+      "sha256": "700cae8312cb41b22ef9c6e1b17e3e3f416d544378dbe3994c2d01e1c5e569bc"
+    },
+    "book2/atlases/cat8_icons.png": {
+      "bytes": 95261,
+      "height": 32,
+      "path": "book2/atlases/cat8_icons.png",
+      "sha256": "a7e1d1c466fa5ffc77e0600c1e8e32b4c903f19f651f82317c60125d04444801",
+      "width": 4096
+    },
+    "book2/atlases/cat9_glyphs.frames.json": {
+      "bytes": 91482,
+      "count": 576,
+      "path": "book2/atlases/cat9_glyphs.frames.json",
+      "sha256": "ed6fe0d5635bd7a448ac373972873800a6038fed1684ce508eae2dfd11fcb6c5"
+    },
+    "book2/atlases/cat9_glyphs.png": {
+      "bytes": 10334,
+      "height": 16,
+      "path": "book2/atlases/cat9_glyphs.png",
+      "sha256": "823e7dbb8a0d09600eb1d9467781ebfa212f27eb9345d62c16b2cf46d3a1190d",
+      "width": 4096
+    },
+    "book2/data/chests.json": {
+      "bytes": 143816,
+      "count": 600,
+      "path": "book2/data/chests.json",
+      "sha256": "c49eaea0de7186557a0f8aa87294246e8e15b9135afe0f72872749490a3c7b90"
+    },
+    "book2/data/convos.json": {
+      "bytes": 498297,
+      "count": 1001,
+      "path": "book2/data/convos.json",
+      "sha256": "5ad72350aee5e6d51f0fffe9b3a053215f442afca97b75a2299c810e84db0d79"
+    },
+    "book2/data/encounters.json": {
+      "bytes": 19409,
+      "count": 2500,
+      "path": "book2/data/encounters.json",
+      "sha256": "152d6e89e893270173ea4e7d5b659607a63778a3b50d2a1305500be50b68d5c8"
+    },
+    "book2/data/enemies.json": {
+      "bytes": 42203,
+      "count": 61,
+      "path": "book2/data/enemies.json",
+      "sha256": "d28f22ef9df2fabe9977378373b6a20dfeb7c9d364666b2ea6da45730359eea5"
+    },
+    "book2/data/items.json": {
+      "bytes": 319918,
+      "count": 744,
+      "path": "book2/data/items.json",
+      "sha256": "6ac70da8472ab9ef7f7e950ca325b9c0f8df6aae964cfde3318258e8e22b7b32"
+    },
+    "book2/data/npcs.json": {
+      "bytes": 58286,
+      "count": 150,
+      "path": "book2/data/npcs.json",
+      "sha256": "5fa7598f686d190ee60bd6c02dbf318f613906ed9f1305dda6e741ae729b26a2"
+    },
+    "book2/data/roster.json": {
+      "bytes": 7519,
+      "count": 10,
+      "path": "book2/data/roster.json",
+      "sha256": "68f11a0f46f28a05f0b1a9c164f53b6baecd5c05f5b36fda6828a369f6777d4b"
+    },
+    "book2/data/spells.json": {
+      "bytes": 53697,
+      "count": 105,
+      "path": "book2/data/spells.json",
+      "sha256": "a13776234768f995807d3785b04af2c87e1a02d00768f5e971e40f4f6bfd80c0"
+    },
+    "book2/data/world-tables.json": {
+      "bytes": 53578,
+      "path": "book2/data/world-tables.json",
+      "sha256": "5832f68157b530ff2a43fd36ec92ac82a243eeced2bbe2b27421ed99f998f4f7"
+    },
+    "book2/maps/world.grid.bin": {
+      "bytes": 460800,
+      "path": "book2/maps/world.grid.bin",
+      "sha256": "7148158855a5befb57e9a7f0536ea7dde535f06ab1344a4bd1f73430d799cc38"
+    },
+    "book2/maps/world.json": {
+      "bytes": 387172,
+      "path": "book2/maps/world.json",
+      "sha256": "528d8eae91388a45f2f7d32689e3866e4acaf5c72876d4d95d0277dad6c89f9e"
+    },
+    "book2/palettes.json": {
+      "bytes": 80724,
+      "count": 6,
+      "path": "book2/palettes.json",
+      "sha256": "5b83228facb94ba921415f4ca1576e88417d5ee31acac440f8809ec0d0ab4a95"
+    },
+    "book2/screens/screen_00.png": {
+      "bytes": 17750,
+      "height": 198,
+      "path": "book2/screens/screen_00.png",
+      "sha256": "baff569502e9bd8bac11b7d8fe67309eec6596f767d29168823bbce17e99c18b",
+      "width": 318
+    },
+    "book2/screens/screen_01.png": {
+      "bytes": 18819,
+      "height": 198,
+      "path": "book2/screens/screen_01.png",
+      "sha256": "76d1911d5f515a01746b85aaacd1bb6978dfc2d9d4fc24e1c3e80a89e1b1e39d",
+      "width": 318
+    },
+    "book2/screens/screen_02.png": {
+      "bytes": 76443,
+      "height": 198,
+      "path": "book2/screens/screen_02.png",
+      "sha256": "5ee7655f896d785b89ebba8e392ae284aa8e08cc0e53b6c86d1d3241ee92a2a8",
+      "width": 318
+    },
+    "book2/screens/screen_03.png": {
+      "bytes": 45481,
+      "height": 198,
+      "path": "book2/screens/screen_03.png",
+      "sha256": "4accd69db5ae222d522100f7439bc6da9ca0b8c59903f726ed3c3e69f728d032",
+      "width": 318
+    },
+    "book2/screens/screen_04.png": {
+      "bytes": 24209,
+      "height": 198,
+      "path": "book2/screens/screen_04.png",
+      "sha256": "8773cd01b615ef3a033c34cd37a32d2ef515892354fe5d334723b948ac6477b2",
+      "width": 318
+    },
+    "book2/screens/screen_05.png": {
+      "bytes": 14474,
+      "height": 198,
+      "path": "book2/screens/screen_05.png",
+      "sha256": "d6413a5838c253a0591ba0bada0280b2d37eea15dc18f0e91715c9a9c8d75dce",
+      "width": 318
+    },
+    "book2/screens/screen_06.png": {
+      "bytes": 19424,
+      "height": 198,
+      "path": "book2/screens/screen_06.png",
+      "sha256": "34923cf1189794ce5834ebae1ff825a039252a8c8f4cafeb770a7b42bc4a4a7e",
+      "width": 318
+    },
+    "book2/screens/screen_07.png": {
+      "bytes": 21673,
+      "height": 198,
+      "path": "book2/screens/screen_07.png",
+      "sha256": "b7ae74f0cb9c0ead3f6f2aa6399b441637fefebe93276aa7ac42143678b2c67a",
+      "width": 318
+    },
+    "book2/screens/screen_08.png": {
+      "bytes": 8701,
+      "height": 198,
+      "path": "book2/screens/screen_08.png",
+      "sha256": "83545efcce69d4bc1db873b4d4ab4d801707f700575423c7f2a6cdf23dddca55",
+      "width": 318
+    },
+    "book2/screens/screen_09.png": {
+      "bytes": 69662,
+      "height": 198,
+      "path": "book2/screens/screen_09.png",
+      "sha256": "954fa04c0339fd88f34d855c7acd0ceb7b320cc1c948fd43efac024c9ac8be54",
+      "width": 318
+    },
+    "book2/screens/screen_10.png": {
+      "bytes": 54775,
+      "height": 198,
+      "path": "book2/screens/screen_10.png",
+      "sha256": "6c2bc97c05eff1e84e8afb73ba79ddbdac5430f52a47f8cdc7eb1433979d6192",
+      "width": 318
+    },
+    "book2/screens/screen_11.png": {
+      "bytes": 19163,
+      "height": 198,
+      "path": "book2/screens/screen_11.png",
+      "sha256": "33632ac4b0168e9dcedd96312efa5146d9ed3f7bc7b153edadf8985990e190da",
+      "width": 318
+    },
+    "book2/screens/screen_12.png": {
+      "bytes": 15287,
+      "height": 198,
+      "path": "book2/screens/screen_12.png",
+      "sha256": "87f02fdd626fa435515dba01727c2e8beecba02b2d4fa2cf53189fb706e6dc2c",
+      "width": 318
+    },
+    "book2/screens/screen_13.png": {
+      "bytes": 50206,
+      "height": 198,
+      "path": "book2/screens/screen_13.png",
+      "sha256": "413cdc8289c6aeaa9844d430addab59fe1a2e5fdd2316268761d7ab5582edbd7",
+      "width": 318
+    },
+    "book2/screens/screen_14.png": {
+      "bytes": 45178,
+      "height": 198,
+      "path": "book2/screens/screen_14.png",
+      "sha256": "1a4f30a86f0d525b9a06c2b1cf3a46e6508fb6cca4cbfdb9aab07f5423d098f7",
+      "width": 318
+    },
+    "book2/screens/screens.json": {
+      "bytes": 3198,
+      "count": 15,
+      "path": "book2/screens/screens.json",
+      "sha256": "05842dcd64399e39481d5a11588dd0f89db140964165e5258fdd14e00459bb73"
+    },
+    "book3/atlases/cat1_walls.frames.json": {
+      "bytes": 25606,
+      "count": 156,
+      "path": "book3/atlases/cat1_walls.frames.json",
+      "sha256": "5639c5730aeaa14f095197b6ef7373e09a4841ca107717875e98494c8737f10b"
+    },
+    "book3/atlases/cat1_walls.png": {
+      "bytes": 2063632,
+      "height": 945,
+      "path": "book3/atlases/cat1_walls.png",
+      "sha256": "b5aafd345ce3bb652142add41471ddc627b2db2cfc8fd5fbdb8c96886ac0fa42",
+      "width": 3990
+    },
+    "book3/atlases/cat2_monsters_narrow.frames.json": {
+      "bytes": 45122,
+      "count": 270,
+      "path": "book3/atlases/cat2_monsters_narrow.frames.json",
+      "sha256": "f09eaaa03853296d8117b0e1ae8a21593f039de1118544d72bb8ed1265407a54"
+    },
+    "book3/atlases/cat2_monsters_narrow.png": {
+      "bytes": 2520275,
+      "height": 1550,
+      "path": "book3/atlases/cat2_monsters_narrow.png",
+      "sha256": "b5b87267e0b7c0d0148e4e20cefb7277bfc7ce607e9650fe5a8ff43b03b9032d",
+      "width": 4060
+    },
+    "book3/atlases/cat3_monsters_wide.frames.json": {
+      "bytes": 39759,
+      "count": 238,
+      "path": "book3/atlases/cat3_monsters_wide.frames.json",
+      "sha256": "a4a51bc2a2c207218a9b3e24ad88d4bc9ffd3cbbd147203a35c37a62f8e7d6ac"
+    },
+    "book3/atlases/cat3_monsters_wide.png": {
+      "bytes": 1740627,
+      "height": 1320,
+      "path": "book3/atlases/cat3_monsters_wide.png",
+      "sha256": "bfa572f6f0efeef7abd17acd186ee8060e720e4739b10ed8f27ca5b60a063237",
+      "width": 3990
+    },
+    "book3/atlases/cat4_floors.frames.json": {
+      "bytes": 3784,
+      "count": 28,
+      "path": "book3/atlases/cat4_floors.frames.json",
+      "sha256": "b98447f6da8218286ea7eef2c3502f54a056db99351f09d98cc06c18581e1b0f"
+    },
+    "book3/atlases/cat4_floors.png": {
+      "bytes": 601745,
+      "height": 148,
+      "path": "book3/atlases/cat4_floors.png",
+      "sha256": "d40ca49420e46f0ad7efbe88b3187594d4003da4def1e460e54db4f0152e1c04",
+      "width": 4032
+    },
+    "book3/atlases/cat5_ceilings.frames.json": {
+      "bytes": 1974,
+      "count": 14,
+      "path": "book3/atlases/cat5_ceilings.frames.json",
+      "sha256": "cc4251a25ab815bb8c8bfdb79ae2a642f51b60df02add752e221f95839fce9f6"
+    },
+    "book3/atlases/cat5_ceilings.png": {
+      "bytes": 132244,
+      "height": 62,
+      "path": "book3/atlases/cat5_ceilings.png",
+      "sha256": "cb0e1c5ddfbe1d71e12aa2ea9391f65e22163308a6458c24575c9a758078e766",
+      "width": 3136
+    },
+    "book3/atlases/cat6_paperdolls.frames.json": {
+      "bytes": 11719,
+      "count": 70,
+      "path": "book3/atlases/cat6_paperdolls.frames.json",
+      "sha256": "2096e3410cdac2050c8336bb8ba53ea5e276e6df1cd04f8dbdea2b45da9d7462"
+    },
+    "book3/atlases/cat6_paperdolls.png": {
+      "bytes": 256622,
+      "height": 136,
+      "path": "book3/atlases/cat6_paperdolls.png",
+      "sha256": "a782a9967569e4bf6cff5529cb8654e9fb684bf3f8aea35b6ddc2a1a973f0f48",
+      "width": 3920
+    },
+    "book3/atlases/cat7_portraits.frames.json": {
+      "bytes": 29617,
+      "count": 180,
+      "path": "book3/atlases/cat7_portraits.frames.json",
+      "sha256": "c9cd740a2e2d26a4e7d4f4d93b3a27bce667938662430275694a86fce08e3045"
+    },
+    "book3/atlases/cat7_portraits.png": {
+      "bytes": 168830,
+      "height": 64,
+      "path": "book3/atlases/cat7_portraits.png",
+      "sha256": "be25e351890b289e800836012898f86d744c108a4546abac719b7c6c90aa5b3f",
+      "width": 4096
+    },
+    "book3/atlases/cat8_icons.frames.json": {
+      "bytes": 54461,
+      "count": 340,
+      "path": "book3/atlases/cat8_icons.frames.json",
+      "sha256": "e42a45053a56f6a8062f3354eba671a7e760c56f02722f16cb311c1fa2b04ddf"
+    },
+    "book3/atlases/cat8_icons.png": {
+      "bytes": 78458,
+      "height": 32,
+      "path": "book3/atlases/cat8_icons.png",
+      "sha256": "d7865626dd41c623a163967036f338bb41cee5fe83521f8efe19fc64fb47040c",
+      "width": 4096
+    },
+    "book3/atlases/cat9_glyphs.frames.json": {
+      "bytes": 91482,
+      "count": 576,
+      "path": "book3/atlases/cat9_glyphs.frames.json",
+      "sha256": "198f77dc3b7a517e516334c41960daecafab4c5bb179da2d9fa4dd40ddf58aaa"
+    },
+    "book3/atlases/cat9_glyphs.png": {
+      "bytes": 13801,
+      "height": 16,
+      "path": "book3/atlases/cat9_glyphs.png",
+      "sha256": "cf7eb7fc7dab3bd0c47a7be5dba565d75278455a7a453fc7ca2e8e77cf875f3b",
+      "width": 4096
+    },
+    "book3/data/chests.json": {
+      "bytes": 249146,
+      "count": 1000,
+      "path": "book3/data/chests.json",
+      "sha256": "1671a720f0e36514c24d1721fe74f737bbc332d31cb995519cb332613d738791"
+    },
+    "book3/data/convos.json": {
+      "bytes": 508666,
+      "count": 1073,
+      "path": "book3/data/convos.json",
+      "sha256": "ffec7b86f1587246333d62de8d5f13f9a9471abbc9e4607057a67dd2a2176af8"
+    },
+    "book3/data/encounters.json": {
+      "bytes": 44037,
+      "count": 5000,
+      "path": "book3/data/encounters.json",
+      "sha256": "2f9c7b4ed153ea2ff09fe0f47de8f33b5e6712e9935d3288cad6c172e7d5a5b2"
+    },
+    "book3/data/enemies.json": {
+      "bytes": 49741,
+      "count": 72,
+      "path": "book3/data/enemies.json",
+      "sha256": "f37046d97a740c876be46e13933d65ba572073ff58bb0e1ef9aa8851b8d9b59a"
+    },
+    "book3/data/items.json": {
+      "bytes": 272188,
+      "count": 631,
+      "path": "book3/data/items.json",
+      "sha256": "080ea956d8f10fdbef74614f365feb6acf0dd5b3158ec9ad424c2d9214ad228d"
+    },
+    "book3/data/npcs.json": {
+      "bytes": 52481,
+      "count": 141,
+      "path": "book3/data/npcs.json",
+      "sha256": "1bb28b7d615a9426426dd408e3bd4b2ba9238d946841fbd4f7504ad5d7e6dc20"
+    },
+    "book3/data/roster.json": {
+      "bytes": 7523,
+      "count": 10,
+      "path": "book3/data/roster.json",
+      "sha256": "b26d35d2716fb3cdc283ec1a407a9a1b9b4d4ea4e6d7483d83712a490d931b53"
+    },
+    "book3/data/spells.json": {
+      "bytes": 54581,
+      "count": 107,
+      "path": "book3/data/spells.json",
+      "sha256": "a0a243ac5f215752f0995e0004e28fefbdaee8e2b987eb2851b0c833b7923420"
+    },
+    "book3/data/world-tables.json": {
+      "bytes": 58397,
+      "path": "book3/data/world-tables.json",
+      "sha256": "0b75de82853c950454dd6364301ef46eeb6bdd026f3ea55184009fc2492b305c"
+    },
+    "book3/maps/world.grid.bin": {
+      "bytes": 537600,
+      "path": "book3/maps/world.grid.bin",
+      "sha256": "056d016cdc9ce3929873d6c1bbaa33960b51c2957ce5c88f2f0756c68f3ac265"
+    },
+    "book3/maps/world.json": {
+      "bytes": 346197,
+      "path": "book3/maps/world.json",
+      "sha256": "2a58fe5c6cac7e2d36e1119ba789eb1f9b54ac44f1af2a9ad050d290c06527de"
+    },
+    "book3/palettes.json": {
+      "bytes": 95072,
+      "count": 7,
+      "path": "book3/palettes.json",
+      "sha256": "7536e3cbe204d234d4508f9eedaf4414698b553f4e088a9d8ad4631991713fca"
+    },
+    "book3/screens/logo.png": {
+      "bytes": 25716,
+      "height": 480,
+      "path": "book3/screens/logo.png",
+      "sha256": "d55cfe22f138ec1a56487ee09c4bf0d25e9b0aeecf66dfd2432caf0f78ea1314",
+      "width": 640
+    },
+    "book3/screens/screen_00.png": {
+      "bytes": 16370,
+      "height": 198,
+      "path": "book3/screens/screen_00.png",
+      "sha256": "d23f884aa52a748696dae7719b07eb2a3775fe43e27ecf27a9812242b961bf97",
+      "width": 318
+    },
+    "book3/screens/screen_01.png": {
+      "bytes": 11571,
+      "height": 198,
+      "path": "book3/screens/screen_01.png",
+      "sha256": "b5fe642a17bbe1a794bbdf029ffe95b562e74fc53487f3dee74409e3e460a18e",
+      "width": 318
+    },
+    "book3/screens/screen_02.png": {
+      "bytes": 48490,
+      "height": 198,
+      "path": "book3/screens/screen_02.png",
+      "sha256": "512273d5892adec19b200bc7a431f51bc3859d562102b737eaa3265509967e2f",
+      "width": 318
+    },
+    "book3/screens/screen_03.png": {
+      "bytes": 36868,
+      "height": 198,
+      "path": "book3/screens/screen_03.png",
+      "sha256": "cb8a200325bac142c342133804f2e3f61100bb922b1e23ad4377c00dfea82b10",
+      "width": 318
+    },
+    "book3/screens/screen_04.png": {
+      "bytes": 24209,
+      "height": 198,
+      "path": "book3/screens/screen_04.png",
+      "sha256": "8773cd01b615ef3a033c34cd37a32d2ef515892354fe5d334723b948ac6477b2",
+      "width": 318
+    },
+    "book3/screens/screen_05.png": {
+      "bytes": 15029,
+      "height": 198,
+      "path": "book3/screens/screen_05.png",
+      "sha256": "6fa3bd7b414db03e427112a11994f49b0129bd65f374589ac1bc8ec9a5298686",
+      "width": 318
+    },
+    "book3/screens/screen_06.png": {
+      "bytes": 25262,
+      "height": 198,
+      "path": "book3/screens/screen_06.png",
+      "sha256": "b0fcb0c46110e6565919dec9e0b457751740d91fb1b4769f93920ad6f33bf07b",
+      "width": 318
+    },
+    "book3/screens/screen_07.png": {
+      "bytes": 22738,
+      "height": 198,
+      "path": "book3/screens/screen_07.png",
+      "sha256": "ebb30fea384a22f6261a5fdfc1aba3c7f8548fdd37a706cc1e6334888ebafdca",
+      "width": 318
+    },
+    "book3/screens/screen_08.png": {
+      "bytes": 44015,
+      "height": 198,
+      "path": "book3/screens/screen_08.png",
+      "sha256": "8c14996b4add1bc74cb3096a3d246ecc18e3c73e7afeab90070c8d6a591a2641",
+      "width": 318
+    },
+    "book3/screens/screen_09.png": {
+      "bytes": 22685,
+      "height": 198,
+      "path": "book3/screens/screen_09.png",
+      "sha256": "b85fa2b8383da29f947a6db453fd8ea53b6a97722e7d39f29205dd3b93a1ac37",
+      "width": 318
+    },
+    "book3/screens/screen_10.png": {
+      "bytes": 25489,
+      "height": 198,
+      "path": "book3/screens/screen_10.png",
+      "sha256": "2a63e1aabc440f59f25e3bb79e6ff4d132e389b3e5841940d943a5d265994a44",
+      "width": 318
+    },
+    "book3/screens/screen_11.png": {
+      "bytes": 8261,
+      "height": 198,
+      "path": "book3/screens/screen_11.png",
+      "sha256": "4f5c30c7fe77f8a277bfd71984e2aaa2fabb4d0017201f87cdb90770d72ea73a",
+      "width": 318
+    },
+    "book3/screens/screen_12.png": {
+      "bytes": 16819,
+      "height": 198,
+      "path": "book3/screens/screen_12.png",
+      "sha256": "17c2e40fcebdb0e3ecb0f89275b94f13ccc78a178db17bf454770dc58e0b7bec",
+      "width": 318
+    },
+    "book3/screens/screen_13.png": {
+      "bytes": 29204,
+      "height": 198,
+      "path": "book3/screens/screen_13.png",
+      "sha256": "06a0deeeb4f63bea5b6041c51ece7af4fe3c17a723425bf60a654f4c5a4a215e",
+      "width": 318
+    },
+    "book3/screens/screen_14.png": {
+      "bytes": 25122,
+      "height": 198,
+      "path": "book3/screens/screen_14.png",
+      "sha256": "967caf5ba28b81dc65d40eff3db7323d602f975ba9fe8a5b5ef6179ff11cd434",
+      "width": 318
+    },
+    "book3/screens/screen_15.png": {
+      "bytes": 61919,
+      "height": 198,
+      "path": "book3/screens/screen_15.png",
+      "sha256": "69505673890fe0a91ad1d72f91a5cc35ede78cc6e2b2ce2a4a0013f06135695f",
+      "width": 318
+    },
+    "book3/screens/screen_16.png": {
+      "bytes": 34762,
+      "height": 198,
+      "path": "book3/screens/screen_16.png",
+      "sha256": "673143cc72a239e93a175d635fcc9f0e6a53e9816fc7e2bbe3652ddc726a4420",
+      "width": 318
+    },
+    "book3/screens/screen_17.png": {
+      "bytes": 34373,
+      "height": 198,
+      "path": "book3/screens/screen_17.png",
+      "sha256": "1dd6cfe094418562f87c557865326cfe619a17ecdb336b9081ccadaddd504036",
+      "width": 318
+    },
+    "book3/screens/screen_18.png": {
+      "bytes": 46072,
+      "height": 198,
+      "path": "book3/screens/screen_18.png",
+      "sha256": "99c6aa42c60d6a559f742ce71c13d5baf03083e79e1697828d414fab46bc83a0",
+      "width": 318
+    },
+    "book3/screens/screen_19.png": {
+      "bytes": 37970,
+      "height": 198,
+      "path": "book3/screens/screen_19.png",
+      "sha256": "b196bf979659e603862e451a297a33b71142fa1f2762e84168fdd65faa3c7c39",
+      "width": 318
+    },
+    "book3/screens/screen_20.png": {
+      "bytes": 47653,
+      "height": 198,
+      "path": "book3/screens/screen_20.png",
+      "sha256": "7f9570b04947da9afc55c87d6652e3ad6e425c26ccb585178a93926bf466acb1",
+      "width": 318
+    },
+    "book3/screens/screen_21.png": {
+      "bytes": 43152,
+      "height": 198,
+      "path": "book3/screens/screen_21.png",
+      "sha256": "0ff2ea351cb1ddf146625ca3bc6dc2b61dc23b5ad0cec335ceee17cadf0c230c",
+      "width": 318
+    },
+    "book3/screens/screen_22.png": {
+      "bytes": 27370,
+      "height": 198,
+      "path": "book3/screens/screen_22.png",
+      "sha256": "283d3fde80bbbfe1e8ae549a11172510eb55e0e04a97bdc6c8bf89dfbcc6ee82",
+      "width": 318
+    },
+    "book3/screens/screens.json": {
+      "bytes": 4861,
+      "count": 23,
+      "path": "book3/screens/screens.json",
+      "sha256": "2c998274e86166147bd5063169acba24cc5cc585513d51efa569318a930f338b"
+    },
+    "common/vga/font-8x8.frames.json": {
+      "bytes": 88647,
+      "count": 576,
+      "path": "common/vga/font-8x8.frames.json",
+      "sha256": "841a8584e25c0f593d1c911fc2f267a6bc6ef59dc6ac02a0400106ddbdbf4c47"
+    },
+    "common/vga/font-8x8.png": {
+      "bytes": 10799,
+      "height": 144,
+      "path": "common/vga/font-8x8.png",
+      "sha256": "30847df0b072ece435efc07fb54f1ab93143be224e91b2d0ff2290c6d103069b",
+      "width": 256
+    },
+    "common/vga/shared-index.json": {
+      "bytes": 2641,
+      "path": "common/vga/shared-index.json",
+      "sha256": "de0c718c11e7014c8aa0be4a6af28f7a7339bdaad1253e1a6176dbbba9f6abb8"
+    },
+    "common/vga/vga-palette.json": {
+      "bytes": 22743,
+      "path": "common/vga/vga-palette.json",
+      "sha256": "61b7338318cf2b8766f19b3c7681f52f98b413f0da098679e56d48fa6149d870"
+    }
+  },
+  "generatedAt": "1994-01-01T00:00:00.000Z",
+  "version": 1
+}

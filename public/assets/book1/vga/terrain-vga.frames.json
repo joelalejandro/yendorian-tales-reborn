@@ -1,0 +1,73 @@
+{
+  "atlasHeight": 64,
+  "atlasWidth": 512,
+  "count": 8,
+  "frames": [
+    {
+      "category": "wall",
+      "h": 64,
+      "id": "book1_wall_mine_rock",
+      "w": 64,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 64,
+      "id": "book1_floor_mine_stone",
+      "w": 64,
+      "x": 64,
+      "y": 0
+    },
+    {
+      "category": "wall",
+      "h": 64,
+      "id": "book1_wall_town_timber",
+      "w": 64,
+      "x": 128,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 64,
+      "id": "book1_floor_town_cobble",
+      "w": 64,
+      "x": 192,
+      "y": 0
+    },
+    {
+      "category": "wall",
+      "h": 64,
+      "id": "book1_wall_mountain_cliff",
+      "w": 64,
+      "x": 256,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 64,
+      "id": "book1_floor_grass",
+      "w": 64,
+      "x": 320,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 64,
+      "id": "book1_floor_road",
+      "w": 64,
+      "x": 384,
+      "y": 0
+    },
+    {
+      "category": "floor",
+      "h": 64,
+      "id": "book1_floor_water",
+      "w": 64,
+      "x": 448,
+      "y": 0
+    }
+  ],
+  "tileHeight": 64,
+  "tileWidth": 64
+}

@@ -1,0 +1,1413 @@
+{
+  "atlasHeight": 945,
+  "atlasWidth": 3990,
+  "count": 156,
+  "frames": [
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_000",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_001",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 210,
+      "y": 0
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_002",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 420,
+      "y": 0
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_003",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 630,
+      "y": 0
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_004",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 840,
+      "y": 0
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_005",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1050,
+      "y": 0
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_006",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1260,
+      "y": 0
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_007",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1470,
+      "y": 0
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_008",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1680,
+      "y": 0
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_009",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1890,
+      "y": 0
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_010",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2100,
+      "y": 0
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_011",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2310,
+      "y": 0
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_012",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2520,
+      "y": 0
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_013",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2730,
+      "y": 0
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_014",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2940,
+      "y": 0
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_015",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3150,
+      "y": 0
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_016",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3360,
+      "y": 0
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_017",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3570,
+      "y": 0
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_018",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3780,
+      "y": 0
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_019",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 0,
+      "y": 105
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_020",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 210,
+      "y": 105
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_021",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 420,
+      "y": 105
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_022",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 630,
+      "y": 105
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_023",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 840,
+      "y": 105
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_024",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1050,
+      "y": 105
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_025",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1260,
+      "y": 105
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_026",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1470,
+      "y": 105
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_027",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1680,
+      "y": 105
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_028",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1890,
+      "y": 105
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_029",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2100,
+      "y": 105
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_030",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2310,
+      "y": 105
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_031",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2520,
+      "y": 105
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_032",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2730,
+      "y": 105
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_033",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2940,
+      "y": 105
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_034",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3150,
+      "y": 105
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_035",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3360,
+      "y": 105
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_036",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3570,
+      "y": 105
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_037",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3780,
+      "y": 105
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_038",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 0,
+      "y": 210
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_039",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 210,
+      "y": 210
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_040",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 420,
+      "y": 210
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_041",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 630,
+      "y": 210
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_042",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 840,
+      "y": 210
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_043",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1050,
+      "y": 210
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_044",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1260,
+      "y": 210
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_045",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1470,
+      "y": 210
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_046",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1680,
+      "y": 210
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_047",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1890,
+      "y": 210
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_048",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2100,
+      "y": 210
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_049",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2310,
+      "y": 210
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_050",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2520,
+      "y": 210
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_051",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2730,
+      "y": 210
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_052",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2940,
+      "y": 210
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_053",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3150,
+      "y": 210
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_054",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3360,
+      "y": 210
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_055",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3570,
+      "y": 210
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_056",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3780,
+      "y": 210
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_057",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 0,
+      "y": 315
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_058",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 210,
+      "y": 315
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_059",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 420,
+      "y": 315
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_060",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 630,
+      "y": 315
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_061",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 840,
+      "y": 315
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_062",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1050,
+      "y": 315
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_063",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1260,
+      "y": 315
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_064",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1470,
+      "y": 315
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_065",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1680,
+      "y": 315
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_066",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1890,
+      "y": 315
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_067",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2100,
+      "y": 315
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_068",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2310,
+      "y": 315
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_069",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2520,
+      "y": 315
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_070",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2730,
+      "y": 315
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_071",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2940,
+      "y": 315
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_072",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3150,
+      "y": 315
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_073",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3360,
+      "y": 315
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_074",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3570,
+      "y": 315
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_075",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3780,
+      "y": 315
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_076",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 0,
+      "y": 420
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_077",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 210,
+      "y": 420
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_078",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 420,
+      "y": 420
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_079",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 630,
+      "y": 420
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_080",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 840,
+      "y": 420
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_081",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1050,
+      "y": 420
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_082",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1260,
+      "y": 420
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_083",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1470,
+      "y": 420
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_084",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1680,
+      "y": 420
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_085",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1890,
+      "y": 420
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_086",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2100,
+      "y": 420
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_087",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2310,
+      "y": 420
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_088",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2520,
+      "y": 420
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_089",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2730,
+      "y": 420
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_090",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2940,
+      "y": 420
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_091",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3150,
+      "y": 420
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_092",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3360,
+      "y": 420
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_093",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3570,
+      "y": 420
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_094",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3780,
+      "y": 420
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_095",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 0,
+      "y": 525
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_096",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 210,
+      "y": 525
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_097",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 420,
+      "y": 525
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_098",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 630,
+      "y": 525
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_099",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 840,
+      "y": 525
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_100",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1050,
+      "y": 525
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_101",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1260,
+      "y": 525
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_102",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1470,
+      "y": 525
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_103",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1680,
+      "y": 525
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_104",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1890,
+      "y": 525
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_105",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2100,
+      "y": 525
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_106",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2310,
+      "y": 525
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_107",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2520,
+      "y": 525
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_108",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2730,
+      "y": 525
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_109",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2940,
+      "y": 525
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_110",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3150,
+      "y": 525
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_111",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3360,
+      "y": 525
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_112",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3570,
+      "y": 525
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_113",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3780,
+      "y": 525
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_114",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 0,
+      "y": 630
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_115",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 210,
+      "y": 630
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_116",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 420,
+      "y": 630
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_117",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 630,
+      "y": 630
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_118",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 840,
+      "y": 630
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_119",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1050,
+      "y": 630
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_120",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1260,
+      "y": 630
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_121",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1470,
+      "y": 630
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_122",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1680,
+      "y": 630
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_123",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1890,
+      "y": 630
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_124",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2100,
+      "y": 630
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_125",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2310,
+      "y": 630
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_126",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2520,
+      "y": 630
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_127",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2730,
+      "y": 630
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_128",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2940,
+      "y": 630
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_129",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3150,
+      "y": 630
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_130",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3360,
+      "y": 630
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_131",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3570,
+      "y": 630
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_132",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3780,
+      "y": 630
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_133",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 0,
+      "y": 735
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_134",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 210,
+      "y": 735
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_135",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 420,
+      "y": 735
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_136",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 630,
+      "y": 735
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_137",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 840,
+      "y": 735
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_138",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1050,
+      "y": 735
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_139",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1260,
+      "y": 735
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_140",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1470,
+      "y": 735
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_141",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1680,
+      "y": 735
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_142",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 1890,
+      "y": 735
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_143",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2100,
+      "y": 735
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_144",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2310,
+      "y": 735
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_145",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2520,
+      "y": 735
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_146",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2730,
+      "y": 735
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_147",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 2940,
+      "y": 735
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_148",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3150,
+      "y": 735
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_149",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3360,
+      "y": 735
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_150",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3570,
+      "y": 735
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_151",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 3780,
+      "y": 735
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_152",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 0,
+      "y": 840
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_153",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 210,
+      "y": 840
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_154",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 420,
+      "y": 840
+    },
+    {
+      "category": "wall",
+      "h": 105,
+      "id": "book3_cat1_155",
+      "transparentIndex": 255,
+      "w": 210,
+      "x": 630,
+      "y": 840
+    }
+  ],
+  "tileHeight": 105,
+  "tileWidth": 210
+}

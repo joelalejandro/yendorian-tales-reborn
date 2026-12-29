@@ -1,0 +1,121 @@
+{
+  "atlasHeight": 62,
+  "atlasWidth": 3136,
+  "count": 14,
+  "frames": [
+    {
+      "category": "ceiling",
+      "h": 62,
+      "id": "book3_cat5_000",
+      "w": 224,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "category": "ceiling",
+      "h": 62,
+      "id": "book3_cat5_001",
+      "w": 224,
+      "x": 224,
+      "y": 0
+    },
+    {
+      "category": "ceiling",
+      "h": 62,
+      "id": "book3_cat5_002",
+      "w": 224,
+      "x": 448,
+      "y": 0
+    },
+    {
+      "category": "ceiling",
+      "h": 62,
+      "id": "book3_cat5_003",
+      "w": 224,
+      "x": 672,
+      "y": 0
+    },
+    {
+      "category": "ceiling",
+      "h": 62,
+      "id": "book3_cat5_004",
+      "w": 224,
+      "x": 896,
+      "y": 0
+    },
+    {
+      "category": "ceiling",
+      "h": 62,
+      "id": "book3_cat5_005",
+      "w": 224,
+      "x": 1120,
+      "y": 0
+    },
+    {
+      "category": "ceiling",
+      "h": 62,
+      "id": "book3_cat5_006",
+      "w": 224,
+      "x": 1344,
+      "y": 0
+    },
+    {
+      "category": "ceiling",
+      "h": 62,
+      "id": "book3_cat5_007",
+      "w": 224,
+      "x": 1568,
+      "y": 0
+    },
+    {
+      "category": "ceiling",
+      "h": 62,
+      "id": "book3_cat5_008",
+      "w": 224,
+      "x": 1792,
+      "y": 0
+    },
+    {
+      "category": "ceiling",
+      "h": 62,
+      "id": "book3_cat5_009",
+      "w": 224,
+      "x": 2016,
+      "y": 0
+    },
+    {
+      "category": "ceiling",
+      "h": 62,
+      "id": "book3_cat5_010",
+      "w": 224,
+      "x": 2240,
+      "y": 0
+    },
+    {
+      "category": "ceiling",
+      "h": 62,
+      "id": "book3_cat5_011",
+      "w": 224,
+      "x": 2464,
+      "y": 0
+    },
+    {
+      "category": "ceiling",
+      "h": 62,
+      "id": "book3_cat5_012",
+      "w": 224,
+      "x": 2688,
+      "y": 0
+    },
+    {
+      "category": "ceiling",
+      "h": 62,
+      "id": "book3_cat5_013",
+      "w": 224,
+      "x": 2912,
+      "y": 0
+    }
+  ],
+  "tileHeight": 62,
+  "tileWidth": 224
+}
