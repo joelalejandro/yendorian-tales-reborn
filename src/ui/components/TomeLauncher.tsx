@@ -82,6 +82,17 @@ export function TomeLauncher({ runtime }: TomeLauncherProps) {
         <button
           type="button"
           class="yt-btn"
+          data-testid="open-party-creator-btn"
+          onClick={() => {
+            void runtime.unlockAudio();
+            runtime.activeModal.value = 'party-creator';
+          }}
+        >
+          Customize Party
+        </button>
+        <button
+          type="button"
+          class="yt-btn"
           data-testid="open-saves-btn"
           onClick={() => {
             void runtime.unlockAudio();

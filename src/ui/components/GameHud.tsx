@@ -34,9 +34,37 @@ export function GameHud({ runtime }: GameHudProps) {
               MINECART 2.0x
             </span>
           )}
+          {party.hasHorse && !onRail && runtime.lightingProfile.value === 'outdoor' && (
+            <span class="hud-rail-indicator" data-testid="hud-horse-indicator">
+              HORSE 1.6x
+            </span>
+          )}
+          <span class="hud-coords" data-testid="hud-nuore-badge">
+            Nuore: {party.processedNuore}
+          </span>
         </div>
 
         <div class="hud-toolbar" role="toolbar" aria-label="Game controls">
+          {runtime.activeBook.value === 'book1' && (
+            <>
+              <button
+                type="button"
+                class="yt-btn"
+                data-testid="hud-talk-btn"
+                onClick={() => runtime.openNpcDialogue('dewey')}
+              >
+                Talk
+              </button>
+              <button
+                type="button"
+                class="yt-btn"
+                data-testid="hud-battle-btn"
+                onClick={() => runtime.startBook1Combat(1)}
+              >
+                Battle
+              </button>
+            </>
+          )}
           <button
             type="button"
             class="yt-btn"

@@ -1,4 +1,5 @@
 import type { GameRuntime } from '../engine/game-runtime';
+import { CombatOverlay } from './components/CombatOverlay';
 import { CutscenePlayer } from './components/CutscenePlayer';
 import { DevInspector } from './components/DevInspector';
 import { GameHud } from './components/GameHud';
@@ -13,6 +14,7 @@ export interface AppProps {
 export function App({ runtime }: AppProps) {
   const screen = runtime.screen.value;
   const activeCutscene = runtime.activeCutscene.value;
+  const activeCombat = runtime.activeCombat.value;
   const webglUnavailable = runtime.webglUnavailable.value;
   const appError = runtime.appError.value;
   const inspectorOpen = runtime.inspectorOpen.value;
@@ -62,6 +64,18 @@ export function App({ runtime }: AppProps) {
         <CutscenePlayer runtime={runtime} script={activeCutscene} />
       )}
       {screen === 'world' && <GameHud runtime={runtime} />}
+      {screen === 'world' && activeCombat && (
+        <CombatOverlay
+          encounter={activeCombat}
+          party={runtime.party.value}
+          combatSpeed={runtime.settings.value.combatSpeed}
+          onAction={(action) => runtime.performCombatAction(action)}
+          onQuickRepeat={() => runtime.performQuickRepeatRound()}
+          onSetSpeed={(combatSpeed) => runtime.updateSettings({ combatSpeed })}
+          onOpenChest={(method, actorIdx) => runtime.openCombatLootChest(method, actorIdx)}
+          onClose={() => runtime.closeCombat()}
+        />
+      )}
 
       {/* Touch Gamepad on Coarse/Touch Devices in World */}
       <TouchGamepad

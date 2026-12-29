@@ -2,6 +2,12 @@ import type { ComponentChildren } from 'preact';
 import { useEffect, useRef, useState } from 'preact/hooks';
 import type { GameRuntime } from '../../engine/game-runtime';
 import type { CombatSpeed, DifficultyMode, HudMode, ViewportMode } from '../../engine/types';
+import { AutomapPanel } from './AutomapPanel';
+import { DialogueModal } from './DialogueModal';
+import { GamblingModal } from './GamblingModal';
+import { JournalModal } from './JournalModal';
+import { PartyCreator } from './PartyCreator';
+import { PartyModal } from './PartyModal';
 
 function downloadJson(filename: string, content: string): void {
   const blob = new Blob([content], { type: 'application/json' });
@@ -626,17 +632,25 @@ export function Modals({ runtime }: ModalsProps) {
       >
         <div>
           <strong>Gold:</strong> {party.gold} gp • <strong>Food:</strong> {party.food} •{' '}
-          <strong>Torches:</strong> {party.torches}
+          <strong>Torches:</strong> {party.torches} • <strong>Processed Nuore:</strong>{' '}
+          {party.processedNuore}
         </div>
         <div>
           <strong>Key Gear:</strong>{' '}
           {party.hasMineCart ? 'Mine Cart' : 'No Mine Cart'} •{' '}
           {party.hasMiningTools ? 'Mining Tools' : 'No Mining Tools'}
         </div>
-        <div style={{ fontSize: '0.85rem', color: 'var(--yt-text-muted)' }}>
+        <div style={{ fontSize: '0.85rem', color: 'var(--yt-text-muted)', marginBottom: '0.75rem' }}>
           Ore Satchel: Iron {party.ore.iron}, Copper {party.ore.copper}, Silver {party.ore.silver},
-          Gold {party.ore.gold}, Nuore {party.ore.nuore}
+          Gold {party.ore.gold}, Raw Nuore {party.ore.nuore}
         </div>
+        <PartyModal
+          party={party}
+          onUpdateParty={(nextParty, msg) => {
+            runtime.party.value = nextParty;
+            if (msg) runtime.statusLog.value = msg;
+          }}
+        />
       </ModalDialog>
 
       <ModalDialog
@@ -649,10 +663,19 @@ export function Modals({ runtime }: ModalsProps) {
         <div>
           <strong>Area:</strong> {runtime.areaName.value} ({runtime.mapId.value})
         </div>
-        <div>
+        <div style={{ marginBottom: '0.5rem' }}>
           <strong>Position:</strong> ({pose.x}, {pose.y}) • <strong>Loaded Chunks:</strong>{' '}
           {runtime.loadedChunks.value}
         </div>
+        <AutomapPanel
+          map={runtime.getCurrentMap()}
+          pose={pose}
+          party={party}
+          world={progress}
+          areaName={runtime.areaName.value}
+          onAddPin={(label) => runtime.addAutomapPin(label)}
+          onRemovePin={(pinId) => runtime.removeAutomapPin(pinId)}
+        />
       </ModalDialog>
 
       <ModalDialog
@@ -662,25 +685,72 @@ export function Modals({ runtime }: ModalsProps) {
         title="Quest Journal"
         onClose={close}
       >
-        <div>
+        <div style={{ marginBottom: '0.5rem' }}>
           <strong>Opened Chests:</strong> {progress.openedChestIds.length} •{' '}
           <strong>Repaired Rails:</strong> {progress.repairedRailKeys.length} •{' '}
           <strong>Mined Veins:</strong> {progress.depletedVeinKeys.length}
         </div>
-        {progress.journalEntries.length === 0 ? (
-          <p class="yt-slot-sub">No journal entries logged yet.</p>
-        ) : (
-          <ul class="yt-slot-list">
-            {progress.journalEntries.map((entry) => (
-              <li key={entry.id} class="yt-slot-item">
-                <div class="yt-slot-meta">
-                  <span class="yt-slot-name">{entry.title}</span>
-                  <span class="yt-slot-sub">{entry.text}</span>
-                </div>
-              </li>
-            ))}
-          </ul>
-        )}
+        <JournalModal world={progress} />
+      </ModalDialog>
+
+      {/* 5. Party Creator Dialog */}
+      <ModalDialog
+        open={active === 'party-creator'}
+        testId="party-creator-dialog"
+        titleId="party-creator-dialog-title"
+        title="Create Your 4-Hero Party"
+        closeTestId="party-creator-close"
+        onClose={close}
+      >
+        <PartyCreator
+          onConfirm={(customParty) => void runtime.setCustomPartyAndLaunch(customParty, 'book1')}
+          onCancel={close}
+        />
+      </ModalDialog>
+
+      {/* 6. Hybrid Keyword NPC Dialogue Dialog */}
+      <ModalDialog
+        open={active === 'dialogue'}
+        testId="dialogue-dialog"
+        titleId="dialogue-dialog-title"
+        title="Conversation"
+        closeTestId="dialogue-dialog-close"
+        onClose={close}
+      >
+        <DialogueModal
+          npcId={runtime.activeDialogueNpcId.value ?? 'dewey'}
+          party={party}
+          world={progress}
+          difficulty={settings.difficulty}
+          onUpdateState={(next) => {
+            if (next.party) runtime.party.value = next.party;
+            if (next.world) runtime.worldProgress.value = next.world;
+            if (next.statusMessage) runtime.statusLog.value = next.statusMessage;
+            if (next.campaignComplete) {
+              void runtime.triggerBook1Victory();
+            }
+          }}
+          onOpenGambling={() => runtime.openGamblingTable()}
+          onClose={close}
+        />
+      </ModalDialog>
+
+      {/* 7. Tavern Gambling Dialog */}
+      <ModalDialog
+        open={active === 'gambling'}
+        testId="gambling-dialog"
+        titleId="gambling-dialog-title"
+        title="Tavern Gambling Table"
+        closeTestId="gambling-dialog-close"
+        onClose={close}
+      >
+        <GamblingModal
+          party={party}
+          onUpdateParty={(nextParty) => {
+            runtime.party.value = nextParty;
+          }}
+          onClose={close}
+        />
       </ModalDialog>
     </>
   );

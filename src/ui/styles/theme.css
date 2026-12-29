@@ -679,3 +679,293 @@ dialog.yt-dialog::backdrop {
   background: rgba(216, 170, 77, 0.88);
   color: var(--yt-accent-ink);
 }
+
+/* ============================================================================
+ * Phase 2: Combat Overlay, Hybrid Dialogue, Journal, Automap, Gambling & Party
+ * ============================================================================ */
+
+dialog.yt-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.yt-dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.btn {
+  appearance: none;
+  border: 1px solid rgba(180, 148, 92, 0.55);
+  border-radius: 5px;
+  background: rgba(34, 28, 22, 0.92);
+  color: var(--yt-text);
+  padding: 0.42rem 0.72rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover:not(:disabled) {
+  border-color: var(--yt-accent);
+  background: rgba(54, 42, 28, 0.96);
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: linear-gradient(180deg, #b8893c, #8a6224);
+  color: #16110b;
+  border-color: #e6c278;
+}
+
+.btn-secondary {
+  background: rgba(48, 40, 32, 0.92);
+}
+
+.btn-ghost {
+  background: transparent;
+  border-color: rgba(180, 148, 92, 0.35);
+}
+
+.btn-sm {
+  padding: 0.32rem 0.6rem;
+  font-size: 0.8rem;
+}
+
+.btn-xs {
+  padding: 0.22rem 0.48rem;
+  font-size: 0.75rem;
+}
+
+/* Combat Overlay */
+.combat-overlay {
+  pointer-events: auto;
+  position: fixed;
+  inset-inline: 50%;
+  inset-block-end: 5.2rem;
+  transform: translateX(-50%);
+  width: min(92vw, 760px);
+  z-index: 35;
+  background: rgba(16, 13, 10, 0.93);
+  border: 2px solid var(--yt-accent);
+  border-radius: 8px;
+  padding: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.72);
+}
+
+.combat-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--yt-accent);
+}
+
+.combat-speed-group,
+.combat-btn-row,
+.combat-submenu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.combat-enemies {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 0.5rem;
+}
+
+.combat-enemy-card {
+  border: 1px solid rgba(180, 148, 92, 0.5);
+  border-radius: 6px;
+  background: rgba(34, 24, 20, 0.88);
+  color: var(--yt-text);
+  padding: 0.5rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.combat-enemy-card.is-target {
+  border-color: #ffcf6e;
+  box-shadow: 0 0 0 2px rgba(255, 207, 110, 0.35);
+}
+
+.combat-enemy-card.is-defeated {
+  opacity: 0.45;
+}
+
+.enemy-hp-bar {
+  height: 7px;
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-block: 0.3rem;
+}
+
+.enemy-hp-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #d64545, #f07d52);
+}
+
+.combat-log {
+  background: rgba(10, 8, 6, 0.78);
+  border: 1px solid rgba(140, 115, 75, 0.35);
+  border-radius: 5px;
+  padding: 0.45rem 0.65rem;
+  font-size: 0.8rem;
+  max-height: 5.5rem;
+  overflow-y: auto;
+}
+
+.combat-active-hero-banner {
+  font-size: 0.84rem;
+  margin-bottom: 0.4rem;
+  color: #ffe2a4;
+}
+
+/* Dialogue, Journal, Automap & Gambling */
+.dialogue-panel,
+.journal-panel,
+.automap-panel,
+.gambling-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.dialogue-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.dialogue-portrait-badge {
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #5e4425, #2b2116);
+  border: 1px solid var(--yt-accent);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  color: var(--yt-accent);
+}
+
+.dialogue-npc-name {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.dialogue-npc-title {
+  margin: 0.15rem 0 0;
+  font-size: 0.8rem;
+  color: var(--yt-text-muted);
+}
+
+.dialogue-service-tabs,
+.dialogue-chip-list,
+.store-grid,
+.gambling-tabs,
+.gambling-guess-group,
+.gambling-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.dialogue-transcript {
+  background: rgba(12, 10, 8, 0.8);
+  border: 1px solid rgba(140, 115, 75, 0.4);
+  border-radius: 6px;
+  padding: 0.65rem;
+  max-height: 11rem;
+  overflow-y: auto;
+  font-size: 0.86rem;
+}
+
+.dialogue-inline-chip {
+  display: inline-block;
+  margin-inline: 2px;
+  padding: 0 5px;
+  border-radius: 4px;
+  border: 1px solid var(--yt-accent);
+  background: rgba(184, 137, 60, 0.22);
+  color: #ffe2a4;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dialogue-input-row,
+.automap-pin-form {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.dialogue-input-row input,
+.automap-pin-form input,
+.gambling-field input {
+  flex: 1;
+  background: rgba(18, 15, 12, 0.9);
+  border: 1px solid rgba(180, 148, 92, 0.45);
+  border-radius: 5px;
+  color: var(--yt-text);
+  padding: 0.4rem 0.6rem;
+}
+
+.automap-canvas {
+  display: block;
+  margin-inline: auto;
+  border: 1px solid rgba(180, 148, 92, 0.55);
+  border-radius: 6px;
+  image-rendering: pixelated;
+}
+
+.journal-milestone-list,
+.journal-entries-list,
+.automap-pin-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.journal-milestone,
+.journal-entry-item,
+.automap-pin-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid rgba(140, 115, 75, 0.4);
+  border-radius: 5px;
+  background: rgba(24, 20, 15, 0.85);
+  font-size: 0.82rem;
+}
+
+.journal-milestone.is-done {
+  border-color: rgba(112, 214, 148, 0.55);
+}
+
+.milestone-badge {
+  color: var(--yt-accent);
+  font-weight: 700;
+}
+
+.entry-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 0.12rem 0.4rem;
+  border-radius: 4px;
+  background: rgba(184, 137, 60, 0.25);
+  color: #ffe2a4;
+}

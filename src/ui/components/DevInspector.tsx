@@ -638,7 +638,13 @@ export function DevInspector({ runtime }: DevInspectorProps) {
             class="inspector-monster-canvas"
             data-testid="inspector-monster-canvas"
             data-anim-state={animState}
-            data-frame-index={String(frameIndex)}
+            data-frame-index={String(
+              animState === 'pain'
+                ? 9
+                : animState === 'attack'
+                  ? Math.max(6, Math.min(8, frameIndex))
+                  : frameIndex,
+            )}
             data-translucent={String(Boolean(selectedEnemy?.translucent))}
             data-idle-mode={selectedEnemy?.idleMode ?? 'static'}
           />

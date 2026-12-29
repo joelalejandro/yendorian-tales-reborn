@@ -46,6 +46,22 @@ import {
   loadWorldMap,
   type LoadedWorldMap,
 } from './world-loader';
+import { createPrebuiltParty } from './stats-and-skills';
+import {
+  executeEnemyTurn,
+  executeHeroAction,
+  getActiveTurn,
+  quickRepeatRound,
+  resolveLootChest,
+  startCombatEncounter,
+  type ChestOpenMethod,
+  type CombatEncounterState,
+  type HeroCombatAction,
+} from './combat';
+import { BOOK1_EPILOGUE_SCRIPT, BOOK1_PROLOGUE_SCRIPT } from './book1-cutscenes';
+import { generateBook1Chronicle } from './book1-quests';
+import { WorldSpawner } from './spawner';
+import { WorldManager } from './world-manager';
 
 export type ActiveModal =
   | null
@@ -54,7 +70,10 @@ export type ActiveModal =
   | 'settings'
   | 'inventory'
   | 'map'
-  | 'journal';
+  | 'journal'
+  | 'party-creator'
+  | 'dialogue'
+  | 'gambling';
 
 function moodForMap(lighting: LightingProfile, mapId: string): MusicMood {
   if (mapId.endsWith(':town') || lighting === 'town') return 'town';
@@ -85,6 +104,8 @@ export class GameRuntime {
   readonly manifest = signal<AssetManifest | null>(null);
   readonly enemies = signal<ExtractedEnemyRecord[]>([]);
   readonly activeCutscene = signal<CutsceneScript | null>(null);
+  readonly activeCombat = signal<CombatEncounterState | null>(null);
+  readonly activeDialogueNpcId = signal<string | null>(null);
 
   readonly saveSlots = signal<SaveSlotMeta[]>([]);
   readonly chronicles = signal<PartyChronicle[]>([]);
@@ -94,6 +115,9 @@ export class GameRuntime {
   readonly statusLog = signal<string>('Welcome to Yendorian Tales Reborn.');
   readonly webglUnavailable = signal<boolean>(false);
   readonly appError = signal<string | null>(null);
+
+  readonly worldManager = new WorldManager();
+  readonly worldSpawner = new WorldSpawner();
 
   readonly musicMood = signal<MusicMood>('title');
   readonly musicTrack = signal<string>('');
@@ -483,7 +507,7 @@ export class GameRuntime {
   }
 
   private buildInitialPartyWithChronicle(): PartyState {
-    const base = createDefaultParty();
+    const base = createPrebuiltParty();
     const chron = this.activeChronicle;
     if (!chron) return base;
     const heroes = base.heroes.map((hero, idx) => {
@@ -506,6 +530,216 @@ export class GameRuntime {
       };
     });
     return { ...base, heroes };
+  }
+
+  getCurrentMap(): LoadedWorldMap | null {
+    return this.currentMap;
+  }
+
+  async setCustomPartyAndLaunch(customParty: PartyState, book: BookId = 'book1'): Promise<void> {
+    this.party.value = structuredClone(customParty);
+    this.worldProgress.value = createDefaultWorldProgress();
+    this.activeModal.value = null;
+    await this.launchBook(book, undefined, undefined, { preserveProgress: true });
+    this.statusLog.value = `Party "${customParty.heroes.map((h) => h.name).join(', ')}" enters Yendor!`;
+  }
+
+  openNpcDialogue(npcId: string): void {
+    this.activeDialogueNpcId.value = npcId;
+    this.activeModal.value = 'dialogue';
+    this.statusLog.value = `Speaking with ${npcId}.`;
+  }
+
+  openGamblingTable(): void {
+    this.activeModal.value = 'gambling';
+    this.statusLog.value = 'Seated at the Tavern Gambling Table.';
+  }
+
+  startBook1Combat(enemyCount = 1): void {
+    const pool = this.enemies.value;
+    const fallbackEnemy: ExtractedEnemyRecord = {
+      index: 1,
+      name: 'Cave Goblin',
+      subtitle: 'Mine Raider',
+      spriteCategory: 2,
+      startFrameOffset: 0,
+      paletteOrSize: 0,
+      health: 18,
+      accuracy: 28,
+      dexterity: 10,
+      absorption: 2,
+      damage: 5,
+      attackSndIndex: 0,
+      projectileImage: 0,
+      projectileSndIndex: 0,
+      rangedAcc: 0,
+      rangedDam: 0,
+      specialAttack1: 0,
+      projectileAttackType: 0,
+      gold: 30,
+      ore: 2,
+      nuore: 1,
+      experience: 55,
+      idleMode: 'pingPong',
+      immobile: false,
+      translucent: false,
+      immunityBitmask: 0,
+      resistanceBitmask: 0,
+    };
+    const picked: ExtractedEnemyRecord[] = [];
+    for (let i = 0; i < Math.max(1, Math.min(4, enemyCount)); i += 1) {
+      picked.push(pool[i % Math.max(1, pool.length)] ?? fallbackEnemy);
+    }
+
+    let encounter = startCombatEncounter({
+      party: this.party.value,
+      enemyRecords: picked,
+      difficulty: this.settings.value.difficulty,
+    });
+    let party = this.party.value;
+    // Advance any enemy turns that precede the first hero turn
+    let guard = 0;
+    while (encounter.status === 'active' && guard < 8) {
+      const turn = getActiveTurn(encounter);
+      if (!turn || turn.side === 'hero') break;
+      guard += 1;
+      const res = executeEnemyTurn(encounter, party);
+      encounter = res.state;
+      party = res.party;
+    }
+
+    this.party.value = party;
+    this.activeCombat.value = encounter;
+    void this.playContextualMusic('combat', this.activeBook.value, 250);
+    this.statusLog.value = `Combat started against ${picked.map((e) => e.name).join(', ')}!`;
+  }
+
+  performCombatAction(action: HeroCombatAction): void {
+    const current = this.activeCombat.value;
+    if (!current || current.status !== 'active') return;
+    let res = executeHeroAction(current, this.party.value, action);
+    let encounter = res.state;
+    let party = res.party;
+
+    let guard = 0;
+    while (encounter.status === 'active' && guard < 12) {
+      const turn = getActiveTurn(encounter);
+      if (!turn || turn.side === 'hero') break;
+      guard += 1;
+      res = executeEnemyTurn(encounter, party);
+      encounter = res.state;
+      party = res.party;
+    }
+
+    this.party.value = party;
+    this.activeCombat.value = encounter;
+    if (action.type === 'spell') {
+      this.spawnDemoSpellLight();
+    } else {
+      this.playSemanticSfx('step');
+    }
+  }
+
+  performQuickRepeatRound(): void {
+    const current = this.activeCombat.value;
+    if (!current || current.status !== 'active') return;
+    let res = quickRepeatRound(current, this.party.value);
+    let encounter = res.state;
+    let party = res.party;
+
+    let guard = 0;
+    while (encounter.status === 'active' && guard < 12) {
+      const turn = getActiveTurn(encounter);
+      if (!turn || turn.side === 'hero') break;
+      guard += 1;
+      res = executeEnemyTurn(encounter, party);
+      encounter = res.state;
+      party = res.party;
+    }
+
+    this.party.value = party;
+    this.activeCombat.value = encounter;
+  }
+
+  openCombatLootChest(method: ChestOpenMethod, actorHeroIndex: number): void {
+    const current = this.activeCombat.value;
+    if (!current) return;
+    const res = resolveLootChest(current, this.party.value, method, actorHeroIndex);
+    this.party.value = res.party;
+    this.activeCombat.value = res.state;
+    this.playSemanticSfx('chest');
+    this.statusLog.value = res.message;
+  }
+
+  closeCombat(): void {
+    const current = this.activeCombat.value;
+    if (current?.status === 'defeat') {
+      this.party.value = {
+        ...this.party.value,
+        heroes: this.party.value.heroes.map((h) => ({
+          ...h,
+          hp: Math.max(1, Math.round(h.maxHp * 0.5)),
+          statuses: [],
+        })),
+      };
+      this.statusLog.value = 'Recovered in Saccate after defeat.';
+    }
+    this.activeCombat.value = null;
+    const mood = moodForMap(this.lightingProfile.value, this.mapId.value);
+    void this.playContextualMusic(mood, this.activeBook.value, 250);
+  }
+
+  addAutomapPin(label: string): void {
+    const clean = label.trim();
+    if (!clean) return;
+    const p = this.pose.value;
+    const pin = {
+      id: `pin-${Date.now()}-${Math.floor(Math.random() * 1000)}`,
+      mapId: this.mapId.value,
+      x: p.x,
+      y: p.y,
+      label: clean,
+    };
+    this.worldProgress.value = {
+      ...this.worldProgress.value,
+      mapPins: [...this.worldProgress.value.mapPins, pin],
+    };
+    this.statusLog.value = `Pinned "${clean}" at (${p.x}, ${p.y}).`;
+  }
+
+  removeAutomapPin(pinId: string): void {
+    this.worldProgress.value = {
+      ...this.worldProgress.value,
+      mapPins: this.worldProgress.value.mapPins.filter((pin) => pin.id !== pinId),
+    };
+  }
+
+  async playBook1Prologue(): Promise<void> {
+    this.activeBook.value = 'book1';
+    this.activeCutscene.value = BOOK1_PROLOGUE_SCRIPT;
+    this.screen.value = 'cutscene';
+    await this.unlockAudio();
+    await this.playContextualMusic('cutscene', 'book1', 250);
+    this.syncDomTelemetry();
+  }
+
+  async triggerBook1Victory(): Promise<PartyChronicle> {
+    const chronicle = generateBook1Chronicle(
+      this.party.value,
+      this.worldProgress.value,
+      this.settings.value.difficulty,
+      this.playTimeSeconds,
+    );
+    await this.saveManager.saveChronicle(chronicle);
+    await this.refreshChronicles();
+    this.activeModal.value = null;
+    this.activeCombat.value = null;
+    this.activeCutscene.value = BOOK1_EPILOGUE_SCRIPT;
+    this.screen.value = 'cutscene';
+    this.statusLog.value = 'Book I Completed! Party Chronicle archived for Book II.';
+    await this.playContextualMusic('cutscene', 'book1', 250);
+    this.syncDomTelemetry();
+    return chronicle;
   }
 
   private populateInitialEntities(
@@ -640,8 +874,13 @@ export class GameRuntime {
   }
 
   async finishCutscene(): Promise<void> {
+    const scriptId = this.activeCutscene.value?.id;
     const book = this.activeCutscene.value?.book ?? this.activeBook.value;
     this.activeCutscene.value = null;
+    if (scriptId === 'book1:epilogue') {
+      await this.returnToTome();
+      return;
+    }
     await this.launchBook(book);
   }
 
@@ -1282,6 +1521,12 @@ export class GameRuntime {
       } else {
         this.statusLog.value = 'This ore vein is depleted.';
       }
+      return;
+    }
+
+    const npcAhead = this.worldSpawner.findNpcAt(map.mapId, tx, ty);
+    if (npcAhead) {
+      this.openNpcDialogue(npcAhead.npcId);
       return;
     }
 
