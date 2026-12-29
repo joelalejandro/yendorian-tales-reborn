@@ -157,6 +157,10 @@ export class GameRuntime {
   private loadedAtlasBook: BookId | null = null;
   private currentMap: LoadedWorldMap | null = null;
   private activeChronicle: PartyChronicle | null = null;
+  private readonly interactiveBillboards = new Map<
+    string,
+    { kind: 'npc' | 'monster'; npcId: string; label: string }
+  >();
 
   private rafId = 0;
   private lastFrameTime = 0;
@@ -793,8 +797,23 @@ export class GameRuntime {
         ];
 
     const narrowEnemies = enemies.filter((e) => e.spriteCategory === 2);
-    const pool = isTownArea && narrowEnemies.length > 0 ? narrowEnemies : enemies;
+    const townKeywords = ['HALFLING', 'ELF', 'GUARD', 'WIZARD', 'FIGHTER', 'QUEEN', 'KING', 'PRIEST', 'MAGE'];
+    const townFriendlyPool = narrowEnemies.filter((e) => {
+      const upper = e.name.toUpperCase();
+      return !upper.includes('DARK') && !upper.includes('EVIL') && townKeywords.some((kw) => upper.includes(kw));
+    });
+    const earlyStageMonsters = [...enemies]
+      .filter((e) => e.health > 0 && e.health <= 75)
+      .sort((a, b) => a.health - b.health);
+    const pool = isTownArea
+      ? townFriendlyPool.length > 0
+        ? townFriendlyPool
+        : narrowEnemies
+      : earlyStageMonsters.length > 0
+        ? earlyStageMonsters
+        : enemies;
 
+    this.interactiveBillboards.clear();
     let placedCount = 0;
     for (const pos of candidates) {
       if (pos.x < 0 || pos.y < 0 || pos.x >= map.width || pos.y >= map.height) continue;
@@ -813,6 +832,11 @@ export class GameRuntime {
           idleMode: 'static',
           height: 1.55,
         });
+        this.interactiveBillboards.set(`${pos.x},${pos.y}`, {
+          kind: 'npc',
+          npcId: placedCount === 0 ? 'dewey' : 'governor_saccate',
+          label: placedCount === 0 ? 'Dewey' : 'Governor of Saccate',
+        });
       } else if (pool.length > 0) {
         const enemy = pool[placedCount % pool.length]!;
         const atlasAlias =
@@ -823,12 +847,17 @@ export class GameRuntime {
           gridX: pos.x,
           gridY: pos.y,
           spriteId: `${atlasAlias}:${enemy.startFrameOffset}`,
-          frameCount: 10,
-          idleMode: map.book === 'book1' ? 'static' : enemy.idleMode,
+          frameCount: isTownArea ? 1 : 10,
+          idleMode: map.book === 'book1' || isTownArea ? 'static' : enemy.idleMode,
           idleFps: 1.5,
-          scale: isTownArea ? 0.58 : 0.72,
+          scale: isTownArea ? 0.56 : 0.72,
           translucent: enemy.translucent,
           height: isTownArea ? 1.5 : 1.65,
+        });
+        this.interactiveBillboards.set(`${pos.x},${pos.y}`, {
+          kind: isTownArea ? 'npc' : 'monster',
+          npcId: map.book === 'book2' ? 'governor_port_hope' : 'dewey',
+          label: isTownArea ? 'Town Citizen' : enemy.name,
         });
       } else {
         specs.push({
@@ -1570,6 +1599,36 @@ export class GameRuntime {
       } else {
         this.statusLog.value = 'This ore vein is depleted.';
       }
+      return;
+    }
+
+    const billboardAhead = this.interactiveBillboards.get(`${tx},${ty}`);
+    if (billboardAhead) {
+      if (billboardAhead.kind === 'npc') {
+        this.openNpcDialogue(billboardAhead.npcId);
+      } else {
+        this.startBook1Combat(1);
+      }
+      return;
+    }
+
+    if (target.portal) {
+      const dest = target.portal;
+      const targetBook = dest.targetMapId.startsWith('book2')
+        ? 'book2'
+        : dest.targetMapId.startsWith('book3')
+          ? 'book3'
+          : 'book1';
+      void this.launchBook(
+        targetBook,
+        dest.targetMapId,
+        {
+          x: dest.targetX,
+          y: dest.targetY,
+          facing: dest.targetFacing ?? cur.facing,
+        },
+        { preserveProgress: true, autosaveTransition: true },
+      );
       return;
     }
 

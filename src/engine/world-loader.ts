@@ -537,6 +537,17 @@ async function loadBook23Map(
     };
   };
 
+  const BOOK23_DOOR_WALL_IDS = new Set([8, 44, 46, 59, 61, 66]);
+  const doorStateMap = new Map<string, { open: boolean; locked: boolean; texId: number }>();
+  const chestStateMap = new Map<string, { id: number; opened: boolean }>();
+
+  for (const sc of mapJson.specialCells ?? []) {
+    if (sc.x < 0 || sc.y < 0 || sc.x >= width || sc.y >= height) continue;
+    if ((sc.flags & 0x0800) !== 0) {
+      chestStateMap.set(cellCoordKey(sc.x, sc.y), { id: 10000 + sc.param, opened: false });
+    }
+  }
+
   const cellCache = new Map<number, UnifiedCell>();
 
   const getCell = (x: number, y: number): UnifiedCell => {
@@ -554,25 +565,57 @@ async function loadBook23Map(
     const rawWall = ck?.wall ?? cellKindId;
     const rawFloor = ck?.floor ?? cellKindId;
     const rawCeil = ck?.ceiling ?? 0;
-    const wallTexId = rawWall > 0 ? rawWall - 1 : 0;
+    const wallTexId = rawWall;
     const floorTexId = rawFloor;
     const ceilingTexId = rawCeil;
     const hasCeiling = rawCeil > 0;
-    const portal = portalMap.get(cellCoordKey(ix, iy));
+    const key = cellCoordKey(ix, iy);
+    const portal = portalMap.get(key);
+    const chest = chestStateMap.get(key);
+
+    const isDoorWall = isWall && BOOK23_DOOR_WALL_IDS.has(wallTexId);
+    let doorState = doorStateMap.get(key);
+    if (isDoorWall && !doorState) {
+      doorState = { open: false, locked: false, texId: wallTexId };
+      doorStateMap.set(key, doorState);
+    }
 
     const built: UnifiedCell = {
-      kind: portal ? 'portal' : isWall ? 'wall' : 'grass',
-      passable: portal ? true : !isWall,
+      kind: portal
+        ? 'portal'
+        : doorState
+          ? 'door'
+          : chest && !isWall
+            ? 'chest'
+            : isWall
+              ? 'wall'
+              : 'grass',
+      passable: portal ? true : doorState ? doorState.open : !isWall,
       water: false,
       ceiling: hasCeiling,
       wallTexId,
       floorTexId,
       ceilingTexId,
+      ...(doorState
+        ? {
+            door: {
+              open: doorState.open,
+              locked: doorState.locked,
+              facing: 0 as Facing,
+              texId: doorState.texId,
+            },
+          }
+        : {}),
+      ...(chest && !isWall ? { chest: { ...chest } } : {}),
       ...(portal ? { portal, shimmer: 'portal' as const } : {}),
       rawFlags,
     };
     cellCache.set(idx, built);
     return built;
+  };
+
+  const invalidateCell = (x: number, y: number): void => {
+    cellCache.delete(y * width + x);
   };
 
   const preferredSpawn: GridPose =
@@ -591,11 +634,54 @@ async function loadBook23Map(
     spawn,
     getCell,
     getBlockInfo,
-    setDoorOpen: () => false,
-    openChest: () => null,
+    setDoorOpen: (x, y, open) => {
+      const key = cellCoordKey(x, y);
+      // Ensure cell is inspected first so doorStateMap is populated
+      getCell(x, y);
+      const d = doorStateMap.get(key);
+      if (!d) return false;
+      d.open = open;
+      d.locked = false;
+      invalidateCell(x, y);
+      return true;
+    },
+    openChest: (x, y) => {
+      const ch = chestStateMap.get(cellCoordKey(x, y));
+      if (!ch || ch.opened) return null;
+      ch.opened = true;
+      invalidateCell(x, y);
+      return ch.id;
+    },
     repairRail: () => false,
     depleteVein: () => null,
-    applyWorldProgress: () => undefined,
+    applyWorldProgress: (progress) => {
+      for (const doorKey of progress.unlockedDoorKeys) {
+        const prefix = `${mapEntry.id}:`;
+        if (doorKey.startsWith(prefix)) {
+          const [xs, ys] = doorKey.slice(prefix.length).split(',');
+          const x = Number.parseInt(xs ?? '', 10);
+          const y = Number.parseInt(ys ?? '', 10);
+          if (Number.isFinite(x) && Number.isFinite(y)) {
+            getCell(x, y);
+            const d = doorStateMap.get(cellCoordKey(x, y));
+            if (d) {
+              d.open = true;
+              d.locked = false;
+              invalidateCell(x, y);
+            }
+          }
+        }
+      }
+      for (const [k, ch] of chestStateMap) {
+        if (progress.openedChestIds.includes(ch.id)) {
+          ch.opened = true;
+          const [xs, ys] = k.split(',');
+          const x = Number.parseInt(xs ?? '', 10);
+          const y = Number.parseInt(ys ?? '', 10);
+          if (Number.isFinite(x) && Number.isFinite(y)) invalidateCell(x, y);
+        }
+      }
+    },
   };
 }
 
