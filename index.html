@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0d0b08" />
+    <meta
+      name="description"
+      content="Yendorian Tales Reborn — Unified WebGL2 first-person dungeon & world crawler engine for SW Games' 1994–1997 MS-DOS CRPG trilogy."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230d0b08'/%3E%3Cpath d='M8 7h4l4 8 4-8h4l-6 11v7h-4v-7z' fill='%23e6b85c'/%3E%3C/svg%3E"
+    />
+    <title>Yendorian Tales Reborn</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --yt-bg: #0d0b08;
+        --yt-surface: rgba(20, 16, 12, 0.86);
+        --yt-surface-hover: rgba(38, 30, 22, 0.94);
+        --yt-border: #8c734b;
+        --yt-text: #f0e6cc;
+        --yt-text-muted: #c7b999;
+        --yt-accent: #e6b85c;
+        --yt-danger-bg: rgba(56, 16, 14, 0.94);
+        --yt-danger-border: #d96b52;
+        --target-size: 24px;
+        accent-color: var(--yt-accent);
+        background-color: var(--yt-bg);
+        color: var(--yt-text);
+        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        line-height: 1.45;
+      }
+
+      @media (pointer: coarse) {
+        :root {
+          --target-size: 44px;
+        }
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        inline-size: 100vw;
+        inline-size: 100dvw;
+        block-size: 100vh;
+        block-size: 100dvh;
+        background-color: var(--yt-bg);
+        color: var(--yt-text);
+        overflow-wrap: break-word;
+      }
+
+      .viewport-stage {
+        position: relative;
+        display: grid;
+        place-items: center;
+        inline-size: 100%;
+        block-size: 100%;
+        background-color: var(--yt-bg);
+        overflow: hidden;
+      }
+
+      #game-canvas {
+        display: block;
+        inline-size: 100%;
+        block-size: 100%;
+        image-rendering: crisp-edges;
+        image-rendering: pixelated;
+        touch-action: none;
+        background-color: var(--yt-bg);
+      }
+
+      #app {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: max(0.75rem, env(safe-area-inset-top, 0px))
+          max(0.75rem, env(safe-area-inset-right, 0px))
+          max(0.75rem, env(safe-area-inset-bottom, 0px))
+          max(0.75rem, env(safe-area-inset-left, 0px));
+      }
+
+      .hud-banner,
+      .stage-fallback {
+        pointer-events: auto;
+        border: 1px solid var(--yt-border);
+        border-radius: 6px;
+        background: var(--yt-surface);
+        color: var(--yt-text);
+        padding: 0.625rem 0.875rem;
+      }
+
+      .hud-banner {
+        align-self: flex-start;
+        max-inline-size: min(26rem, 100%);
+      }
+
+      .hud-banner h1 {
+        margin: 0;
+        font-size: clamp(1rem, 0.9rem + 0.6vw, 1.35rem);
+        letter-spacing: 0.03em;
+        color: var(--yt-accent);
+        text-wrap: balance;
+      }
+
+      .hud-subtitle {
+        margin: 0.2rem 0 0;
+        font-size: 0.875rem;
+        color: var(--yt-text-muted);
+      }
+
+      .hud-status-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.5rem 0.75rem;
+        margin-top: 0.35rem;
+      }
+
+      .hud-status {
+        margin: 0;
+        font-size: 0.8125rem;
+        color: var(--yt-text);
+      }
+
+      .hud-toggle {
+        min-block-size: var(--target-size);
+        min-inline-size: var(--target-size);
+        padding: 0.2rem 0.6rem;
+        border: 1px solid var(--yt-border);
+        border-radius: 4px;
+        background: transparent;
+        color: var(--yt-text);
+        font: inherit;
+        font-size: 0.75rem;
+        cursor: pointer;
+        transition: background-color 120ms ease, border-color 120ms ease;
+      }
+
+      .hud-toggle:hover {
+        background: var(--yt-surface-hover);
+        border-color: var(--yt-accent);
+      }
+
+      .stage-fallback {
+        margin: auto;
+        max-inline-size: min(32rem, calc(100% - 1.5rem));
+        border-color: var(--yt-danger-border);
+        background: var(--yt-danger-bg);
+      }
+
+      .stage-fallback h2 {
+        margin: 0 0 0.35rem;
+        font-size: 1.125rem;
+        text-wrap: balance;
+      }
+
+      .stage-fallback p {
+        margin: 0;
+        font-size: 0.9375rem;
+        text-wrap: pretty;
+      }
+
+      :where(a:any-link, button, input, select, textarea, [tabindex]):focus-visible {
+        outline: 2px solid var(--yt-accent);
+        outline-offset: 2px;
+      }
+
+      @media (forced-colors: active) {
+        .hud-banner,
+        .stage-fallback,
+        .hud-toggle {
+          border: 1px solid CanvasText;
+        }
+
+        :where(a:any-link, button, input, select, textarea, [tabindex]):focus-visible {
+          outline: 2px solid Highlight;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main id="game-stage" class="viewport-stage" data-testid="world-viewport">
+      <canvas
+        id="game-canvas"
+        data-testid="game-canvas"
+        role="img"
+        aria-label="Yendorian Tales 3D first-person viewport"
+      >
+        <p>Yendorian Tales Reborn requires a browser with WebGL2 enabled.</p>
+      </canvas>
+      <noscript>
+        <div class="stage-fallback" role="alert">
+          <h2>JavaScript Required</h2>
+          <p>
+            Yendorian Tales Reborn runs entirely in your browser using WebGL2
+            and JavaScript. Please enable JavaScript to continue.
+          </p>
+        </div>
+      </noscript>
+    </main>
+    <div id="app"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

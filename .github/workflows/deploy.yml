@@ -1,0 +1,139 @@
+name: Build, Test & Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Unit tests (Vitest)
+        run: npm test
+
+      - name: Build production bundle
+        run: npm run build
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: WebGL2 preview smoke check
+        run: |
+          node --input-type=module -e "
+            import { spawn } from 'node:child_process';
+            import { chromium } from '@playwright/test';
+
+            const url = 'http://127.0.0.1:4173';
+            const server = spawn(
+              'npm',
+              ['run', 'preview', '--', '--host', '127.0.0.1', '--port', '4173', '--strictPort'],
+              { stdio: 'inherit', detached: true },
+            );
+
+            async function waitForServer(timeoutMs = 30_000) {
+              const deadline = Date.now() + timeoutMs;
+              while (Date.now() < deadline) {
+                try {
+                  const res = await fetch(url);
+                  if (res.ok) return;
+                } catch {}
+                await new Promise((r) => setTimeout(r, 250));
+              }
+              throw new Error('Preview server did not become ready within 30s');
+            }
+
+            const errors = [];
+            let browser;
+            try {
+              await waitForServer();
+              browser = await chromium.launch({
+                headless: true,
+                args: [
+                  '--use-gl=angle',
+                  '--use-angle=swiftshader',
+                  '--enable-unsafe-swiftshader',
+                  '--ignore-gpu-blocklist',
+                ],
+              });
+              const page = await browser.newPage({ viewport: { width: 1280, height: 720 } });
+              page.on('pageerror', (err) => errors.push('pageerror: ' + err.message));
+              page.on('console', (msg) => {
+                if (msg.type() === 'error') errors.push('console.error: ' + msg.text());
+              });
+              await page.goto(url, { waitUntil: 'networkidle' });
+              await page.waitForSelector('#game-canvas[data-webgl-ready=\"true\"]', { timeout: 15_000 });
+              const result = await page.evaluate(() => {
+                const canvas = document.getElementById('game-canvas');
+                const h1 = document.querySelector('#app h1');
+                if (!(canvas instanceof HTMLCanvasElement)) return { ok: false, reason: 'missing canvas' };
+                const rect = canvas.getBoundingClientRect();
+                const gl = canvas.getContext('webgl2');
+                return {
+                  ok: Boolean(gl) && rect.width > 0 && rect.height > 0 && canvas.width > 0 && canvas.height > 0 && Boolean(h1?.textContent?.trim()),
+                  width: rect.width,
+                  height: rect.height,
+                  drawingWidth: canvas.width,
+                  drawingHeight: canvas.height,
+                  hasWebGL2: Boolean(gl),
+                  heading: h1?.textContent?.trim() ?? '',
+                };
+              });
+              console.log('WebGL2 smoke result:', result);
+              if (!result.ok) throw new Error('WebGL2 smoke check failed: ' + JSON.stringify(result));
+              if (errors.length > 0) throw new Error('Runtime errors detected: ' + errors.join('; '));
+            } finally {
+              await browser?.close();
+              if (server.pid) {
+                try {
+                  process.kill(-server.pid, 'SIGTERM');
+                } catch {}
+              }
+            }
+          "
+
+      - name: Run Playwright E2E suite (if present)
+        run: npx playwright test --pass-with-no-tests
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+  deploy:
+    needs: build-and-test
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
