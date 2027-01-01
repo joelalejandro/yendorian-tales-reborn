@@ -23,6 +23,8 @@ import {
 export interface LoadedWorldMap extends UnifiedWorldMap {
   readonly label: string;
   readonly spawn: GridPose;
+  getNpcAt?(x: number, y: number): number | null;
+  getObjectPropAt?(x: number, y: number): { picIndex: number; objId: number } | null;
   setDoorOpen(x: number, y: number, open: boolean): boolean;
   openChest(x: number, y: number): number | null;
   repairRail(x: number, y: number): boolean;
@@ -455,6 +457,16 @@ interface Book23WorldTablesJson {
       readonly ceiling?: number;
     }
   >;
+  readonly objectKinds?: Record<
+    string,
+    {
+      readonly id?: number;
+      readonly picN?: number;
+      readonly picE?: number;
+      readonly picS?: number;
+      readonly picW?: number;
+    }
+  >;
   readonly teleports?: ReadonlyArray<{
     readonly id: number;
     readonly destX: number;
@@ -487,6 +499,7 @@ async function loadBook23Map(
   const binView = new DataView(binBuf);
 
   let cellKinds: Book23WorldTablesJson['cellKinds'] = {};
+  let objectKinds: NonNullable<Book23WorldTablesJson['objectKinds']> = {};
   let teleports: NonNullable<Book23WorldTablesJson['teleports']> = [];
   const wtPath = bookManifest.dataPaths['worldTables'];
   if (wtPath) {
@@ -494,6 +507,7 @@ async function loadBook23Map(
     if (wtRes.ok) {
       const wtJson = (await wtRes.json()) as Book23WorldTablesJson;
       cellKinds = wtJson.cellKinds ?? {};
+      objectKinds = wtJson.objectKinds ?? {};
       teleports = wtJson.teleports ?? [];
     }
   }
@@ -508,7 +522,9 @@ async function loadBook23Map(
   const bookTracks = manifest.audio.cmf.filter((t) => t.book === book);
 
   const portalMap = new Map<string, PortalTarget>();
+  const npcMap = new Map<string, number>();
   for (const sc of mapJson.specialCells ?? []) {
+    if (sc.x < 0 || sc.y < 0 || sc.x >= width || sc.y >= height) continue;
     if ((sc.flags & 0x8000) !== 0) {
       const tp = teleports[sc.param] ?? teleports[0];
       if (tp && tp.destX >= 0 && tp.destX < width && tp.destY >= 0 && tp.destY < height) {
@@ -519,6 +535,9 @@ async function loadBook23Map(
           targetFacing: 0,
         });
       }
+    }
+    if ((sc.flags & 0x1000) !== 0 && sc.param > 0) {
+      npcMap.set(cellCoordKey(sc.x, sc.y), sc.param);
     }
   }
 
@@ -620,8 +639,8 @@ async function loadBook23Map(
 
   const preferredSpawn: GridPose =
     book === 'book3'
-      ? { x: 452, y: 32, facing: 1 }
-      : { x: 172, y: 40, facing: 1 };
+      ? { x: 476, y: 35, facing: 3 }
+      : { x: 173, y: 36, facing: 3 };
   const spawn = findSafeSpawn(width, height, getCell, preferredSpawn);
 
   return {
@@ -634,6 +653,19 @@ async function loadBook23Map(
     spawn,
     getCell,
     getBlockInfo,
+    getNpcAt: (x, y) => npcMap.get(cellCoordKey(x, y)) ?? null,
+    getObjectPropAt: (x, y) => {
+      if (x < 0 || y < 0 || x >= width || y >= height) return null;
+      const byteOff = (y * width + x) * 4 + 2;
+      if (byteOff + 2 > binBuf.byteLength) return null;
+      const objRaw = binView.getUint16(byteOff, true);
+      const objId = objRaw & 0x0fff;
+      if (objId === 0) return null;
+      const ok = objectKinds[String(objId)];
+      const picIndex = ok?.picS ?? ok?.picN ?? 0;
+      if (picIndex < 8) return null;
+      return { picIndex, objId };
+    },
     setDoorOpen: (x, y, open) => {
       const key = cellCoordKey(x, y);
       // Ensure cell is inspected first so doorStateMap is populated

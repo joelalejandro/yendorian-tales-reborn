@@ -34,11 +34,11 @@ export interface WorldMonsterGroup {
 }
 
 export const BOOK1_CANONICAL_NPCS: readonly WorldNpcEntity[] = Object.freeze([
-  { id: 'npc-dewey', npcId: 'dewey', name: 'Dewey', townId: 'saccate', mapId: 'book1:town', x: 28, y: 16, spriteId: 'cat2_monsters_narrow:0' },
-  { id: 'npc-governor-saccate', npcId: 'governor_saccate', name: 'Governor of Saccate', townId: 'saccate', mapId: 'book1:town', x: 32, y: 16, spriteId: 'cat2_monsters_narrow:10' },
-  { id: 'npc-lynn', npcId: 'lynn', name: 'Lynn the Seer', townId: 'saccate', mapId: 'book1:town', x: 26, y: 20, spriteId: 'cat2_monsters_narrow:20' },
-  { id: 'npc-mining-clerk', npcId: 'mining_store', name: 'Mining Company Clerk', townId: 'saccate', mapId: 'book1:town', x: 34, y: 20, spriteId: 'cat2_monsters_narrow:30' },
-  { id: 'npc-tavern-keeper', npcId: 'tavern_keeper', name: 'Saccate Tavern Keeper', townId: 'saccate', mapId: 'book1:town', x: 24, y: 18, spriteId: 'cat2_monsters_narrow:40' },
+  { id: 'npc-dewey', npcId: 'dewey', name: 'Dewey', townId: 'saccate', mapId: 'book1:town', x: 26, y: 57, spriteId: 'cat2_monsters_narrow:0' },
+  { id: 'npc-governor-saccate', npcId: 'governor_saccate', name: 'Governor of Saccate', townId: 'saccate', mapId: 'book1:town', x: 24, y: 55, spriteId: 'cat2_monsters_narrow:10' },
+  { id: 'npc-lynn', npcId: 'lynn', name: 'Lynn the Seer', townId: 'saccate', mapId: 'book1:town', x: 28, y: 53, spriteId: 'cat2_monsters_narrow:20' },
+  { id: 'npc-mining-clerk', npcId: 'mining_store', name: 'Mining Company Clerk', townId: 'saccate', mapId: 'book1:town', x: 30, y: 55, spriteId: 'cat2_monsters_narrow:30' },
+  { id: 'npc-tavern-keeper', npcId: 'tavern_keeper', name: 'Saccate Tavern Keeper', townId: 'saccate', mapId: 'book1:town', x: 24, y: 53, spriteId: 'cat2_monsters_narrow:40' },
   { id: 'npc-bailey', npcId: 'bailey', name: 'Bailey', townId: 'thieves_town', mapId: 'book1:town', x: 196, y: 194, spriteId: 'cat2_monsters_narrow:50' },
   { id: 'npc-new-devon-gov', npcId: 'governor_new_devon', name: 'Governor of New Devon', townId: 'new_devon', mapId: 'book1:town', x: 90, y: 22, spriteId: 'cat2_monsters_narrow:10' },
   { id: 'npc-port-hope-gov', npcId: 'governor_port_hope', name: 'Governor of Port Hope', townId: 'port_hope', mapId: 'book1:town', x: 152, y: 22, spriteId: 'cat2_monsters_narrow:10' },

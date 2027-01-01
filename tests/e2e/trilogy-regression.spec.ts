@@ -37,8 +37,9 @@ test.describe('Phase 4 — Full Yendorian Tales Trilogy Carryover & Tyrants Stro
     });
     await expect(page.getByTestId('world-viewport')).toHaveAttribute('data-map-id', 'book3:world');
 
-    // 4. Verify Stronghold real-estate builder UI (buy parcel + collect tribute)
-    await page.getByTestId('hud-stronghold-btn').click();
+    // 4. Verify Stronghold real-estate builder UI via DOS System Menu plaque (buy parcel + collect tribute)
+    await page.getByTestId('hud-saves-btn').click();
+    await page.getByTestId('system-stronghold-btn').click();
     await expect(page.getByTestId('stronghold-panel')).toBeVisible();
     await page.getByTestId('stronghold-buy-parcel-btn').click();
     await expect(page.getByTestId('stronghold-status')).toContainText('Purchased Stronghold land parcel #1');

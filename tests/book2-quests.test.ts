@@ -103,4 +103,48 @@ describe('Task 3.2 — Chapter 2 105 NPCs, 928 Keywords, Linguistics, Conspiracy
     expect(ch2Chronicle.completedBook).toBe('book2');
     expect(ch2Chronicle.heroes).toHaveLength(4);
   });
+
+  it('enforces exact DOS 32-bit topic bitmasks and signed quest-flag preconditions on Port Hope Governor (yendor2-6.png)', () => {
+    const engine = loadDialogueEngine();
+    const initialWorld = createDefaultWorldProgress();
+
+    // First meeting with Governor (NPC #1): HELLO runs, sets flag 13, and shows ONLY BLACKWING, PORT HOPE, BYE
+    const started = engine.startSession(1, initialWorld);
+    expect(started).not.toBeNull();
+    expect(started!.session.portraitId).toBe(185);
+    expect(started!.session.text).toContain('THE GOVERNOR IS VERY CONCERNED ABOUT SOMETHING');
+    expect(started!.session.availableRules.map((r) => r.keyword.trim())).toEqual([
+      'BLACKWING',
+      'PORT HOPE',
+      'BYE',
+    ]);
+    expect(started!.world.questFlags['dos_flag_book2_13']).toBe(true);
+
+    // Selecting BLACKWING clears BLACKWING and unlocks NUORE + BATS
+    const blackwingRule = started!.session.availableRules.find(
+      (r) => r.keyword.trim() === 'BLACKWING',
+    )!;
+    const afterBlackwing = engine.stepSession(started!.session, blackwingRule.id, started!.world);
+    expect(afterBlackwing.session.text).toContain('LARGE QUANTITIES OF NUORE');
+    expect(afterBlackwing.session.availableRules.map((r) => r.keyword.trim())).toEqual([
+      'NUORE',
+      'BATS',
+      'PORT HOPE',
+      'BYE',
+    ]);
+
+    // Selecting BYE clears all topic bits ([65535, 65535]) and closes the conversation
+    const byeRule = afterBlackwing.session.availableRules.find((r) => r.keyword.trim() === 'BYE')!;
+    const afterBye = engine.stepSession(afterBlackwing.session, byeRule.id, afterBlackwing.world);
+    expect(afterBye.session.closed).toBe(true);
+
+    // Second meeting uses HELLO-2 because flag 13 is now set, while still hiding GNOMES/ELVES/HALFLINGS until flags 41/72/83 are earned
+    const secondVisit = engine.startSession(1, afterBye.world)!;
+    expect(secondVisit.session.text).toContain('GREAT DEAL OF SUCCESS ON YOUR QUEST');
+    expect(secondVisit.session.availableRules.map((r) => r.keyword.trim())).toEqual([
+      'BLACKWING',
+      'PORT HOPE',
+      'BYE',
+    ]);
+  });
 });

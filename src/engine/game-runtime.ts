@@ -172,7 +172,7 @@ export class GameRuntime {
   private activeChronicle: PartyChronicle | null = null;
   private readonly interactiveBillboards = new Map<
     string,
-    { kind: 'npc' | 'monster'; npcId: string; label: string }
+    { kind: 'npc' | 'monster'; npcId: string; dosNpcId?: number; label: string }
   >();
 
   private rafId = 0;
@@ -183,6 +183,13 @@ export class GameRuntime {
   private unsubInput: (() => void) | null = null;
   private mapLoadToken = 0;
   private reverbManualOverride: boolean | null = null;
+  private wildernessStepCount = 0;
+
+  private isSafeSettlementArea(map: LoadedWorldMap, x: number, y: number): boolean {
+    if (map.mapId === 'book1:town') return true;
+    const blockName = map.getBlockInfo?.(x, y)?.name ?? this.areaName.value;
+    return /Port Hope|Athaneum|Town of|Village|Saccate|Kylee|Stronghold|Pariah/i.test(blockName);
+  }
 
   async init(stageEl: HTMLElement, canvasEl: HTMLCanvasElement): Promise<void> {
     this.stageEl = stageEl;
@@ -595,7 +602,15 @@ export class GameRuntime {
     this.activeDialogueNpcId.value = npcId;
     this.activeBook23NpcId.value = book23NpcIndex;
     this.activeModal.value = 'dialogue';
-    this.statusLog.value = `Speaking with ${npcId}.`;
+    if (npcId.startsWith('dos_npc_')) {
+      this.statusLog.value =
+        this.activeBook.value === 'book2' && book23NpcIndex === 1
+          ? 'Speaking with the Governor of Port Hope.'
+          : 'You stop to converse.';
+    } else {
+      const label = npcId.replace(/_/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+      this.statusLog.value = `Speaking with ${label}.`;
+    }
   }
 
   openGamblingTable(): void {
@@ -814,125 +829,178 @@ export class GameRuntime {
           aheadCell.kind === 'chest'),
     );
 
-    // Place entities on nearby passable cells; if directly facing a door/chest/vein,
-    // keep the entire forward line-of-sight (+1 and +2) clear so narrow portrait viewports see the interactable.
-    const spawnBlock = map.getBlockInfo?.(spawn.x, spawn.y) ?? null;
-    const isTownArea =
-      map.mapId === 'book1:town' ||
-      spawnBlock?.lighting === 'town' ||
-      Boolean(spawnBlock?.name.toUpperCase().includes('PORT HOPE')) ||
-      Boolean(spawnBlock?.name.toUpperCase().includes('ATHANEUM'));
-
-    const perpX = -vec.dy;
-    const perpY = vec.dx;
-    const candidates: Array<{ x: number; y: number }> = facingInteractable
-      ? [
-          { x: spawn.x + perpX * 2, y: spawn.y + perpY * 2 },
-          { x: spawn.x - perpX * 2, y: spawn.y - perpY * 2 },
-          { x: spawn.x - vec.dx * 2, y: spawn.y - vec.dy * 2 },
-          { x: spawn.x - vec.dx, y: spawn.y - vec.dy },
-          { x: spawn.x + perpX, y: spawn.y + perpY },
-          { x: spawn.x - perpX, y: spawn.y - perpY },
-        ]
-      : [
-          { x: spawn.x + vec.dx * 3 + perpX, y: spawn.y + vec.dy * 3 + perpY },
-          { x: spawn.x + vec.dx * 3 - perpX, y: spawn.y + vec.dy * 3 - perpY },
-          { x: spawn.x + vec.dx * 2 + perpX, y: spawn.y + vec.dy * 2 + perpY },
-          { x: spawn.x + vec.dx * 2, y: spawn.y + vec.dy * 2 },
-          { x: spawn.x + perpX * 2, y: spawn.y + perpY * 2 },
-          { x: spawn.x - perpX * 2, y: spawn.y - perpY * 2 },
-        ];
-
-    const narrowEnemies = enemies.filter((e) => e.spriteCategory === 2);
-    const townKeywords = ['HALFLING', 'ELF', 'GUARD', 'WIZARD', 'FIGHTER', 'QUEEN', 'KING', 'PRIEST', 'MAGE'];
-    const townFriendlyPool = narrowEnemies.filter((e) => {
-      const upper = e.name.toUpperCase();
-      return !upper.includes('DARK') && !upper.includes('EVIL') && townKeywords.some((kw) => upper.includes(kw));
-    });
-    const earlyStageMonsters = [...enemies]
-      .filter((e) => e.health > 0 && e.health <= 75)
-      .sort((a, b) => a.health - b.health);
-    const pool = isTownArea
-      ? townFriendlyPool.length > 0
-        ? townFriendlyPool
-        : narrowEnemies
-      : earlyStageMonsters.length > 0
-        ? earlyStageMonsters
-        : enemies;
-
     this.interactiveBillboards.clear();
-    let placedCount = 0;
-    for (const pos of candidates) {
-      if (pos.x < 0 || pos.y < 0 || pos.x >= map.width || pos.y >= map.height) continue;
-      if (pos.x === spawn.x && pos.y === spawn.y) continue;
-      const cell = map.getCell(pos.x, pos.y);
-      if (!cell.passable) continue;
 
-      if (map.book === 'book1' && map.mapId === 'book1:town') {
-        specs.push({
-          id: `town-npc-${placedCount}`,
-          kind: 'npc',
-          gridX: pos.x,
-          gridY: pos.y,
-          spriteId: 'cat2_monsters_narrow:0',
-          frameCount: 1,
-          idleMode: 'static',
-          height: 1.55,
-        });
-        this.interactiveBillboards.set(`${pos.x},${pos.y}`, {
-          kind: 'npc',
-          npcId: placedCount === 0 ? 'dewey' : 'governor_saccate',
-          label: placedCount === 0 ? 'Dewey' : 'Governor of Saccate',
-        });
-      } else if (pool.length > 0) {
-        const enemy = pool[placedCount % pool.length]!;
-        const atlasAlias =
-          enemy.spriteCategory === 3 ? 'cat3_monsters_wide' : 'cat2_monsters_narrow';
-        specs.push({
-          id: `enemy-${enemy.index}-${placedCount}`,
-          kind: isTownArea ? 'npc' : 'monster',
-          gridX: pos.x,
-          gridY: pos.y,
-          spriteId: `${atlasAlias}:${enemy.startFrameOffset}`,
-          frameCount: isTownArea ? 1 : 10,
-          idleMode: map.book === 'book1' || isTownArea ? 'static' : enemy.idleMode,
-          idleFps: 1.5,
-          scale: isTownArea ? 0.56 : 0.72,
-          translucent: enemy.translucent,
-          height: isTownArea ? 1.5 : 1.65,
-        });
-        this.interactiveBillboards.set(`${pos.x},${pos.y}`, {
-          kind: isTownArea ? 'npc' : 'monster',
-          npcId: map.book === 'book2' ? 'governor_port_hope' : 'dewey',
-          label: isTownArea ? 'Town Citizen' : enemy.name,
-        });
-      } else {
-        specs.push({
-          id: `npc-${placedCount}`,
-          kind: 'npc',
-          gridX: pos.x,
-          gridY: pos.y,
-          spriteId: 'npc_0',
-          frameCount: 1,
-          idleMode: 'static',
-        });
+    // 1. Book II & Book III: render real extracted objectKinds props (trees, oak tables,
+    // barrels, beds, chests, and shop counters) directly from world.grid.bin!
+    if ((map.book === 'book2' || map.book === 'book3') && map.getObjectPropAt) {
+      const radius = 12;
+      for (let dy = -radius; dy <= radius; dy += 1) {
+        for (let dx = -radius; dx <= radius; dx += 1) {
+          if (dx === 0 && dy === 0) continue;
+          const gx = spawn.x + dx;
+          const gy = spawn.y + dy;
+          if (gx < 0 || gy < 0 || gx >= map.width || gy >= map.height) continue;
+          if (facingInteractable && gx === aheadX && gy === aheadY) continue;
+          const prop = map.getObjectPropAt(gx, gy);
+          if (!prop) continue;
+          const npcIdAtProp = map.getNpcAt?.(gx, gy) ?? null;
+          specs.push({
+            id: `prop-${gx}-${gy}`,
+            kind: npcIdAtProp ? 'npc' : 'prop',
+            gridX: gx,
+            gridY: gy,
+            spriteId: `cat1_walls:${prop.picIndex}`,
+            frameCount: 1,
+            idleMode: 'static',
+            scale: 0.92,
+            height: 1.55,
+          });
+          if (npcIdAtProp) {
+            this.interactiveBillboards.set(`${gx},${gy}`, {
+              kind: 'npc',
+              npcId: `dos_npc_${npcIdAtProp}`,
+              dosNpcId: npcIdAtProp,
+              label: `NPC #${npcIdAtProp}`,
+            });
+          }
+          if (specs.length >= 44) break;
+        }
+        if (specs.length >= 44) break;
       }
 
-      placedCount += 1;
-      if (placedCount >= 3) break;
+      // Outside safe towns (e.g. Blackwing Mine, Torchlight Mine, wilderness islands), also populate
+      // regional stage-appropriate animated monsters on nearby passable cells so they can be engaged spatially!
+      if (!this.isSafeSettlementArea(map, spawn.x, spawn.y) && enemies.length > 0) {
+        const perpX = -vec.dy;
+        const perpY = vec.dx;
+        const monsterSpots = facingInteractable
+          ? [
+              { x: spawn.x + perpX * 2, y: spawn.y + perpY * 2 },
+              { x: spawn.x - perpX * 2, y: spawn.y - perpY * 2 },
+            ]
+          : [
+              { x: spawn.x + vec.dx * 2, y: spawn.y + vec.dy * 2 },
+              { x: spawn.x + vec.dx * 3 + perpX, y: spawn.y + vec.dy * 3 + perpY },
+            ];
+        const stagePool = [...enemies]
+          .filter((e) => e.health > 0 && e.health <= 85)
+          .sort((a, b) => a.health - b.health);
+        const pool = stagePool.length > 0 ? stagePool : enemies;
+        let mIdx = 0;
+        for (const pos of monsterSpots) {
+          if (pos.x < 0 || pos.y < 0 || pos.x >= map.width || pos.y >= map.height) continue;
+          if (!map.getCell(pos.x, pos.y).passable) continue;
+          if (this.interactiveBillboards.has(`${pos.x},${pos.y}`)) continue;
+          const enemy = pool[(Math.abs(pos.x * 7 + pos.y * 13) + mIdx) % pool.length];
+          if (!enemy) continue;
+          const atlasAlias =
+            enemy.spriteCategory === 3 ? 'cat3_monsters_wide' : 'cat2_monsters_narrow';
+          specs.push({
+            id: `wild-enemy-${pos.x}-${pos.y}`,
+            kind: 'monster',
+            gridX: pos.x,
+            gridY: pos.y,
+            spriteId: `${atlasAlias}:${enemy.startFrameOffset}`,
+            frameCount: 10,
+            idleMode: enemy.idleMode,
+            scale: 0.78,
+            translucent: enemy.translucent,
+            height: 1.65,
+          });
+          this.interactiveBillboards.set(`${pos.x},${pos.y}`, {
+            kind: 'monster',
+            npcId: '',
+            label: enemy.name,
+          });
+          mIdx += 1;
+        }
+      }
+    } else if (map.book === 'book1' && map.mapId === 'book1:town') {
+      // Book I Towns: render canonical named Book I NPCs from WorldSpawner
+      for (const npc of this.worldSpawner.getNpcsForMap(map.mapId)) {
+        if (Math.abs(npc.x - spawn.x) <= 18 && Math.abs(npc.y - spawn.y) <= 18) {
+          specs.push({
+            id: npc.id,
+            kind: 'npc',
+            gridX: npc.x,
+            gridY: npc.y,
+            spriteId: npc.spriteId,
+            frameCount: 1,
+            idleMode: 'static',
+            height: 1.55,
+          });
+          this.interactiveBillboards.set(`${npc.x},${npc.y}`, {
+            kind: 'npc',
+            npcId: npc.npcId,
+            label: npc.name,
+          });
+        }
+      }
+    } else {
+      // Book I Overworld & Mines: place early-stage regional monsters on nearby passable cells
+      const perpX = -vec.dy;
+      const perpY = vec.dx;
+      const candidates: Array<{ x: number; y: number }> = facingInteractable
+        ? [
+            { x: spawn.x + perpX * 2, y: spawn.y + perpY * 2 },
+            { x: spawn.x - perpX * 2, y: spawn.y - perpY * 2 },
+            { x: spawn.x - vec.dx * 2, y: spawn.y - vec.dy * 2 },
+          ]
+        : [
+            { x: spawn.x + vec.dx * 3 + perpX, y: spawn.y + vec.dy * 3 + perpY },
+            { x: spawn.x + vec.dx * 2, y: spawn.y + vec.dy * 2 },
+            { x: spawn.x - perpX * 2, y: spawn.y - perpY * 2 },
+          ];
+      const earlyMonsters = [...enemies]
+        .filter((e) => e.health > 0 && e.health <= 60)
+        .sort((a, b) => a.health - b.health);
+      const pool = earlyMonsters.length > 0 ? earlyMonsters : enemies;
+      let placedCount = 0;
+      for (const pos of candidates) {
+        if (pos.x < 0 || pos.y < 0 || pos.x >= map.width || pos.y >= map.height) continue;
+        if (!map.getCell(pos.x, pos.y).passable) continue;
+        const enemy = pool[placedCount % Math.max(1, pool.length)];
+        if (enemy) {
+          const atlasAlias =
+            enemy.spriteCategory === 3 ? 'cat3_monsters_wide' : 'cat2_monsters_narrow';
+          specs.push({
+            id: `enemy-${enemy.index}-${placedCount}`,
+            kind: 'monster',
+            gridX: pos.x,
+            gridY: pos.y,
+            spriteId: `${atlasAlias}:${enemy.startFrameOffset}`,
+            frameCount: 10,
+            idleMode: 'static',
+            scale: 0.72,
+            translucent: enemy.translucent,
+            height: 1.65,
+          });
+          this.interactiveBillboards.set(`${pos.x},${pos.y}`, {
+            kind: 'monster',
+            npcId: '',
+            label: enemy.name,
+          });
+          placedCount += 1;
+        }
+      }
     }
 
-    // Guarantee at least 1 visible entity in the scene even in tight spawns (behind player if facing interactable)
+    // Guarantee at least 1 billboard entity in sparse test teleports (behind player if facing interactable)
     if (specs.length === 0) {
       const fbDir = facingInteractable ? -1 : 1;
+      const fx = Math.max(0, Math.min(map.width - 1, spawn.x + vec.dx * fbDir * 2));
+      const fy = Math.max(0, Math.min(map.height - 1, spawn.y + vec.dy * fbDir * 2));
+      const early = [...enemies].sort((a, b) => a.health - b.health)[0];
+      const atlas = early?.spriteCategory === 3 ? 'cat3_monsters_wide' : 'cat2_monsters_narrow';
       specs.push({
         id: 'fallback-entity-0',
         kind: map.mapId === 'book1:town' ? 'npc' : 'monster',
-        gridX: Math.max(0, Math.min(map.width - 1, spawn.x + vec.dx * fbDir)),
-        gridY: Math.max(0, Math.min(map.height - 1, spawn.y + vec.dy * fbDir)),
-        spriteId: 'cat2_monsters_narrow:0',
+        gridX: fx,
+        gridY: fy,
+        spriteId: early ? `${atlas}:${early.startFrameOffset}` : 'cat2_monsters_narrow:0',
         frameCount: 10,
-        idleMode: 'pingPong',
+        idleMode: map.book === 'book1' ? 'static' : (early?.idleMode ?? 'pingPong'),
       });
     }
 
@@ -1499,8 +1567,28 @@ export class GameRuntime {
       }
     }
 
+    // Stream surrounding 3D objectKinds props / NPCs around the new cell
+    if (map.book === 'book2' || map.book === 'book3' || map.mapId === 'book1:town') {
+      this.populateInitialEntities(map, { x: nx, y: ny, facing: cur.facing }, this.enemies.value);
+    }
+
+    // Authentic DOS spatial 0x1000 NPC encounter when stepping onto an NPC cell (e.g. Governor's table, shop counters)
+    const steppedDosNpc = map.getNpcAt?.(nx, ny) ?? null;
+    if (steppedDosNpc !== null) {
+      this.openNpcDialogue(`dos_npc_${steppedDosNpc}`, steppedDosNpc);
+      this.syncDomTelemetry();
+      return;
+    }
+    const steppedBook1Npc = this.worldSpawner.findNpcAt(map.mapId, nx, ny);
+    if (steppedBook1Npc) {
+      this.openNpcDialogue(steppedBook1Npc.npcId);
+      this.syncDomTelemetry();
+      return;
+    }
+
     // Trigger resolved portal transition if stepped onto a portal cell
     if (nextCell.portal) {
+      this.wildernessStepCount = 0;
       const target = nextCell.portal;
       const targetBook = target.targetMapId.startsWith('book2')
         ? 'book2'
@@ -1518,6 +1606,17 @@ export class GameRuntime {
         { preserveProgress: true, autosaveTransition: true },
       );
       return;
+    }
+
+    // Regional monster patrol encounter outside safe settlements (dungeons, mines, wilderness)
+    if (this.isSafeSettlementArea(map, nx, ny)) {
+      this.wildernessStepCount = 0;
+    } else if (!this.activeCombat.value && !this.activeModal.value) {
+      this.wildernessStepCount += 1;
+      if (this.wildernessStepCount >= 24) {
+        this.wildernessStepCount = 0;
+        this.startBook1Combat(1);
+      }
     }
 
     this.syncDomTelemetry();
@@ -1649,10 +1748,16 @@ export class GameRuntime {
       return;
     }
 
+    const dosNpcAhead = map.getNpcAt?.(tx, ty) ?? map.getNpcAt?.(cur.x, cur.y) ?? null;
+    if (dosNpcAhead !== null) {
+      this.openNpcDialogue(`dos_npc_${dosNpcAhead}`, dosNpcAhead);
+      return;
+    }
+
     const billboardAhead = this.interactiveBillboards.get(`${tx},${ty}`);
     if (billboardAhead) {
       if (billboardAhead.kind === 'npc') {
-        this.openNpcDialogue(billboardAhead.npcId);
+        this.openNpcDialogue(billboardAhead.npcId, billboardAhead.dosNpcId ?? 1);
       } else {
         this.startBook1Combat(1);
       }
@@ -1679,7 +1784,9 @@ export class GameRuntime {
       return;
     }
 
-    const npcAhead = this.worldSpawner.findNpcAt(map.mapId, tx, ty);
+    const npcAhead =
+      this.worldSpawner.findNpcAt(map.mapId, tx, ty) ??
+      this.worldSpawner.findNpcAt(map.mapId, cur.x, cur.y);
     if (npcAhead) {
       this.openNpcDialogue(npcAhead.npcId);
       return;

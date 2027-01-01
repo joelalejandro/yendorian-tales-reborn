@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 
-test.describe('Phase 3 — Chapter 2 Full Campaign, PartyChronicle Import & Cutscenes E2E', () => {
-  test('imports a Book I PartyChronicle into Chapter 2 Port Hope, plays voiced cutscene, explores & fights', async ({
+test.describe('Phase 3 — Chapter 2 Authentic Spatial Port Hope Governor, Bitmask Dialogue & Cutscenes E2E', () => {
+  test('imports a Book I PartyChronicle into Port Hope, walks through the 3D door to Governor (165,36), verifies progression-gated topics, and plays cutscene', async ({
     page,
   }) => {
     const errors: string[] = [];
@@ -17,43 +17,59 @@ test.describe('Phase 3 — Chapter 2 Full Campaign, PartyChronicle Import & Cuts
     await expect(page.getByTestId('chronicle-import-book2-btn').first()).toBeVisible();
     await page.getByTestId('chronicle-import-book2-btn').first().click();
 
-    // 2. Verify Chapter 2 Port Hope 3D world loaded with imported Level 2 party
+    // 2. Verify Chapter 2 Port Hope 3D world loaded at (173, 36) facing West without debug buttons
     await expect(page.getByTestId('app-shell')).toHaveAttribute('data-screen', 'world', {
       timeout: 15_000,
     });
     await expect(page.getByTestId('world-viewport')).toHaveAttribute('data-book', 'book2');
     await expect(page.getByTestId('world-viewport')).toHaveAttribute('data-map-id', 'book2:world');
+    await expect(page.getByTestId('hud-talk-btn')).toHaveCount(0);
+    await expect(page.getByTestId('hud-battle-btn')).toHaveCount(0);
 
-    // Open Inventory paperdoll and confirm Level 2 carryover veteran
-    await page.getByTestId('hud-inventory-btn').click();
-    await expect(page.getByTestId('party-paperdoll')).toContainText('Lv.2');
+    // Enable Classic Instant Step so grid walking in E2E is immediate and deterministic
+    await page.getByTestId('hud-settings-btn').click();
+    await page.getByTestId('setting-classic-step').check();
+    await page.getByTestId('settings-dialog-close').click();
+
+    // Click the active hero portrait to open the carved-stone Character Sheet (screen_03 layout)
+    await page.getByTestId('hud-hero-0').click();
+    await expect(page.getByTestId('party-paperdoll')).toBeVisible();
+    await expect(page.getByTestId('party-paperdoll')).toContainText('LEVEL');
+    await expect(page.getByTestId('party-paperdoll')).toContainText('2');
     await page.keyboard.press('Escape');
 
-    // 3. Converse with Port Hope Governor (real extracted NPC #1, portrait 185) & engage Chapter 2 battle
-    await page.getByTestId('hud-talk-btn').click();
+    // 3. Walk West from (173, 36) -> (172, 36), open the Governor's Hall door at (171, 36),
+    // and walk straight up to the Governor's oak table at (165, 36) (0x1000 spatial NPC cell)
+    await page.keyboard.press('KeyW'); // (172, 36)
+    await page.getByTestId('hud-interact-btn').click(); // Opens wooden door at (171, 36)
+    for (let step = 0; step < 7; step += 1) {
+      await page.keyboard.press('KeyW'); // (171,36) -> ... -> (165,36)
+    }
+
+    // 4. Verify 1:1 yendor2-6.png wood-and-rope DialogueModal: no NPC selector, exact 3 initial topics
     await expect(page.getByTestId('dialogue-panel')).toBeVisible();
     await expect(page.getByTestId('dialogue-panel')).toHaveAttribute('data-portrait-id', '185');
-    await expect(page.getByTestId('dialogue-transcript')).toContainText('GOVERNOR IS VERY CONCERNED');
+    await expect(page.getByTestId('dialogue-npc-select')).toHaveCount(0);
+    await expect(page.getByTestId('dialogue-transcript')).toContainText(
+      'GOVERNOR IS VERY CONCERNED',
+    );
+
+    const initialTopics = await page.locator('.dos-keyword-btn').allInnerTexts();
+    expect(initialTopics.map((t) => t.trim())).toEqual(['BLACKWING', 'PORT HOPE', 'BYE']);
+
+    // Selecting BLACKWING consumes BLACKWING and unlocks NUORE + BATS
     await page.getByTestId('dialogue-topic-blackwing').click();
-    await expect(page.getByTestId('dialogue-transcript')).toContainText('LARGE QUANTITIES OF NUORE');
-    await page.getByTestId('dialogue-close-btn').click();
+    await expect(page.getByTestId('dialogue-transcript')).toContainText(
+      'LARGE QUANTITIES OF NUORE',
+    );
+    const unlockedTopics = await page.locator('.dos-keyword-btn').allInnerTexts();
+    expect(unlockedTopics.map((t) => t.trim())).toEqual(['NUORE', 'BATS', 'PORT HOPE', 'BYE']);
 
-    await page.getByTestId('hud-battle-btn').click();
-    await expect(page.getByTestId('combat-overlay')).toBeVisible();
-    await page.getByTestId('combat-speed-instant').click();
-    for (let r = 0; r < 10; r += 1) {
-      const status = await page.getByTestId('combat-overlay').getAttribute('data-combat-status');
-      if (status !== 'active') break;
-      await page.getByTestId('combat-repeat-btn').click();
-    }
-    const chest = page.getByTestId('combat-loot-chest');
-    if (await chest.isVisible()) {
-      await page.getByTestId('chest-force-btn').click();
-    }
-    await page.getByTestId('combat-continue-btn').click();
-    await expect(page.getByTestId('combat-overlay')).toBeHidden();
+    // Selecting BYE clears the DOS topic bitmask to 0 and automatically closes the modal
+    await page.getByTestId('dialogue-topic-bye').click();
+    await expect(page.getByTestId('dialogue-panel')).toBeHidden();
 
-    // 4. Return to Tome and verify Chapter 2 voiced & subtitled intro cutscene
+    // 5. Return to Tome and verify Chapter 2 voiced & subtitled intro cutscene
     await page.getByTestId('return-to-tome-btn').click();
     await expect(page.getByTestId('tome-launcher')).toBeVisible();
     await page.getByTestId('cutscene-book2').click();

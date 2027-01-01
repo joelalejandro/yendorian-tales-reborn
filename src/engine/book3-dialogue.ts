@@ -6,6 +6,11 @@ import {
   type WorldProgressState,
 } from './types';
 import { appendJournalEntry } from './book1-quests';
+import {
+  startDosConversation,
+  stepDosConversation,
+  type DosConvoSessionState,
+} from './dos-convo-interpreter';
 
 export interface Book3NpcRecord {
   readonly id: number;
@@ -109,6 +114,42 @@ export class Book3DialogueEngine {
 
   getActiveNpcs(): readonly Book3NpcRecord[] {
     return this.npcsData.npcs.filter((n) => n.ruleCount > 0);
+  }
+
+  getNpcById(npcId: number): Book3NpcRecord | undefined {
+    return this.npcById.get(npcId);
+  }
+
+  startSession(
+    npcId: number,
+    world: WorldProgressState,
+  ): { session: DosConvoSessionState; world: WorldProgressState } | null {
+    const npc = this.npcById.get(npcId);
+    if (!npc || npc.ruleCount <= 0) return null;
+    return startDosConversation({
+      book: 'book3',
+      npc,
+      allRules: this.convosData.rules,
+      textLines: this.convosData.textLines,
+      world,
+    });
+  }
+
+  stepSession(
+    session: DosConvoSessionState,
+    ruleId: number,
+    world: WorldProgressState,
+  ): { session: DosConvoSessionState; world: WorldProgressState } {
+    const npc = this.npcById.get(session.npcId);
+    if (!npc) return { session, world };
+    return stepDosConversation({
+      session,
+      ruleId,
+      npc,
+      allRules: this.convosData.rules,
+      textLines: this.convosData.textLines,
+      world,
+    });
   }
 
   getTotalKeywordRuleCount(): number {

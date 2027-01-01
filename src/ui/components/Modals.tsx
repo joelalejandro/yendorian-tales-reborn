@@ -28,6 +28,7 @@ interface ModalDialogProps {
   titleId: string;
   title: string;
   closeTestId?: string;
+  bare?: boolean;
   onClose: () => void;
   children: ComponentChildren;
 }
@@ -38,10 +39,13 @@ function ModalDialog({
   titleId,
   title,
   closeTestId,
+  bare = false,
   onClose,
   children,
 }: ModalDialogProps) {
   const dialogRef = useRef<HTMLDialogElement | null>(null);
+  const openRef = useRef<boolean>(open);
+  openRef.current = open;
 
   useEffect(() => {
     const dialog = dialogRef.current;
@@ -56,28 +60,36 @@ function ModalDialog({
   return (
     <dialog
       ref={dialogRef}
-      class="yt-dialog"
+      class={`yt-dialog ${bare ? 'yt-dialog-bare' : ''}`}
       data-testid={testId}
       aria-labelledby={titleId}
       onClose={() => {
         if (dialogRef.current) {
           dialogRef.current.returnValue = '';
         }
-        onClose();
+        if (openRef.current) {
+          onClose();
+        }
       }}
     >
-      <header class="yt-dialog-header">
-        <h2 id={titleId}>{title}</h2>
-        <button
-          type="button"
-          class="yt-btn"
-          data-testid={closeTestId}
-          onClick={() => dialogRef.current?.close()}
-        >
-          Close
-        </button>
-      </header>
-      <div class="yt-dialog-body">{children}</div>
+      {bare ? (
+        <span id={titleId} class="sr-only">
+          {title}
+        </span>
+      ) : (
+        <header class="yt-dialog-header">
+          <h2 id={titleId}>{title}</h2>
+          <button
+            type="button"
+            class="yt-btn"
+            data-testid={closeTestId}
+            onClick={() => dialogRef.current?.close()}
+          >
+            Close
+          </button>
+        </header>
+      )}
+      <div class={bare ? 'yt-dialog-bare-body' : 'yt-dialog-body'}>{children}</div>
     </dialog>
   );
 }
@@ -164,15 +176,82 @@ export function Modals({ runtime }: ModalsProps) {
 
   return (
     <>
-      {/* 1. Save / Load Dialog */}
+      {/* 1. Save / Load & DOS System Menu Dialog */}
       <ModalDialog
         open={active === 'saves'}
         testId="save-dialog"
         titleId="save-dialog-title"
-        title="Saves &amp; Autosaves"
+        title="System Menu &amp; Saves"
         closeTestId="save-dialog-close"
         onClose={close}
       >
+        {runtime.screen.value === 'world' && (
+          <div class="dos-system-plaque" role="navigation" aria-label="DOS System Menu">
+            <button
+              type="button"
+              class="dos-stone-tab"
+              data-testid="system-charsheet-btn"
+              onClick={() => {
+                runtime.activeModal.value = 'inventory';
+              }}
+            >
+              CHARACTER SHEET
+            </button>
+            <button
+              type="button"
+              class="dos-stone-tab"
+              data-testid="system-automap-btn"
+              onClick={() => {
+                runtime.activeModal.value = 'map';
+              }}
+            >
+              AUTOMAP
+            </button>
+            <button
+              type="button"
+              class="dos-stone-tab"
+              data-testid="system-journal-btn"
+              onClick={() => {
+                runtime.activeModal.value = 'journal';
+              }}
+            >
+              JOURNAL
+            </button>
+            {runtime.activeBook.value === 'book3' && (
+              <button
+                type="button"
+                class="dos-stone-tab"
+                data-testid="system-stronghold-btn"
+                onClick={() => {
+                  runtime.activeModal.value = 'stronghold';
+                }}
+              >
+                STRONGHOLD
+              </button>
+            )}
+            <button
+              type="button"
+              class="dos-stone-tab"
+              data-testid="system-options-btn"
+              onClick={() => {
+                runtime.activeModal.value = 'settings';
+              }}
+            >
+              OPTIONS
+            </button>
+            <button
+              type="button"
+              class="dos-stone-tab"
+              data-testid="system-quit-btn"
+              onClick={() => {
+                runtime.activeModal.value = null;
+                void runtime.returnToTome();
+              }}
+            >
+              QUIT TO TOME
+            </button>
+          </div>
+        )}
         <form
           class="inspector-row"
           onSubmit={(e) => void handleCreateSave(e)}
@@ -644,23 +723,9 @@ export function Modals({ runtime }: ModalsProps) {
         open={active === 'inventory'}
         testId="overlay-inventory"
         titleId="overlay-inventory-title"
-        title="Party Inventory"
+        title="Character Sheet &amp; Inventory"
         onClose={close}
       >
-        <div>
-          <strong>Gold:</strong> {party.gold} gp • <strong>Food:</strong> {party.food} •{' '}
-          <strong>Torches:</strong> {party.torches} • <strong>Processed Nuore:</strong>{' '}
-          {party.processedNuore}
-        </div>
-        <div>
-          <strong>Key Gear:</strong>{' '}
-          {party.hasMineCart ? 'Mine Cart' : 'No Mine Cart'} •{' '}
-          {party.hasMiningTools ? 'Mining Tools' : 'No Mining Tools'}
-        </div>
-        <div style={{ fontSize: '0.85rem', color: 'var(--yt-text-muted)', marginBottom: '0.75rem' }}>
-          Ore Satchel: Iron {party.ore.iron}, Copper {party.ore.copper}, Silver {party.ore.silver},
-          Gold {party.ore.gold}, Raw Nuore {party.ore.nuore}
-        </div>
         <PartyModal
           party={party}
           onUpdateParty={(nextParty, msg) => {
@@ -725,44 +790,44 @@ export function Modals({ runtime }: ModalsProps) {
         />
       </ModalDialog>
 
-      {/* 6. Hybrid Keyword NPC Dialogue Dialog */}
+      {/* 6. Authentic DOS Wood-and-Rope NPC Conversation Board */}
       <ModalDialog
         open={active === 'dialogue'}
         testId="dialogue-dialog"
         titleId="dialogue-dialog-title"
         title="Conversation"
         closeTestId="dialogue-dialog-close"
+        bare
         onClose={close}
       >
-        <DialogueModal
-          book={runtime.activeBook.value}
-          npcId={runtime.activeDialogueNpcId.value ?? 'dewey'}
-          book23NpcId={runtime.activeBook23NpcId.value}
-          book2Dialogue={runtime.book2Dialogue.value}
-          book3Dialogue={runtime.book3Dialogue.value}
-          onSelectBook23Npc={(id) => {
-            runtime.activeBook23NpcId.value = id;
-          }}
-          party={party}
-          world={progress}
-          difficulty={settings.difficulty}
-          onUpdateState={(next) => {
-            if (next.party) runtime.party.value = next.party;
-            if (next.world) runtime.worldProgress.value = next.world;
-            if (next.statusMessage) runtime.statusLog.value = next.statusMessage;
-            if (next.campaignComplete) {
-              if (runtime.activeBook.value === 'book2') {
-                void runtime.triggerBook2Victory();
-              } else if (runtime.activeBook.value === 'book3') {
-                void runtime.triggerBook3Victory();
-              } else {
-                void runtime.triggerBook1Victory();
+        {active === 'dialogue' && (
+          <DialogueModal
+            book={runtime.activeBook.value}
+            npcId={runtime.activeDialogueNpcId.value ?? 'dewey'}
+            book23NpcId={runtime.activeBook23NpcId.value}
+            book2Dialogue={runtime.book2Dialogue.value}
+            book3Dialogue={runtime.book3Dialogue.value}
+            party={party}
+            world={progress}
+            difficulty={settings.difficulty}
+            onUpdateState={(next) => {
+              if (next.party) runtime.party.value = next.party;
+              if (next.world) runtime.worldProgress.value = next.world;
+              if (next.statusMessage) runtime.statusLog.value = next.statusMessage;
+              if (next.campaignComplete) {
+                if (runtime.activeBook.value === 'book2') {
+                  void runtime.triggerBook2Victory();
+                } else if (runtime.activeBook.value === 'book3') {
+                  void runtime.triggerBook3Victory();
+                } else {
+                  void runtime.triggerBook1Victory();
+                }
               }
-            }
-          }}
-          onOpenGambling={() => runtime.openGamblingTable()}
-          onClose={close}
-        />
+            }}
+            onOpenGambling={() => runtime.openGamblingTable()}
+            onClose={close}
+          />
+        )}
       </ModalDialog>
 
       {/* 7. Tavern Gambling Dialog */}
